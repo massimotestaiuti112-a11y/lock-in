@@ -216,7 +216,7 @@ $("pdS").onclick=()=>{rate=(rate+1)%RATE.length;au.playbackRate=RATE[rate];$("pd
 $("pdR").oninput=()=>{drag=true;$("pdR").style.setProperty("--f",$("pdR").value/10+"%")};$("pdR").onchange=()=>{drag=false;const t=$("pdR").value/1000*POD[podId];if(say)sayGo(say.find(t));else if(au.src)au.currentTime=t;else au.dataset.s=t;podDraw()};
 ["play","pause","ended","timeupdate","seeked"].forEach(e=>au.addEventListener(e,()=>{if(e!=="play"&&!(e==="timeupdate"&&Math.floor(au.currentTime)%5))keepSpot();if(e==="ended"){au.dataset.s=0}podDraw()}));
 
-/* ---- one day only: a late breakfast on Dec 28, 2026. It never shows on another day. ---- */
+/* ---- one day only: Massi's late breakfast on Dec 28, 2026. It never shows on another day. ---- */
 function extra(){const on=today==="2026-12-28";$("xc").hidden=!on;if(!on){bonus=false;return}const id=get(today,"xSpin",0);ticks($("xl"),[["xEat","Food's here. Eat first, no scrolling."],["xDo","Do one extra course while you eat"]],today,"");
   $("xB").textContent=id?"Open my extra course":bonus?"Close the wheel":"Spin for an extra course"}
 $("xB").onclick=()=>{const id=get(today,"xSpin",0);if(id){openC(id);return}bonus=!bonus;$("wz").hidden=!bonus;draw();if(bonus){picked=0;wheel();showPick(null);$("wz").scrollIntoView({block:"center",behavior:"smooth"})}};
