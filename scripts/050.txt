@@ -1,0 +1,111 @@
+A: Welcome to the Lock In podcast. Today, a cheerful little course called, plan for a bad day. We're two AI voices, and we've agreed to stay calm the whole way through.
+B: I haven't agreed. You said bad day and I'm already sweating.
+A: Perfect, hold that feeling. Someday your thing will go down. Would you like to decide what to do while feeling like that, or before?
+B: Before. Definitely before.
+A: That's the course. A plan written while calm beats thinking while stressed.
+B: But won't I just figure it out? I'm pretty smart.
+A: You are. But when something's broken and someone's waiting, your brain gets narrow. You click things. You forget the obvious. Schools do fire drills for a reason.
+B: So nobody has to invent the door while the alarm's going.
+A: Exactly. Let's have an example to carry. An imaginary hair salon uses a chat like Kroverly to take messages. It's Friday evening, and the chat has stopped answering.
+B: Friday evening. Of course it is.
+A: And the salon owner doesn't care how n8n works. They care about three things. Are my customers okay, what are you doing, and when is it back?
+B: And what am I doing?
+A: Without a plan? Refreshing the page and saying oh no. So, three steps. Write who does what. Write the message customers will see. Write the steps to go back to the last good version.
+B: Step one. Who does what. There's only two of us, me and Justin. Do we need that?
+A: Two people is exactly when it goes wrong. Either you both jump in and undo each other's fixes, or you each think the other one has it.
+B: Oh, I can see it. I thought you were doing it.
+A: So write it. Who notices and calls it, who tries the fix, and who talks to the owner. One person on the fix, one person on the talking.
+B: What if Justin's asleep? Or I'm in class?
+A: Great question, and the plan should answer it. If the first person isn't reachable, the second does both, starting with the safest move. Write how you reach each other.
+B: And what goes down first? Like, what counts as down?
+A: Write one line for that too. If the chat can't answer, or can't save a message, we call it down. Then nobody argues about whether it's really bad enough.
+B: Step two. The message customers will see. Can't I just write that when it happens?
+A: You can, and it'll say something like, ugh, sorry, weird error, working on it!!
+B: That does sound like me.
+A: Write it now, while you're relaxed. For the salon, something like this. Sorry, our chat isn't working right now. Please leave your name and number here, or call the salon, and we'll get back to you.
+B: That's short.
+A: Short is good. It says what's wrong, and what the person can do next. No technical words, and no long apology.
+B: Should I say it'll be fixed in an hour? That sounds nice.
+A: Only promise what you know. If you say an hour and it's six, you've broken two things. Say, we're working on it.
+B: But hang on. If the chat's broken, how does anyone see a message inside the chat?
+A: Excellent doubt. So don't put all your eggs in the thing that broke. Have a very simple backup, like a plain leave a message page, or just a line with the salon's phone number.
+B: Something so simple it can't really fall over.
+A: Nearly anything can, but simple things fall over less. And know exactly how to switch it on. Write the clicks down.
+B: What about telling the owner?
+A: Write that message too. The chat stopped answering around six. We've switched to the message page. I'll update you by eight. And then update them by eight, even if the news is, still working.
+B: Even if I've got nothing?
+A: Especially then. Silence makes people imagine the worst.
+B: Step three. Go back to the last good version.
+A: Very often, something broke because something changed. So the fastest cure can be to put it back how it was when it worked.
+B: Like undo.
+A: Like undo, but you have to set it up beforehand. Before you change a workflow, save a copy. In n8n you can download the workflow as a file. Name it with the date and, this one works.
+B: And if there's no copy?
+A: Then there's nothing to go back to, and you're repairing in the dark on a Friday.
+B: Okay, so what are the written steps?
+A: For example. One, open the folder of good copies. Two, pick the newest one marked working. Three, switch off the broken workflow. Four, load the good one and switch it on. Five, send a test message and check it saved.
+B: Why switch the broken one off?
+A: So you don't have two running and saving everything twice. And that last step matters most. It isn't fixed until you've watched a test go all the way through.
+B: What if it wasn't my change? What if some other company's service is down?
+A: Then going back won't help, and that's useful to know. Your plan can say, check the status page of the services we use. If it's them, keep the backup message up and wait.
+B: Waiting is a plan?
+A: It's a fine one when the customers have somewhere to go.
+B: Can we act out that Friday at the salon? With the plan this time.
+A: Let's. It's six in the evening. You notice the chat isn't answering. What does your plan say?
+B: I'm on the fix. Justin does the talking. If Justin doesn't reply, I do both.
+A: You message Justin. They reply.
+B: First move, switch on the backup message page. Before I investigate anything.
+A: Is that hard to resist?
+B: Very. I really want to poke the workflow.
+A: But every minute you poke, a customer may be typing into a dead box. What's next?
+B: Justin sends the owner the message. The chat stopped answering around six. We've switched to the backup. Update by eight.
+A: The owner replies, is anyone's booking lost?
+B: Um. I don't know.
+A: Then say that. I don't know yet, I'm checking, and I'll tell you in the eight o'clock update.
+B: I'd have been tempted to say no.
+A: And if it turns out one was lost, the owner can't trust anything else you say. Honest and unsure beats confident and wrong.
+B: Now I look at what changed. I edited the workflow this afternoon.
+A: Of course you did.
+B: So I switch it off, load the copy marked working, switch that on, and send a test.
+A: The test goes through and shows up in the sheet. Are you done?
+B: Take down the backup page, send one more test on the real site, and tell the owner.
+A: And check the gap. Were there messages between six and the switch?
+B: I look through the run history and pass any on to the owner.
+A: Lovely. And the next day?
+B: Sleep in?
+A: After that. Write what happened in a few lines. What broke, how you noticed, what you did, and what would've made it faster.
+B: And nobody gets blamed.
+A: Right. If the note turns into whose fault it was, people start hiding mistakes. Ask what let it happen.
+B: Like, I changed the live workflow on a Friday with nothing to test it.
+A: And the new rule writes itself. Try changes on a copy first, and avoid big changes right before you're unavailable.
+B: What about the change I made? I still want it.
+A: It's not lost. It's in the broken copy. Fix it on a quiet day, test it properly, then put it back.
+B: That whole thing sounded almost calm.
+A: That's what half a page buys you. You're still not happy, but you're never wondering what to do next.
+B: Common mistakes.
+A: One, writing the plan and never trying it. Do a practice run on a quiet afternoon, with a test copy. You'll find a step that's missing.
+B: Two?
+A: Keeping the plan inside the thing that might be down. Put a copy somewhere else, like a printed page or a note on your phone.
+B: Please don't say passwords on the printed page.
+A: Definitely not. The plan says where the login is kept safely, not what it is.
+B: Three?
+A: Hunting for the cause first. Meanwhile customers are still hitting a dead chat. And four, never updating it. New tool, new plan line.
+B: Check question time.
+A: What do you do first in an outage?
+A: (pause)
+B: Stop the harm. Like switching to a leave a message page. Find the cause afterward.
+A: Yes. Think of a leaking pipe. You turn off the water before you work out why it burst.
+B: And mop.
+A: And mop. Also, one special case. If a customer's message is about danger, like a gas smell, a broken chat must never leave them stuck. They should leave and call nine one one or the gas company. Safety beats your product every time.
+B: So the backup page could say, emergency, don't wait for us.
+A: For any business where that could happen, yes. Now your task. Write Kroverly's it's down plan on half a page.
+B: Only half?
+A: Half a page gets read. Five pages gets admired and ignored. Who does what, the customer message, and the steps back.
+B: How do I start in two minutes?
+A: Open a note and write three headings. Who. Message. Go back. Then write the customer message first, because it's two sentences and you've basically heard it.
+B: And Justin?
+A: Send Justin the draft and ask, if you got this on a bad night, could you follow it? And if a real business ever depends on this, talk with a parent about what you're promising them.
+B: Kroverly isn't even launched.
+A: Which makes this a very calm day to write it. Four points. One, write it while you're calm. Two, give each job a name. Three, have the words and a backup ready. Four, keep a good copy and know how to go back.
+B: I've stopped sweating.
+A: Lovely. Write your half page, and finish the course in the app.
+B: And save a copy of that too.

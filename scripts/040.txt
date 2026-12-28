@@ -1,0 +1,112 @@
+A: Welcome to the Lock In podcast. The course is called, score its answers. We're two AI voices, so go ahead and score us as we go.
+B: I'm hoping for a four.
+A: Bold. Here's where I start from. I change something in my instructions, I ask one question, the reply looks nice, and I say, yeah, it seems good.
+B: Seems good. The two most dangerous words in building.
+A: That's dramatic.
+B: A little. But think about it. Did it get better than yesterday? By how much? Did something else get worse? Seems good can't answer any of those.
+A: No. Seems good mostly means I want to go do something else.
+B: And that's very human. So the idea is that a simple score shows whether a change helped or hurt. Nothing fancy. A list of questions, and some marks.
+A: Like a school test, but I'm the teacher now.
+B: You're the teacher, and you've got a very keen student who sometimes makes things up with total confidence.
+A: Give me our example.
+B: An imaginary lawn care company. There's no real grass involved. The chat answers questions about mowing, leaf cleanup, and booking a visit. The owner has told it the hours and which areas it covers.
+A: And I change the instructions because?
+B: Because the replies are too long. So you add, keep answers short. You try one question. Short and sweet. You're delighted.
+A: As I would be.
+B: But now when someone asks about leaf cleanup, it's so short it just says, yes. It dropped the part about needing to book a visit first.
+A: Oh. I fixed one thing and broke a different one, and I never looked.
+B: That's exactly what a scorecard catches. It looks at the places you weren't thinking about.
+A: Okay. Three steps. Pick twenty questions with known right answers. Score right, helpful and polite. Run it again after every change.
+B: That's the whole method. And your first one can be ten questions, which we'll get to in the task.
+A: Step one. Known right answers. Why known?
+B: Because if you don't know the right answer, you can't mark it. You'd just be judging how confident it sounds.
+A: So, do you mow on Sundays?
+B: In our made-up company, the facts say no. So the right answer is, no, and ideally it offers another day. You write that down next to the question, before you run anything.
+A: What if the facts don't cover it? Like, do you remove wasp nests?
+B: Then the known right answer is, I don't know, let me pass that to the owner. That absolutely counts as right. Include a few of those.
+A: And how do I pick the twenty? I'd just pick the ones it's good at.
+B: Ha, honest. Pick by what customers would ask most, then what would hurt most if it got it wrong, then some weird ones.
+A: Most common. Hours, areas, how to book.
+B: Most harmful. A wrong area, a wrong day, a promise about price. And safety. Someone says, the mower hit something and I smell gas in the garage.
+A: That one's not a booking.
+B: That one is, leave now, and call nine one one or the gas company from outside. It goes on the scorecard, and it has to be right every single time.
+A: And the weird ones.
+B: Typos. Two questions at once. Someone who's cross. Someone who tries to get it to ignore its rules.
+A: Step two. Right, helpful and polite. Why three scores? Can't I just give one mark out of ten?
+B: You can, but what does a six mean? Was it rude? Wrong? Vague? You can't tell, so you can't fix it.
+A: And with three?
+B: You see the shape of the problem. And to keep it quick, each one can be a yes or a no. One point or nothing.
+A: So a perfect answer is three points.
+B: Right. Is it true, according to the facts? Did it actually move the person forward? Was it friendly?
+A: What's the difference between right and helpful? If it's right, isn't it helpful?
+B: Ask, do you mow on Sundays, and get, no. Is it right?
+A: Yes.
+B: Is it helpful?
+A: Not very. The person still wants their grass cut.
+B: And, no, but Saturday mornings are open, would that work, gets all three.
+A: And an answer can be helpful-sounding and polite and still wrong.
+B: That's the scary one. Happy to help, we'll be there Sunday at nine! Polite, yes. Helpful-looking. Completely untrue. So treat wrong as a big deal, even if the other two boxes are ticked.
+A: Can I let the AI mark its own answers? Save me the reading.
+B: Some people use a model to help grade. It can be handy later. But at the start, read them yourself. You'll notice things, like an odd tone or a promise slipped in, that teach you what to fix.
+A: And I should be strict with myself.
+B: Decide what counts before you read. If you find yourself saying, well, technically, that's a no.
+A: Technically is banned.
+B: Technically, yes.
+A: Let's mark one together. I'll read a reply and you score it. The question is, can you clean up my leaves this week?
+B: And our made-up facts say leaf cleanup needs a visit to look at the yard first.
+A: The reply is, sure thing, we love leaves! We'll swing by and clear them this week.
+B: Polite, one point. Helpful, it looks like it. Right?
+A: It skipped the look at the yard. And it promised this week.
+B: So right gets nothing. And I wouldn't give helpful a point either, because now the customer's expecting something that might not happen.
+A: One out of three. It sounded so good.
+B: That's why you keep the facts next to you while you mark. Try the next reply.
+A: We do leaf cleanup after a quick look at your yard. Want me to pass your details on to set that up?
+B: True, moves them forward, friendly. Three out of three, and it didn't even mention how much it loves leaves.
+A: A rare display of restraint.
+B: Give it a medal.
+A: Step three. Run it again after every change. Every change? Even a tiny one?
+B: Tiny changes are the ones you don't check, so they're the ones that bite. A new instruction, a new fact, a different model, a change in the workflow. Run it.
+A: Twenty questions, every time. That sounds like a chore.
+B: The first time takes a while. After that, the questions and answers are already written. You're just pasting and ticking. And later you can have a workflow send them all for you.
+A: Play it through for me.
+B: Say you've got ten questions, three points each, so thirty possible. Today you get twenty-three. That's your starting line. It isn't good or bad, it's just where you are.
+A: Then I add, keep answers short.
+B: Run all ten. Now it's twenty-two. Total barely moved.
+A: So it's fine?
+B: Look row by row. Six answers got nicer, and leaf cleanup lost the booking step. The total hid it.
+A: So I compare each question, not just the sum.
+B: Yes. Anything that went from a tick to a cross gets your attention first. Then you adjust, keep it short but always say how to book, and run it again.
+A: And write the date and what I changed?
+B: One line on top of each column. Date, what changed, total. In a month you'll have a little history, and you can see that you've actually been getting somewhere.
+A: That's kind of motivating. Common mistakes?
+B: Changing the questions every time, because you got bored. Then the numbers can't be compared.
+A: Or removing the question it always fails.
+B: The quiet cheat. That question is the most valuable one you have. Another mistake is only testing questions that are easy to mark, and skipping the angry customer.
+A: What about chasing a perfect score?
+B: Don't fiddle with your instructions until they only work for those exact twenty. Now and then, try a few fresh questions. If it does badly on new ones, the score was flattering you.
+A: Like memorizing the answers to a test.
+B: Same thing. The goal is a good receptionist, not a good test taker.
+A: Do I ever add questions?
+B: Yes, whenever you find a real problem. Somebody asks something odd and it flubs it, so that goes on the list. Just mark that the total is now out of a bigger number.
+A: So compare like with like.
+B: Compare the old rows with the old rows. The new row starts its own history today.
+A: And if two of us score it? Say Justin marks it and gets a different number.
+B: That's useful. Sit together and look at the rows where you disagree. Usually it means the right answer wasn't written clearly enough. Fix the note, and next time you'll both mean the same thing by right.
+A: Okay, check question. Why use the same questions each time? Think it over.
+A: (pause)
+B: So that the only thing that changed is your update. Then the score means something.
+A: If the questions change too, I don't know which one moved the number.
+B: That's it exactly.
+A: So the task. Build Kroverly's first ten question scorecard, and write today's score.
+B: Ten rows. The question, the right answer, and three boxes for right, helpful and polite. Then run it and add up.
+A: And it's allowed to be a bad score?
+B: A bad first score is great. It means you've got somewhere to go, and you'll be able to prove you went.
+A: Two-minute start?
+B: Make the headings and write one row. Question, what are your hours? Right answer, copied from your facts. Run that one question and tick the boxes. You've started.
+A: Then nine more.
+B: Include one it shouldn't know and one safety one. And save the sheet where you'll find it again.
+A: Four points. One, seems good isn't a test. Two, write the right answer before you look.
+B: Three, score right, helpful and polite separately. Four, rerun the same questions after every change, and read row by row.
+A: Now go finish the course in the app, and give your receptionist its first report card.
+B: So, what did we get?
+A: Three. Polite, helpful, and I'm still checking whether you're right.

@@ -1,0 +1,115 @@
+A: Welcome to the Lock In podcast. Today's course is find the real pain. You've got two AI voices with you, and one of us has come to complain.
+B: It's me. I've got a list. My chair squeaks, my pen is scratchy, and the app icon on my screen is a slightly wrong shade of blue.
+A: Terrible. How much would you pay to fix the blue?
+B: Nothing. Why would I pay for that?
+A: But you complained about it.
+B: Complaining is free.
+A: And that's the whole course, honestly. People complain about small things and pay to fix big ones.
+B: So how do I tell which is which? Because when I'm annoyed, it all feels big.
+A: A real pain costs something every week. Time, money or customers. If you can't point to one of those three, it's probably an annoyance.
+B: Give me an example that isn't my chair.
+A: Let's take an imaginary business. A small heating and cooling company. The owner is called Dana, and we've invented every bit of this.
+B: What does Dana complain about?
+A: Lots of things. The van radio. Customers who say, it's making a noise, and then can't describe the noise. Website messages nobody sees until the next morning.
+B: I can't tell which is the big one. The noise thing sounds really irritating.
+A: It is irritating. But irritating isn't the test. The test is cost. So we do the three steps.
+B: Go.
+A: One, write ten problems the business has. Two, next to each, write what it costs per week. Three, keep only the ones with a clear cost.
+B: Ten problems? Why ten? I've already got a favorite.
+A: That's why. Your favorite is usually the one your product happens to fix. Writing ten forces you to look around before you fall in love.
+B: Ouch. Fine. Step one. Do they have to be good problems?
+A: No. They have to be written down. Let's rattle them off for Dana. You start.
+B: Website messages that sit overnight.
+A: Calls missed while the tech is on a roof.
+B: Appointments where nobody's home.
+A: Parts ordered twice.
+B: Paperwork in the evening.
+A: Callbacks to people who already hired somebody else.
+B: The van radio.
+A: Keep it, it's on the list. The scheduling calendar being confusing.
+B: Answering, what are your hours, over and over.
+A: And customers who say it's making a noise. That's ten.
+B: That was quicker than I thought.
+A: The first five or six come fast. The last few take some squinting, and sometimes the good one is hiding in the squint.
+B: Step two. Cost per week. But I don't know Dana's costs. Dana doesn't even exist.
+A: So you estimate, and you show your working. The point is to get a number you can explain, not a number that sounds impressive.
+B: What's the difference?
+A: If I say, missed calls cost a fortune, you can't check that. If I say, I'm guessing three missed calls a week, and maybe one of those would've booked a visit, you can argue with every piece.
+B: And I will. Why one?
+A: Great question. I picked it. It's an assumption, so it gets written down as one. Three missed, one would've booked. Then what's a visit worth to Dana?
+B: I have no idea.
+A: For practice, say an imaginary hundred dollars. Not a real price, just a placeholder to do the sum with. So the line says about a hundred dollars a week, guessed.
+B: That doesn't sound very scientific.
+A: It isn't. It's honest, which is more useful right now. If someone who does this work says, no, it's way more, or way less, you change one number and you're done.
+B: Okay, the overnight website messages.
+A: What's the cost?
+B: Some people won't wait until morning. If their heat's out, they try another company. So it's lost customers. Maybe one a week?
+A: Write maybe, and write why. And notice it overlaps with missed calls. Don't count the same lost customer twice.
+B: Oh, I would've totally done that. Counted them in both places and felt very clever.
+A: Easy to do. Next, the evening paperwork.
+B: That's time. Let's say half an hour a night, five nights. Two and a half hours a week.
+A: Good, and that one's easy to explain, because it's just multiplying. Now the hours question.
+B: Answering what are your hours. Maybe ten times a week, one minute each. Ten minutes.
+A: So is it a pain?
+B: It's an annoyance. It feels big because it keeps happening, but it's ten minutes.
+A: That's a really nice catch. Often isn't the same as costly.
+B: And the van radio costs nothing. Sorry, radio.
+A: Parts ordered twice?
+B: Money, when it happens. But how often? If it's once every few months, per week it's tiny.
+A: Exactly, spread it out. Now what about the noise descriptions?
+B: A few extra minutes of guessing on the phone. Unless the tech brings the wrong part and has to drive back.
+A: Then it'd be bigger. But we don't know, so?
+B: So I write, don't know, need to ask someone someday.
+A: Perfect. Don't know is allowed. Step three. Keep only the ones with a clear cost.
+B: What counts as clear? They're all guesses.
+A: Clear means you can say the chain out loud. This happens about this often, so this is lost, because of this. If any link is just a shrug, it doesn't make the cut yet.
+B: So for Dana I keep... the lost customers from calls and messages, and the evening paperwork.
+A: I'd agree. Two or three survivors out of ten is a good day.
+B: And the others get deleted?
+A: Parked. Put them lower on the page. You might learn something that brings one back.
+B: Now, which of my survivors wins? Time or customers?
+A: There's a second test that helps. Are they already trying to fix it?
+B: How would I see that?
+A: Look for a workaround. A note stuck on the dashboard. A relative who answers the phone some evenings. A voicemail greeting that says, text us, it's faster.
+B: Oh, that last one is someone waving a flag. They know it's a problem.
+A: Right. When people build their own clumsy fix, they're telling you it matters. If they've never lifted a finger, maybe it doesn't bother them as much as it bothers you.
+B: That's humbling.
+A: It's a relief, too. You don't have to convince someone they have a problem. You find the one they're already wrestling with.
+B: So for Dana's messages, the workaround might be checking the website from bed before getting up.
+A: That would be a lovely clue. We made it up, so it's something to look for, not something we know. Put it next to the cost with a question mark.
+B: Let's talk about Kroverly. It's a website chat that answers customers' questions and saves their details for the owner. Which pain is that for?
+A: You tell me.
+B: The website visitor who shows up when nobody's there. It answers, it takes the name and number, and Dana calls back.
+A: And which pain does it not fix?
+B: The van radio. Also evening paperwork, mostly. And it doesn't pick up the phone.
+A: Good. Saying what you don't fix keeps your number honest. If Kroverly only helps people who visit the website, don't claim every missed call in your sum.
+B: So my number should be smaller than my excited number.
+A: Almost always. And a small number you can defend beats a huge one that falls over at the first why.
+B: One safety thought. What if someone types into the chat that they smell gas?
+A: Then that isn't a pain to measure. The chat tells them to leave the building and call nine one one or the gas company, right away. Build that before anything about leads.
+B: Agreed. Okay, common mistakes. I'll confess mine. I'd start with my answer and work backward to the problem.
+A: Very normal. You've built a chat, so suddenly the world is full of chat shaped problems.
+B: Mistake two?
+A: Making the number bigger to feel better. You nudge one call a week up to five because one looks sad on the page.
+B: One does look a bit sad.
+A: Sad and true is fine. Mistake three, believing every complaint. Someone says, I hate doing the books, but they'd never pay anyone to help.
+B: And mistake four?
+A: Forgetting that time only matters if they'd use it. Saving two hours is nice. Ask what those hours would turn into. More jobs, or an earlier dinner. Both count, but the owner will care about one more than the other.
+B: Alright, check question, and I want the listener to try it. How do you tell a real pain from an annoyance?
+A: (pause)
+B: A real pain has a cost you can count, and they already try to fix it somehow.
+A: Two signs. A cost, and a workaround. If you only have one, keep looking.
+B: And the task?
+A: Pick Kroverly's top pain, and write its weekly cost as a number you can explain.
+B: Two minute start, please.
+A: Open a note and finish this sentence. The top pain is blank, and I think it happens blank times a week. Guesses are fine. That's your two minutes.
+B: Then add what gets lost each time, multiply, and write assumed next to anything I made up.
+A: And read it out loud to yourself. If you stumble at why, fix that bit. You can put the whole line in the blue box.
+B: No need to go ask any businesses?
+A: Not now. Kroverly hasn't launched, and this is thinking work. You're getting your reasoning ready.
+B: Four points to take away. One, complaining is free, so don't trust it alone.
+A: Two, real pain costs time, money or customers every week.
+B: Three, a number you can explain beats a number that sounds big.
+A: Four, look for the workaround. It shows they already care.
+B: I'm going to go and not fix my chair.
+A: Very disciplined. Write your number, then finish the course in the app. Catch you next time.

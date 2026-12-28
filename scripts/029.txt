@@ -1,0 +1,121 @@
+A: Welcome to the Lock In podcast. This one is, stop duplicates. We're two AI voices, and we'll try very hard not to say everything twice.
+B: We'll try very hard not to say everything twice.
+A: I walked into that one. But that's the course. The same message can arrive twice, and a good automation notices and doesn't do the job twice.
+B: Why would anything arrive twice? I only sent it once.
+A: Did you? Have you ever pressed send, seen nothing happen, and pressed it again?
+B: Only about every day.
+A: There you go. People double tap. They refresh the page. Their signal drops and the app tries again for them.
+B: So it isn't just humans being impatient.
+A: No. Machines do it too. One service sends your workflow a message, doesn't hear back quickly, and sends it again to be safe.
+B: Very considerate. Very annoying.
+A: Let's imagine a window cleaning business, totally made up. A person named Robin uses the website chat. I want my windows cleaned on Friday. And then the page freezes.
+B: So Robin does it all again.
+A: And now the sheet has two rows. What goes wrong?
+B: The owner calls Robin twice. Robin thinks these people are disorganized.
+A: Or two visits get planned. Or the owner counts two jobs and there's really one. All from a frozen page.
+B: Okay, how do I stop it?
+A: Three steps. Choose what makes an item unique. Check if you already have it before saving. If you do, update it or skip it.
+B: Unique. Like a fingerprint?
+A: That's the idea. You need to decide what makes two things the same thing. A computer won't guess. To it, two rows are just two rows.
+B: Robin is Robin. Use the name.
+A: How many people are called Robin?
+B: Fine. Lots. Full name?
+A: Still shared by strangers. And one person might type Robin today and Rob tomorrow.
+B: Phone number, then.
+A: Much better. It's far more personal. Email works too. But watch this. Robin asks for window cleaning in May, and comes back in July asking about gutters.
+B: Same phone.
+A: Same person, different request. If your rule says same phone means duplicate, what happens to the gutters?
+B: Thrown away. Oh, that's bad. That's worse than two rows.
+A: It really is. So for a lead, a good rule is often phone or email, plus what they're asking for. Maybe plus a time window.
+B: Time window?
+A: Same phone, same request, within a day or so, that's very likely a repeat. Months apart, probably a new job. You choose the number, and write it down.
+B: Some messages come with their own I D number, don't they?
+A: Some do. If the service gives every message its own I D, that's brilliant for catching the machine resending the very same message.
+B: But if Robin types it all again, that's a new message with a new I D.
+A: Exactly. So the I D catches echoes, and the phone plus request rule catches humans.
+B: One thing though. Robin types the number with spaces one time and dashes the next.
+A: Yes! To a computer those look different. So tidy before you compare. Strip out spaces, dashes and brackets. Make emails all small letters.
+B: Clean first, compare second.
+A: Step two, check if you already have it before saving. In order. Tidy the number, search the sheet or database, then decide.
+B: In n8n?
+A: You can look up rows that match, then use an If box. Found something or found nothing. There's also a box for removing duplicate items, but check what it compares and what it remembers.
+B: What if the lookup finds nothing? Does the workflow just stop, because there's nothing to pass along?
+A: It can, depending on the settings. That's a classic surprise. So test with a brand new person and make sure they actually get saved.
+B: Imagine a duplicate checker that blocks every new customer.
+A: Zero duplicates! Also zero leads.
+B: Very clean sheet. Step three?
+A: If you already have it, update it or skip it.
+B: Which one?
+A: Ask whether the second message tells you anything new. If it's identical, skip it. If Robin added, and the back windows too, update the row.
+B: And if Robin changed Friday to Saturday?
+A: Definitely update. Skipping that would send a cleaner on the wrong day. And let the owner know it changed.
+B: Don't overwrite a good answer with a blank one, though.
+A: Very wise. If the second try has an empty address, keep the one you had. And it helps to keep a note of when it changed.
+B: What does Robin see the second time?
+A: Something calm. Thanks, we've got your request. Not, error, duplicate detected. Robin did nothing wrong.
+B: Poor Robin was just fighting a frozen page.
+A: Now let's run it through. Robin sends. Tidy the number. Search. Nothing there, so save and alert the owner. Robin sends again. Tidy, search, found it. Same request, so skip. No second alert.
+B: That's the bit I'd forget. Stopping the second email, not just the second row.
+B: Hang on. Can we do a round where I throw awkward Robins at you?
+A: Bring me your Robins.
+B: Robin one types the number with the country code. Robin two doesn't.
+A: Then your tidy step needs to make those match. Decide on one format and convert everything to it before comparing.
+B: Robin three writes, clean my windows. Then, window wash please.
+A: Great one. Same request, different words. Comparing the exact sentence would miss it.
+B: So what do I compare?
+A: Compare a short category. Have the chat sort each request into windows, gutters or other. Then the rule is same phone, same category, close in time.
+B: And if the AI sorts it wrong?
+A: Then you might get an extra row. That's the safer mistake, and a person can merge it.
+B: Robin four is actually Robin's housemate, on the same landline, asking about their own flat.
+A: Same phone, same category, but a different name and address. That's a flag, not a skip.
+B: Robin five changes their mind. Cancel it, please.
+A: Is that a duplicate?
+B: Same phone, same category, same day.
+A: But it's news, and very important news. A rule that skips it would send someone round anyway.
+B: So cancellations don't go through the skip road.
+A: Right. They update the row and alert the owner. Skip only when the second message adds nothing at all.
+B: Robin six comes back a year later.
+A: Outside the time window, so it's a new lead. And it's nice for the owner to see they've been before.
+B: Do I delete old rows to keep it tidy?
+A: Not for this. The history is useful, and removing people's details has its own rules. Check with a parent before deciding anything about keeping or deleting data for real.
+B: Got it. So the duplicate check isn't a bouncer, throwing people out.
+A: It's more like a good host. Oh, you're back, let me add that to what I've got.
+B: And where do I put the rule so I don't forget it?
+A: A note right next to the lookup box. Same tidied phone, same category, within one day. Then anyone can read what counts.
+B: And if I change the time window later?
+A: Change the note at the same time, and test your Robins again. Keep that list of awkward cases. It's a ready made test.
+B: A whole choir of Robins.
+A: Very tuneful. Now, you mentioned the second email, and that's our first common mistake. The sheet is clean, but the owner still gets two alerts because the alert sits before the check. Check first, then do things.
+B: Mistake two?
+A: Matching on name alone. We covered it, but it's tempting because names are easy to read.
+B: Three?
+A: Deleting the duplicate without looking. If you're cleaning up old rows, copy the sheet first. Two rows that look alike might be two neighbors sharing a phone.
+B: Or a landlord asking about two different houses.
+A: Great example. Same phone, same request, different address. So maybe the address belongs in your rule too.
+B: Is there a perfect rule?
+A: No. You pick which mistake you'd rather make. For leads, I'd rather see an extra row than lose a real job.
+B: So when unsure, keep it and flag it.
+A: Exactly. Possible repeat, please look. A person can decide in two seconds.
+B: And mistake four?
+A: Testing with one send. You only see duplicates by sending twice. Send the same fake lead two times, then very quickly two times.
+B: Why quickly?
+A: Two copies can both search before either has saved, and both find nothing. If that happens, a database rule that refuses repeats is sturdier than only looking first. That can be a later upgrade.
+B: Good. Check question. Is a name enough to spot a duplicate?
+A: Have a think.
+A: (pause)
+B: No. Lots of people share names. A phone or an email, plus the request, is better.
+A: And now you know why the request matters. It saves the gutters.
+B: Task?
+A: Write the rule for when two Kroverly leads count as the same person.
+B: How do I start in two minutes?
+A: Open a note and finish this sentence. Two leads are the same when. Then invent two tricky cases and see if your sentence handles them.
+B: Like a shared family phone?
+A: Perfect case. And a person who changes their email. Kroverly hasn't launched, so use pretend people, and have fun being sneaky.
+B: And what about the sentence being wrong?
+A: Then you fix the sentence, which is much cheaper than fixing a workflow. Show it to Justin and let Justin try to break it.
+B: Four points?
+A: One, repeats happen, from people and from machines. Two, decide what makes something unique, and tidy it before comparing.
+B: Three, check before you save or send. Four, update when there's news, skip when there isn't, and flag it when you're unsure.
+A: And we managed not to repeat ourselves.
+B: We managed not to repeat ourselves.
+A: Skip that one. Massi, write your rule, then finish the course in the app. Bye for now.

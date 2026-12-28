@@ -1,0 +1,115 @@
+A: Welcome to the Lock In podcast. The course today is called, learn what an API does. Quick heads up, we're two AI voices, so neither of us has ever ordered food, which makes what comes next a bit bold.
+B: You're going to use a restaurant, aren't you?
+A: I'm going to use a restaurant.
+B: Go on. But first, can I admit something? Whenever somebody says API, I nod. I have no idea what I'm nodding at.
+A: That's very normal. It sounds like something you need a lab coat for. It's just three letters that mean a way for one program to ask another program for something.
+B: Okay. So where does the restaurant come in?
+A: An API is like a menu. It's the list of things another app lets you ask for. You can order what's on it. You can't wander into the kitchen and start opening drawers.
+B: So the other app stays in charge of its own kitchen.
+A: Right. You send a request, which is your order, and you get an answer back, which is your plate.
+B: And sometimes the answer is, we're out of soup.
+A: Sometimes it's exactly that. Let's pick an example we can keep all the way through. Imagine a pretend bike repair shop. It doesn't exist. Its website has a chat, powered by something like Kroverly.
+B: And a customer types, my chain keeps slipping, can somebody look at it?
+A: The chat collects their name and number. Now we want that saved in a spreadsheet, so the owner can see it. The chat and the spreadsheet are two separate apps.
+B: So how does one get the information into the other? Does it just shout?
+A: It asks through the spreadsheet's API. Please add a row with this name, this number and this problem. And the spreadsheet answers, done, or, no, and here's why.
+B: Hang on. In n8n there's already a box for spreadsheets. I don't see any API.
+A: It's in there. A ready-made box is like a waiter who already knows the menu. You pick what you want and it places the order for you.
+B: So why do I need to know about this at all?
+A: Because one day there's no ready-made box for the app you want. Or the box does something strange. Then you place the order yourself, usually with the H T T P request box.
+B: And if I understand the order, I can figure out what went wrong.
+A: That's the whole payoff. So, three steps. Find the address you call. Send what it needs, including your key. Read the answer and its status code.
+B: Slowly, please. Step one. An address?
+A: Every request has to go somewhere. It's a web address, a lot like the one you type into a browser. Often people call it an endpoint.
+B: Ugh, another word.
+A: It just means one particular door. One door adds a row. A different door reads the rows. A third one deletes a row.
+B: And how would I know which door is which?
+A: The app's API documentation. That's the menu, written out. It lists each door, what it does and what you have to bring.
+B: I've seen those pages. They're enormous.
+A: You don't read them like a story. Search for the one thing you want. For our bike shop, search for add a row, or append. Find that page and ignore the rest.
+B: Like finding the desserts and skipping straight there.
+A: Very like that. You'll also see a word next to the address, usually get or post. Get means show me something. Post means here's something new, take it.
+B: So our new bike customer is a post.
+A: Yes. Step two, send what it needs. The door has rules. Maybe it needs the name, the number and the problem, each under a particular label.
+B: What if I call it phone and it wants phone number?
+A: Then it may complain, or worse, quietly leave that column empty. Copy the labels exactly from the documentation.
+B: And the key? What's the key?
+A: It's a long secret string of letters that says who's asking. A bit like a house key. Whoever holds it can walk in and do things as you.
+B: So I shouldn't paste it into the chat on the website.
+A: Never. Not on the website, not in a screenshot, not in a message to a friend asking for help. In n8n, put it in the saved credentials, not typed loose inside a box.
+B: And if it does leak?
+A: Turn that key off and make a new one. Tell Justin right away. Embarrassing for five minutes is much better than somebody else using it.
+B: Where do I even get a key?
+A: From your account with that app. And since you're under eighteen, anything involving signing up, agreeing to terms or paying goes through a parent first. Some APIs can charge for use.
+B: Good to know before it surprises somebody. Okay, step three.
+A: Read the answer. Two parts. There's a status code, which is a three digit number, and there's the body, which is the actual reply.
+B: So the number is the face the waiter makes, and the body is what they say.
+A: I love that. Glance at the face first. A number starting with two is generally good news. Starting with four usually means something's off with your request. Starting with five means trouble on their side.
+B: And then why read the words too?
+A: Because the body often tells you the exact problem. Something like, missing field, phone number. People skip it and spend an hour guessing, when the answer was sitting right there.
+B: I feel personally called out, and I don't even have hours.
+A: Let's run the whole bike shop. Address, the add a row door on the spreadsheet. Send, name, number, chain keeps slipping, plus the key. Read, a good code, and a body describing the new row.
+B: And then I believe it?
+A: Then you open the spreadsheet and look. Trust the code, then check the row. The first few times especially.
+B: Now let me be the beginner who messes it up. What are the classic mistakes?
+A: First one, using get when the door wants post. You ask to see something when you meant to hand something over.
+B: Second?
+A: A key with an extra space on the end, because you copied it in a hurry. It looks perfect and gets refused.
+B: That's so petty.
+A: Computers are extremely petty. Third, testing with the real sheet full of real stuff. Make a test copy, and use a fake name, like Test Rider.
+B: And fourth, hammering it. Pressing run fifty times because it didn't work.
+A: Many APIs limit how often you can ask. If you keep banging on the door, it may tell you to go away for a while. Read the error, change one thing, try again.
+B: One thing at a time. Otherwise I won't know what fixed it.
+B: Before the check, can we act it out? I learn better when somebody's being silly.
+A: Sure. You're the spreadsheet. I'm the workflow. Knock knock.
+B: Who's there?
+A: A request. I'd like to add a row, please. Name, Test Rider.
+B: And who are you, exactly?
+A: Oh. I forgot my key.
+B: Then four oh one. Come back when you can prove who you are.
+A: Fine. Here's my key. Same order.
+B: Much better. But you wrote the number under a label I've never heard of.
+A: So what do I get?
+B: Depends on my mood. Maybe a complaint, maybe an empty column.
+A: That's a moody spreadsheet, but it's a fair picture. Now let me fix the label and send it again.
+B: Two hundred. Row added. Enjoy your soup.
+A: And that whole argument normally takes about a second, with no knocking.
+B: One thing I'm still fuzzy on. Is the answer written in normal sentences?
+A: Usually it's in a tidy format called jay son. It's pairs of labels and values. Name, then the name. Row, then the row number.
+B: Do I need to learn to write it?
+A: You need to be able to read it. Look for the label you care about and see what's next to it. That's most of the skill at the start.
+B: It looked like a pile of curly brackets last time.
+A: It does at first. n8n can show it to you as a table, which is much friendlier. Switch views and the pile turns into columns.
+B: And can the next step use what came back?
+A: Yes, that's the fun part. Say the answer includes the new row number. A later step can grab it and mention it in the alert to the owner.
+B: So one answer feeds the next request.
+A: And that's a huge part of what automation is. Ask, read, pass it along, ask again.
+B: Okay, another doubt. What if the answer never comes at all?
+A: Then you don't get a code, you get silence, and eventually the step gives up. That's called a timeout.
+B: Did it add the row or not?
+A: You don't know. So look in the sheet before sending it again, or you might add our cyclist twice.
+B: And Kroverly itself, does it have a menu?
+A: Anything that lets another program send it things is offering one. The door that receives the chat message is a small example. So you're on both sides, ordering and serving.
+B: So I should write down what my door expects.
+A: Great habit. What fields it needs and what it sends back. Future you, and Justin, will thank you.
+B: Alright, I'm ready to be tested.
+A: Now, check question. What do the codes two hundred, four oh one and five hundred mean? Say it out loud if you can.
+A: (pause)
+B: Two hundred, it worked. Four oh one, you aren't signed in properly. Five hundred, their side broke.
+A: And the useful bit is what you do next. Two hundred, check the result. Four oh one, look at your key. Five hundred, wait a little and try again.
+B: So five hundred isn't my fault.
+A: Usually it isn't. Though if it keeps happening, look at what you're sending too, just in case something odd is upsetting them.
+B: What's the task?
+A: Pick one app Kroverly uses and list three things its API can do. Just three. You don't have to build anything.
+B: How do I start in two minutes?
+A: Open your Kroverly workflow and choose one box that talks to another app. Then search for that app's name plus API documentation. Make sure you're on the company's own site.
+B: And then skim the list of doors.
+A: Write three of them in plain words. For a spreadsheet, maybe, add a row, read rows, change a cell. That's it, you've read a menu.
+B: Without ordering anything.
+A: Without ordering. Window shopping is completely allowed.
+B: Alright, give me the four things to keep.
+A: One, an API is a menu of things another app lets you ask for. Two, find the right door, then send exactly what it asks for.
+B: Three, the key is a secret, so keep it in credentials and never show it off.
+A: Four, read the number and the words, then go and check the result.
+B: And I can stop nodding now.
+A: You can nod and mean it. Massi, finish the course in the app, and go read one menu. See you next time.

@@ -1,0 +1,113 @@
+A: Welcome to the Lock In podcast. The course today is, record a sixty second demo. We're a pair of AI voices, and we're going to try very hard to be brief, which is not our natural gift.
+B: I could talk about being brief for an hour.
+A: Please don't. Here's the idea. A short video can explain Kroverly while you sleep.
+B: While I sleep. I like any job that happens while I sleep.
+A: You make it once. Then someone can watch it at midnight, or during lunch, and understand what you built without you standing there explaining.
+B: Okay, but why sixty seconds? I've got a lot of features. I want to show the settings page.
+A: Nobody has ever stayed up late wanting to see a settings page.
+B: Ouch.
+A: A stranger gives you a little bit of attention and takes it back fast. A short video asks for less, so more of it gets watched.
+B: So short is easier too. Less to record.
+A: That's the surprise. Short is harder than long. In a long video you can wander. In sixty seconds, every sentence has to earn its spot.
+B: Like packing one small bag instead of the whole closet.
+A: Exactly like that. You end up holding your favorite sweater and admitting it isn't coming.
+B: And my favorite sweater is the settings page.
+A: It stays home. So let's build one demo together, start to finish. The business is imaginary. Call it Frosty Fix, a one-person refrigerator repair shop.
+B: Run by?
+A: A repair person named Sam, who we just invented. Sam spends the day with their head behind fridges.
+B: So they can't answer questions on the website.
+A: Right. And the video has to show that in three parts. Show the problem in ten seconds. Show it working in forty. End with the result.
+B: Ten, forty, ten.
+A: That's it. Step one, the problem. Ten seconds.
+B: Okay, I'll try. Hello, my name is Massi, and today I'm very excited to share with you a project I've been working on for some time.
+A: That was about ten seconds.
+B: And I haven't said anything.
+A: Not one thing about the viewer. Try again, and start inside the problem.
+B: It's eight at night. Your fridge stops. You find a repair shop online, and nobody answers.
+A: Now I'm in it. I'm worried about my milk.
+B: Very worried. So the first words are the problem, not me.
+A: And you can put a picture with it. A web page with only a phone number, and a note that says, closed. Simple things you can mock up.
+B: Should I tell it from the customer's side or Sam's side?
+A: Depends who's watching. If the video is meant for a business owner like Sam, try Sam's side. You're under a fridge, and a customer just gave up on your website.
+B: Ah. Because Sam is the one who'd care about losing that job.
+A: Pick one viewer. One video, one person you're talking to.
+B: Step two, show it working. Forty seconds. That feels enormous now.
+A: It goes quickly. Show one conversation. The visitor opens the chat and types, my fridge is warm, can someone come tomorrow?
+B: And the chat answers from the facts Sam gave it.
+A: Right. Something like, sorry about that, we do fridge repairs on weekdays. Can I take your name and number so Sam can confirm a time?
+B: Notice it didn't promise a time.
+A: Good catch. It only says what's true. A demo that shows your product making things up is a bad demo.
+B: Then the visitor types their details.
+A: Fake ones. A made-up name and a pretend number. Never a real person's information on screen.
+B: And then?
+A: Then the good part. Cut to Sam's side. The saved details appear, name, number, and, warm fridge, wants tomorrow.
+B: Oh, that's the moment. Chatting is nice, but the owner getting the note is the whole point.
+A: Don't skip it. Many demos show the chat and stop. The viewer is left thinking, okay, and then where did it go?
+B: What should I leave out of those forty seconds?
+A: Logging in. Loading screens. Your n8n workflow with all the little boxes.
+B: But the little boxes are beautiful. I made them.
+A: They're for you. Sam doesn't care how the pipes run. Sam cares that water comes out.
+B: Fine. Can I speed up the typing?
+A: Yes, trim the waiting. Just don't make it look faster than it really answers, in a way that fools people. You can cut dead time and still be honest.
+B: Step three, end with the result. Isn't the saved note the result?
+A: It's close. The result is what it means for Sam. You finish your repair, you check your messages, and there's your next job request waiting.
+B: That's a nice picture. Could I say, you'll double your bookings?
+A: No. You don't know that. Kroverly hasn't launched and has no customers, so you have no results to report.
+B: Right. So what can I honestly say?
+A: What it does. Answers common questions, saves the details, so you can call back. And you can add, this is a demo with a made-up business.
+B: Do I ask the viewer to buy?
+A: Not now. It's not launched. You can end with, I'm still building this, and I'd love feedback.
+B: Feedback is a much friendlier thing to ask for.
+A: Now let's talk about the script, because this is where the sixty seconds are won. Write every word before you record.
+B: I was going to wing it.
+A: And your sixty seconds would be three minutes and a lot of, um, so, basically.
+B: That is exactly what would happen. How many words fit?
+A: Fewer than you think. Try to stay around a hundred and twenty. You need little gaps so people can look at the screen.
+B: So I don't talk the whole time.
+A: Please don't. When the saved note appears, hush for two seconds. Let them read it.
+B: Silence as a feature.
+A: Then read your script out loud with a timer running. Out loud, not in your head.
+B: What's the difference?
+A: In your head you're a very fast reader who never trips. Out loud you have to breathe.
+B: Rude of breathing. What about sound and captions?
+A: Add captions. Lots of people watch with the sound off, and some can't hear it at all. Keep them big and easy to read.
+B: And gear? Do I need a fancy microphone?
+A: No. Record your screen with whatever you've got. Sit in a quiet room, speak close to the phone or laptop, and zoom in so the text is readable.
+B: If it's going to be public, anything else?
+A: Look around the screen before you record. Close other tabs. Hide notifications, keys, emails, anything personal. And if you want to post it, check with a parent first.
+B: Because a message can pop up right in the middle.
+A: And it always picks the worst message. So, mistakes. What would you watch for?
+B: Starting with a long hello. Showing every feature. Promising results. And recording forty takes to get it perfect.
+A: That last one is real. Do three takes, pick the best, move on. A small stumble is fine. People aren't grading you.
+B: And not testing it on anyone.
+A: Yes. Show it to someone who doesn't know the project, once. Then ask, what does this thing do?
+B: And if they say, um, something with fridges?
+A: Then you've learned the problem and the result weren't clear. Fix those two parts first.
+B: Don't explain it to them.
+A: Don't explain. The video has to do it alone, because at midnight you won't be there.
+B: Can we hear the whole thing once, start to finish? I want to know what sixty seconds sounds like.
+A: Sure. Problem first. You're Sam, under a fridge. Someone visits your website with warm milk and a question. Nobody answers, so they go looking elsewhere.
+B: That's the ten. Now the forty. Here, a chat answers them. They ask if someone can come tomorrow. It says fridge repairs happen on weekdays, and asks for a name and number.
+A: Then they type the pretend details, and you say, watch what Sam sees.
+B: And the screen switches. Name, number, warm fridge, wants tomorrow. And I stop talking.
+A: Beautiful. Then the last ten. Sam finishes the job, checks the list, and calls back. This is a demo with a made-up business, and I'd love your feedback.
+B: That didn't even feel rushed.
+A: Because there's one visitor, one question and one result. The moment you add a second story, it gets crowded.
+B: What if I have two good features?
+A: Then you have two videos. That's a nice problem. Make this one first and see what people ask about.
+B: The settings page is not getting a video.
+A: Let's not rule out a very short one. Five seconds. Here it is. Goodbye.
+B: Okay, here's the check question. Your script runs to ninety seconds. What do you cut first? Have a think.
+A: (pause)
+B: The intro. Start with the problem. Your name, how excited you are, how long you've worked on it, all of that can go.
+A: If it's still long after that, cut a feature. Keep the one conversation and the saved note.
+B: Never cut the saved note.
+A: So here's the task. Write the script for a sixty second Kroverly demo, and time yourself reading it.
+B: And the two minute start?
+A: Write three lines on a page. Problem, ten. Working, forty. Result, ten. Then fill in just the first one, one or two sentences.
+B: It's eight at night and your fridge stops. There. I started.
+A: You can't have mine, choose your own business. A salon, a plumber, anything imaginary.
+B: Fine. Four points to take away. Start with the problem, not yourself. Show one conversation and where the details end up. Say only what's true. And read it out loud with a timer.
+A: And we did this whole episode without one look at the settings page.
+B: It's crying quietly.
+A: It'll cope. Write your script, then finish the course in the app. Keep it short.

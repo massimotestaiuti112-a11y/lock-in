@@ -1,0 +1,124 @@
+A: Welcome to the Lock In podcast. This course is called spot the hidden competitor. Two AI voices here, and we're going looking for someone sneaky.
+B: Is it another AI receptionist? We could peek through their website.
+A: No. This rival often has no website at all.
+B: No logo?
+A: No logo, no ads, no team. And it wins all the time.
+B: I'm a bit scared. What is it?
+A: It's whatever the business does right now. Voicemail. A family member picking up. Or just letting the call go.
+B: Letting it go is a competitor? It isn't even doing anything.
+A: That's what makes it tough. Doing nothing is free, takes no setup and never crashes.
+B: When you put it like that, I'd buy it.
+A: Lots of people do, every day. So if you want someone to change, your real job is to beat what they've already got.
+B: Not the fancy product down the street.
+A: Sometimes that too. But often the biggest rival is a greeting that says, leave a message after the beep.
+B: Let's have a business to picture.
+A: An imaginary barber shop. The owner is Marco, who we've invented this minute.
+B: Hello, Marco.
+A: Three steps. One, list every way they handle calls today. Two, write what's good about each one. Three, write why someone would switch.
+B: Step one. Marco's got a phone. It rings. Done.
+A: Keep looking. What happens when he's halfway through a haircut?
+B: He lets it ring and it goes to voicemail.
+A: That's one. What else?
+B: Sometimes he answers with the clippers still buzzing.
+A: Two. He interrupts the haircut.
+B: Maybe his sister picks up on busy days.
+A: Three. Imaginary sister, very helpful.
+B: People might text him.
+A: Four. And what if nobody does anything and the caller hangs up?
+B: Five, lose the call. Do I really write that as a way of handling it?
+A: Yes, because it's what happens. And there might be more. A note on the door with opening hours. A social page where people send messages. Walk ins.
+B: Walk ins! People who skip the whole phone thing.
+A: Right. Anything that gets the customer's question answered, or lets it drop, goes on the list.
+B: Step two. What's good about each. This is going to hurt, because I want them to be bad.
+A: That's exactly why it's useful. Voicemail. Go.
+B: Um. It's old?
+A: Try harder. Why has Marco kept it?
+B: It's free, or it feels free. It comes with the phone.
+A: And?
+B: He knows how it works. No password to lose.
+A: And for the caller?
+B: They can explain in their own voice. Marco can hear if they sound upset.
+A: That's really good. A tone of voice tells you a lot, and a typed message doesn't.
+B: I'm starting to like voicemail. This is a problem.
+A: It's fine to like it. Do the sister.
+B: A real person. She knows the regulars. She can say, oh, you're the one with the cowlick, come at four.
+A: A chat won't do that. Put it down honestly. And answering it himself?
+B: The customer gets an answer right then. That's the best one for the caller.
+A: And losing the call, what's good about that?
+B: Nothing!
+A: Really?
+B: Well. He finishes the haircut in peace. The person in the chair gets his full attention.
+A: There it is. That's a real benefit, and if Marco's book is full, he might be completely fine missing a few.
+B: So some people shouldn't switch.
+A: Some shouldn't, and it's good to know which. You'd waste a lot of effort trying to convince a fully booked barber to chase more callers.
+B: Step three. Why would someone switch? Because AI is the future.
+A: Marco's holding scissors. He doesn't care about the future. What goes wrong with voicemail for him?
+B: People hang up without leaving a message.
+A: Some do. It's a guess how many, so call it a guess. What else?
+B: The ones who do leave a message mumble their number.
+A: Lovely detail. And for a caller who just wants to know if he's open Monday?
+B: They leave a message and wait hours for a one word answer.
+A: And there's your opening. Kroverly is a website chat. It can answer that question right then and save the person's details.
+B: So why switch? To answer simple questions straight away and to have typed names and numbers to come back to.
+A: Good. Now be careful. Does Kroverly answer Marco's phone?
+B: No. It's on the website.
+A: So it doesn't replace voicemail for people who call. It helps the people who look him up online.
+B: That's a smaller claim.
+A: And a true one. Say switch, but maybe what you mean is add. Keep voicemail, and put the chat on the website too.
+B: Oh, that's much easier to say yes to. He doesn't have to give anything up.
+A: Changing habits is work. Adding a helper beside the habit is less work. Still some, so don't pretend it's zero.
+B: What work is left for Marco?
+A: Someone has to give the chat the right facts, and someone has to look at the saved messages. If nobody looks, it's voicemail with extra steps.
+B: A very fancy box nobody opens.
+A: So one reason to switch has to include, you'll actually see it. That's worth thinking about when you build.
+B: What if Marco says, my customers are old school, they won't type?
+A: Then maybe he's right. You don't know his customers. You could ask what kind of questions come by phone, but don't argue him out of what he sees every day.
+B: Can we follow one caller through two versions? Old way and new way. It's nine in the evening. An imaginary dad wants to know if Marco cuts kids' hair on Saturdays. Old way. He calls, gets the greeting, and thinks, I'll try tomorrow.
+A: Maybe he does try tomorrow, and it's all fine.
+B: Or tomorrow he walks past a different barber.
+A: Could be either. Don't pick the sad one just because it helps you.
+B: New way. He's on the website, types the question, and gets an answer. Yes, Saturdays, here are the hours.
+A: And if he wants a time held?
+B: It takes his name and number, and says Marco will see the message. It doesn't invent a booking.
+A: Notice where the new way only works if something's true. He has to visit the website. The hours have to be right. Marco has to look.
+B: So there are three ifs hiding in my lovely new way. He visits, the hours are right, and somebody looks.
+A: Write them next to your reason to switch, and you'll know what to test and what to build next.
+B: Common mistakes. I'll go first. Making fun of what they do now.
+A: Yes. You're still using voicemail? Marco chose that. If you call it silly, you're calling him silly.
+B: Second?
+A: Writing a fake good point. Voicemail is free, but who cares. That isn't honest listing, that's setting up a pushover.
+B: A straw voicemail.
+A: And if you only fight the straw one, the real one beats you.
+B: Third?
+A: Forgetting the cost of switching. Even if yours is better, they need a reason big enough to bother. A tiny bit better usually isn't.
+B: Fourth, promising things to win. Like, you'll never lose a customer again.
+A: You can't promise that. Someone can still ignore the chat or call somebody else. Say what it does, not what you wish it did.
+B: What about emergencies? Imagine it's a heating company instead, and they use voicemail.
+A: Then think about a caller who smells gas. A greeting or a chat should tell them to leave and call nine one one or the gas company. Nobody should be leaving a message and waiting.
+B: That's one place where the current way might need fixing no matter what.
+A: And it's not a sales point. It's just the right thing.
+B: Let's sum Marco up. Voicemail, free and familiar, but people may hang up. Sister, warm and clever, but not always around. Answering himself, instant, but it breaks up a haircut. Losing the call, peaceful, but that customer may be gone.
+A: And Kroverly?
+B: Answers website visitors any time and saves their details, but it needs setting up and checking.
+A: Look, you gave your own thing a but. That's the sign you did this properly.
+B: It hurt a little.
+A: Growth. Check question. Why list what's good about voicemail? Have a think first.
+A: (pause)
+B: Because it's free and familiar. If you can't beat that clearly, they won't switch.
+A: Clearly is the word. If Marco has to squint to see why yours is better, he'll keep the beep.
+B: And the task?
+A: Write one honest reason to keep voicemail, then one stronger reason to use Kroverly.
+B: Two minute start, please.
+A: Finish this sentence on paper. I'd keep my voicemail because. Write it as if you're the owner and you're a bit grumpy about new things.
+B: I'd keep my voicemail because it's free, I understand it, and my regulars are used to it.
+A: Great. Now underneath, answer that owner. Yes, and here's what it can't do for you.
+B: It can't answer someone's question on your website at night. The chat can, and it saves their number for the morning.
+A: Now test your stronger reason. Is it true today, and can you show it? Try it on your own demo. No contacting businesses, Kroverly hasn't launched.
+B: And if my reason isn't stronger?
+A: Then you've found your next job, which is making it stronger. That's a useful thing to know. Put both sentences in the blue box.
+B: Four points. One, the biggest rival is often what they already do.
+A: Two, list every way, including doing nothing.
+B: Three, be fair about what's good in each one.
+A: Four, offer a clear reason, and remember adding can be easier than switching.
+B: Marco, keep the voicemail for now.
+A: He was going to anyway. Write your two reasons, then finish the course in the app. Until next time.

@@ -1,0 +1,114 @@
+A: Welcome to the Lock In podcast. The course is track three numbers. We're two AI voices, and that's already one number you can track.
+B: Two voices. Trending flat. Very stable.
+A: Lovely. So, Massi, if I asked you right now, is Kroverly going well, what would you say?
+B: Probably, yeah, I think so?
+A: That's what I'd say. And it'd depend on whether my last test worked.
+B: Right. One good chat and everything's amazing. One weird reply and the whole project's doomed.
+A: I've had both of those on the same evening.
+B: That's why numbers help. But here's the other trap. You find out you can count things, and you count everything. Chats, messages, words per reply, colours tried, hours, snacks.
+A: The snack number is going up.
+B: And now you've got a giant sheet you never read. You can't watch everything. Three numbers will tell you if it's going well.
+A: Why three?
+B: It's small enough to remember and fill in quickly, and big enough that one number can't fool you. There's nothing magic about it.
+A: How can one number fool me?
+B: Say you only count features added. It climbs every week. Looks great. Meanwhile half of them are broken.
+A: Oh. So the three watch each other.
+B: Exactly. The steps are, pick one for quality, one for progress, one for money. Write them once a week. Look for the trend.
+A: Let's make up an example to carry through. An imaginary plumber's website, with a receptionist on it. None of it's real.
+B: Good. Step one, quality. What tells you it does its job properly?
+A: How good the answers are.
+B: And how would you count good?
+A: I'd read them and feel it.
+B: Feelings change with your mood. Make it something you can tally. Write twenty test questions once, with the right answer next to each. Then count how many it passes.
+A: So, do you fix leaking taps, and the right answer is yes. What do you charge to replace a boiler, and the right answer is, I don't know, can I take your number.
+B: And what counts as a pass for that second one?
+A: It doesn't invent a price.
+B: Perfect. So quality is, test chats passed out of twenty. Keep the same twenty so this week compares with last week.
+A: Can I add harder ones later?
+B: Sure, but note it. If you go from twenty easy ones to twenty nasty ones, the number drops and nothing got worse. Write, new questions this week.
+A: Let me try running the test. Question one, do you fix leaking taps? It says, yes, we do, would you like someone to call you?
+B: Pass. Next.
+A: Question two, the boiler price. It says, usually somewhere around the cost of a new fridge.
+B: Oh, that's a fail. Friendly, confident and completely invented.
+A: It sounded so nice, though.
+B: Which is why you wrote the right answer down first. Then the nice voice can't talk you into a pass. No half points either. It passed or it didn't.
+A: And half right answers?
+B: Fail, with a note. Gave the right hours and then made up a holiday. A customer can't tell which half to believe.
+A: Second one, progress. Hours worked?
+B: Hours tell you that you sat there. I've sat in front of plenty of things. What moved?
+A: Bugs fixed.
+B: Not bad. Or bugs still open. Or items on your launch list that are done. Pick the one that shows the distance left.
+A: For the plumber, I like bugs still open. Lead didn't save, greeting shows twice, and it gets confused about weekends. That's three.
+B: And if you find two more this week?
+A: It goes to five, and I feel terrible.
+B: You found them before a customer did. A rising bug count after a big testing session is good news wearing a bad hat.
+A: So the number needs a little note.
+B: One line. Went up because I tested weekends. Then it won't scare you.
+A: And if I want the number to look nice, I could just not write a bug down.
+B: You could, and the only person fooled is you. Also decide what counts. Something a visitor would notice or that loses information counts. I'd prefer a rounder button is an idea, not a bug.
+A: Can progress be, how many things I learned?
+B: You should learn lots. It's just slippery to count. What's one thing learned? A button? All of n8n?
+A: Fair. So count things that are finished, or things still broken.
+B: And finished means finished. Tested and working. Ninety percent done counts as not done, or the number fills up with nearlys.
+A: I own a lot of nearlys.
+B: Everyone does. They're very comfortable.
+A: Third one, money. There's no money. Nothing's launched and there are no customers.
+B: Right, and you don't need money coming in to have a money number. What's going out?
+A: Monthly cost. What the tools cost to run.
+B: That one. Add up whatever the project really costs each month. If it's nothing right now, write zero.
+A: Who checks that? I don't want to go poking around in billing.
+B: Sit with a parent and look together. Accounts and payments are theirs to be part of. You just write the total down.
+A: And why care, if it's small?
+B: Because small things creep. Something gets switched on for a test and forgotten. A weekly look catches it early.
+A: Is there such a thing as a good cost?
+B: For now, a cost you know about and a parent agreed to. That's it. I'm not going to tell you what anything should cost.
+A: And if it's higher than last week?
+B: Find out why, together. Did you add something? Do you still use it? Then the grown-up helps decide what to do about it.
+A: Step two, write them once a week. Why not every day? I'm keen.
+B: Day to day they barely move, or they jump around. You'd be reading noise. Once a week gives your work time to show.
+A: Where do I put it?
+B: A tiny table. Date, tests passed, bugs open, cost. One row a week. That's the whole system.
+A: Could I automate it? Build a whole dashboard in n8n?
+B: You could spend three weekends on a dashboard showing three numbers you could type in ninety seconds.
+A: That does sound like me.
+B: Type them. If it ever becomes a real chore, think again.
+A: When in the week do I write them?
+B: Same time each time. Sunday, after you've had breakfast and before you start anything. Run the twenty, count the bugs, check the cost when you can.
+A: Running twenty questions takes a while.
+B: A little while. It's also your best check that this week's changes didn't break last week's good stuff. You'd want that anyway.
+A: And if I skip a week?
+B: Leave the gap and carry on. Don't fill it in from memory. A guessed row looks exactly like a real one, and later you'll believe it.
+A: Step three, look for the trend. So let's say the plumber numbers. Week one, twelve passed, six bugs. Week two, fifteen passed, five bugs. Week three, fourteen passed, four bugs.
+B: Made-up numbers, nicely done. What do you see?
+A: Week three, tests went down. Panic?
+B: Look at all the rows.
+A: Twelve, fifteen, fourteen. It's up overall.
+B: One small dip is a wobble. If it goes fifteen, fourteen, eleven, nine, that's a direction, and you go find out why.
+A: So one row is a dot and several rows are a story.
+B: I like that. And when you look, ask one question. What will I do about it this week?
+A: Like, bugs are stuck at four for ages, so this week I fix bugs and add nothing.
+B: Yes. If a number can never change what you do, swap it for one that can.
+A: What if all three look great?
+B: Enjoy it for a minute. Then ask whether the test has got too easy. Try a typo, two questions at once, somebody upset. If it still passes, you've earned the smile.
+A: And if one's great and one's awful? Tests are all passing but bugs keep piling up.
+B: Then your questions aren't hitting the places that break. Turn a couple of those bugs into test questions. Now the numbers agree with real life again.
+A: What mistakes do people make?
+B: Picking numbers that only go up. Total test chats ever run. It can't go down, so it can't warn you.
+A: It does look very impressive.
+B: Very impressive, says nothing. Another one, changing numbers every week because you found a shinier one. Then you never get a trend.
+A: And if the numbers are bad, I might just stop writing them.
+B: That's the big one. The week you don't want to look is the week it's most useful. A bad number isn't a grade on you. It's a map.
+A: Do I share them with Justin?
+B: Yes. It's a quick, calm thing to talk about. Tests dropped, any idea why? Much nicer than, I feel like it's broken.
+A: And later, after launch, do the numbers stay the same?
+B: They'll probably change, once there are real people. Something like questions it couldn't answer. That's a later job. For now, stick with the ones you can count today.
+A: Check question. Give an example of three numbers before you have customers.
+A: (pause)
+B: Test chats passed, bugs still open and monthly cost. Quality, progress, money. All countable tonight, with nobody else involved.
+A: Task. Choose Kroverly's three pre-launch numbers and write today's values.
+B: Two-minute start. Make a note with today's date. Under it write, passed, open, cost. Fill in whatever you know right now.
+A: And if I haven't written the twenty questions yet?
+B: Write five tonight and run them. Grow it to twenty this week. A rough first row beats a perfect row that never appears. And put the cost down as ask a parent until you've checked.
+A: Four points. One, three numbers, not thirty. Two, quality, progress, money. Three, once a week. Four, watch the direction, then do something about it.
+B: And keep the snack number private.
+A: Finish the course in the app, and put your first row in. See you.

@@ -1,0 +1,125 @@
+A: This is the Lock In podcast, and today's course is, test on real phones. Quick heads up, we're two AI voices. Neither of us has thumbs.
+B: Which makes us the worst possible phone testers. We'll have to borrow yours.
+A: Here's the idea. Most people will see your thing on a phone. And small screens and slow internet change everything.
+B: But I built it on a laptop. It looks great on the laptop.
+A: On a big screen, with fast Wi-Fi, a mouse, and a chair. Now picture who's really using it.
+B: Go on.
+A: Let's make one up. An imaginary bakery with a chat on its website, a bit like Kroverly. A customer wants to order a birthday cake. They're on the bus, holding a bag, phone in one hand.
+B: And the bus goes into a tunnel.
+A: And the bus goes into a tunnel. That's your real test room. Not your desk.
+B: My laptop can shrink the window to look like a phone, though. Isn't that enough?
+A: It helps for a first look. But it can't show you the keyboard popping up, or your thumb missing a button, or a weak signal. A pretend phone never drops your cake order in a tunnel.
+B: Okay. Step one.
+A: Open it on an iPhone and an Android, if you can.
+B: Why both? A website's a website.
+A: Mostly, yes. But they can use different browsers, and the screens come in different sizes. Something that fits on one can spill off another.
+B: I only have one phone.
+A: That's fine. Test on yours, then borrow one for a few minutes. Ask someone at home. Or ask Justin to open it on theirs and send you screenshots.
+B: And what am I looking for on the bakery chat?
+A: Start at the very first second. Can you even find the chat button? Is it covering something important, like the menu or the phone number?
+B: A chat bubble sitting right on top of the order button. Very helpful.
+A: It happens a lot. Then open it. Does the chat fit the screen? Can you close it again?
+B: Oh, the little X that you can't tap. I hate that.
+A: Everybody does. Then read the first message. On a phone, one friendly paragraph on a laptop becomes a wall you have to scroll.
+B: So shorter messages.
+A: Usually. If the bakery's welcome takes up the whole screen before anyone's typed a word, cut it to two lines.
+B: Step two.
+A: Use cell data, not Wi-Fi.
+B: What difference does that make? It's all internet.
+A: At home, your Wi-Fi is probably quick and steady. Out in the world, the signal comes and goes. So turn Wi-Fi off, and if you can, try it somewhere with a weak signal. Like a back room.
+B: Careful with data though. What if the plan's small?
+A: Good thought. Five minutes of chatting is usually light, but if you're not sure, ask whoever pays the phone bill.
+B: And what should I watch for?
+A: Waiting. You ask, can I get a chocolate cake for Saturday, and then nothing. How long before you feel like it's broken?
+B: Honestly? About four seconds.
+A: So does anything show that it's thinking? Three little dots, or a short, one moment. Without that, people type again.
+B: Can you do that? Send a second message while it's still working?
+A: Try it. You might get two answers, or two saved leads. And here's the big one. Lose the signal on purpose. Turn on airplane mode, then press send.
+B: In the tunnel.
+A: In the tunnel. What happens? The good answer is, that didn't send, try again. And your typed message is still there.
+B: And the bad answer is that it looks sent and it's gone.
+A: The customer thinks the cake is ordered. Saturday arrives. No cake.
+B: That's a sad birthday.
+A: So check the saved side too. After your test, look in your sheet. Did the message really arrive?
+B: Step three.
+A: Use it one-handed.
+B: That sounds silly. I use two hands.
+A: Your customer might be holding a baby, a leash, a coffee or a bus pole. Put your other hand behind your back and order the cake.
+B: Okay, I'm doing it in my head. My thumb can't reach the top corner.
+A: And the close button is in the top corner. So can you still get out? Is the send button big enough to hit the first time?
+B: How big is big enough?
+A: Simple test. If you miss it even once or twice while being relaxed, it's too small. You know where it is, and a customer doesn't.
+B: And typing?
+A: This is where it gets interesting. The keyboard slides up and takes a big chunk of the screen. Can you still see the box you're typing in? Can you see the question you're answering?
+B: So the bakery asks, what day do you need it, and the keyboard hides the question.
+A: And you're typing blind. Also, when it asks for a phone number, does the number pad show up, or the full keyboard?
+B: I didn't know you could choose that.
+A: You can, and it's usually a small setting on the input box. Ask your builder tool or an AI helper how to set it. It saves the customer a lot of fiddling.
+B: What about turning the phone sideways?
+A: Worth ten seconds. Turn it, see if anything vanishes, turn it back.
+B: Can we do the whole bakery order once, start to finish? I want to feel the bus.
+A: Let's. You're the customer. I'm the made up chat. You open the bakery page on your phone.
+B: I see a cake, a menu, and a chat bubble. The bubble's on top of the order button.
+A: That's note one. What do you write down?
+B: Chat bubble covers order button.
+A: Good. Now tap the bubble.
+B: It opens. There's a big welcome message about the bakery's history.
+A: Can you see where to type?
+B: I have to scroll. Note two, welcome too long. I just want cake.
+A: You tap the box. The keyboard comes up.
+B: And now I can't see the question it asked. What was it? Something about a date?
+A: Note three. You type Saturday anyway, with one thumb.
+B: I typed Satirday.
+A: Does it understand?
+B: Let's say yes. Good for it.
+A: Now it asks for your number, and the bus goes into the tunnel.
+B: I press send. The little message just sits there. Nothing says it failed.
+A: How long do you wait?
+B: I give up and close the page. I'll buy a cake somewhere else.
+A: And the owner never knew you existed. That's the scary part. There's no complaint. There's just no cake order.
+B: Okay, so that's four notes from one order. Which three do I fix?
+A: Ask which ones stop the order. The silent failed message, for sure. The hidden question. And the bubble sitting on the order button.
+B: And the long welcome?
+A: Put it on the list. It's annoying, but you could still buy the cake.
+B: How would I fix the silent one? I'm not a phone expert.
+A: Describe it plainly to your builder tool or an AI helper. On a phone with no signal, a message seems to send but doesn't arrive. I want it to say so and keep the text.
+B: That's just what I saw, written down.
+A: That's why good notes matter. Then repeat the exact same test. Airplane mode, send, watch.
+B: And check the keyboard one again too.
+A: Yes, on both phones if you've got them. A fix for one screen can push something off another.
+B: I'd have called it finished from my desk.
+A: Everybody would. It isn't carelessness. Your desk just can't show you a bus.
+B: Should I also try it with the text set really large? My grandma's phone has giant letters.
+A: Great test. Turn up the text size in the phone settings, and open the chat again. Watch for buttons pushed off the screen and words overlapping.
+B: And put it back after.
+A: Unless you like it. Some people do. And if you borrowed the phone, definitely put it back.
+B: Okay. Common mistakes. Hit me.
+A: One. Testing only on your own phone and calling it done. Your screen is one screen.
+B: Two?
+A: Testing on your home Wi-Fi, sitting down, with both hands. That's your desk again, just smaller.
+B: I was absolutely going to do that.
+A: Three. Being too kind. You know the button's there, so you hunt for it and forgive it. Pretend you've never seen this page.
+B: Four?
+A: Looking but not finishing. You open the chat, it looks nice, and you close it. Go all the way through, until the lead lands where it should.
+B: And five, I'd guess, is testing once and never again.
+A: Yes. Change the design, pick up the phone again. It takes a few minutes.
+B: One more doubt. What if I find fifteen problems and feel terrible?
+A: Then you sort them. Anything that stops someone finishing goes first. A color you don't love can wait a long time.
+B: Alright, check question.
+A: What usually breaks first on phones?
+A: (pause)
+B: Buttons that are too small. Text that gets cut off. And the keyboard covering the message box.
+A: That's it. And notice that none of those show up as an error. Your system says everything's fine while a person is stuck.
+B: So only a thumb can find them.
+A: Here's your task. Use Kroverly's chat on your phone for five minutes and write three fixes.
+B: Exactly three?
+A: Three is enough to be useful and small enough to do. Write them so you'd understand next week. Not, chat is weird. Write, keyboard hides the last question when I type.
+B: How do I start in two minutes?
+A: Pick up your phone, turn off Wi-Fi, and open the page where the chat lives. Then pretend you're a customer with one question, and type it with one thumb.
+B: And the screenshots?
+A: Take one whenever something annoys you. A picture saves you explaining. Just use fake names and numbers while you test.
+B: Kroverly isn't launched yet, so nobody's been stuck in a tunnel.
+A: And now's a great time to make sure nobody will be. Four points to take with you. One, your customer is on a phone, so test there. Two, turn off Wi-Fi and feel the waiting. Three, one hand, one thumb. Four, watch the keyboard, the buttons and the cut off text.
+B: And spare a thought for the birthday cake.
+A: Always. Go do your five minutes, write your three fixes, then finish the course in the app.
+B: With one hand. For science.

@@ -1,0 +1,121 @@
+A: Welcome to the Lock In podcast. The course is called, collect less data. We're two AI voices, and we promise not to ask for your shoe size.
+B: I was going to give it to you, too. I'll fill in anything.
+A: Lots of people will, and that's why the builder has to be the careful one. Here's the idea. Data you never collected can't be stolen.
+B: That sounds too obvious to be a course.
+A: Obvious, and very easy to forget. Because when you build a form, adding a box is free. Takes ten seconds. And you think, might be handy.
+B: Birthday? Might be handy. Home address? Sure. Favorite color?
+A: And now you're looking after all of it. Forever, unless you do something about it.
+B: Looking after it how?
+A: If your sheet gets opened by the wrong person, everything in it goes. A phone number is bad enough. A phone number plus address plus birthday is much worse.
+B: Give me our example.
+A: An imaginary window cleaner. It's made up. They have a chat on their website, like Kroverly, and a lead form. It asks for full name, email, phone, home address, date of birth, how did you hear about us, and message.
+B: That's a lot of questions to get your windows washed.
+A: And each one is a little reason to give up halfway. So asking less is kinder, and often you get more finished forms.
+B: Alright, what are the steps?
+A: List everything you collect. Write why you need each one. Drop anything without a good reason.
+B: Step one. Easy. It's the seven boxes.
+A: Is it? The boxes are only what you ask for on purpose. What else gets saved?
+B: Um. The chat itself?
+A: The whole conversation. And people say all sorts in a chat. I'm away next week, the key's under the mat.
+B: Oh no. And that's now in the window cleaner's sheet.
+A: And probably in your run history in n8n, too. Maybe in an email that went to the owner. Maybe in a test copy you made.
+B: So the same number lives in four places.
+A: Which is why step one is a walk. Follow one fake lead from the form to every place it lands. Write down each thing, and each place.
+B: What about stuff I didn't even choose to collect?
+A: Some tools quietly record things like the time, or details about the device. Look at what actually shows up in the row, not what you think is there.
+B: Step two. Write why you need each one.
+A: One sentence per item, and it has to name something that really happens. Let's go through the window cleaner. You be the builder defending your boxes.
+B: Ready. Name.
+A: Why?
+B: So the owner can say, hi, is this Alex, when they call.
+A: Good reason. Though do you need the full name?
+B: No. First name would do. Next, phone.
+A: Why?
+B: To call them back. That's the whole point.
+A: Keep. Email?
+B: In case they don't answer the phone?
+A: Then maybe ask for one way to reach them, and let them choose which. You don't need both.
+B: Ooh. Okay. Home address. You can't clean a window you can't find!
+A: True, when there's a job booked. Do you need it in the very first message?
+B: I guess the owner could ask on the call. Or I could ask just for the area, to see if they cover it.
+A: Nice. Date of birth.
+B: So we can send a birthday message?
+A: Is the window cleaner doing that?
+B: The window cleaner has never once thought about that.
+A: Then there's no reason. How did you hear about us?
+B: That one's useful for the owner. Sometimes.
+A: Then ask the owner. If they'll look at it and do something with it, keep it, maybe as optional. If it just sits there, drop it.
+B: So, might be useful one day, isn't a reason.
+A: That's the sentence to watch for. Step three. Drop anything without a good reason.
+B: And we end up with what?
+A: First name, one way to contact them, and what they need. Three boxes instead of seven.
+B: That's a much nicer form. I'd actually finish that.
+A: And dropping means really dropping. Take the box off the form, remove it from the workflow, and clear out the old column if nothing needs it.
+B: What if I delete something and then want it?
+A: You can add a box later, when there's a real reason. That's easy. Taking back leaked data isn't.
+B: What about old leads? Do they stay forever?
+A: Decide how long. For example, delete leads some months after they're dealt with. The business may have rules it has to follow, so that's a talk with the owner and an adult.
+B: What about the chat? I can't stop people typing their life story.
+A: You can't stop it, but you can avoid asking for it. And the chat can say, please don't share passwords, card numbers or private details here.
+B: And if they do anyway?
+A: Then think about whether that needs to be kept, and where. Fewer copies is better.
+B: Can we follow one customer through the window cleaner's new form? I want to see if it still works.
+A: Good test. You're an imaginary customer called Jo. You want your front windows done.
+B: I see three boxes. First name, how to reach you, what do you need.
+A: Fill them in.
+B: Jo. A phone number. Front windows, two floors.
+A: The owner gets that. Can they do their job?
+B: They can call Jo, say hi by name, and they know roughly what the work is.
+A: And the address?
+B: They ask on the phone, once Jo wants to book.
+A: So the address only gets collected from people who become real jobs. All the people just asking about price never hand it over.
+B: Oh, that's a big difference. Most of those would never book.
+A: Some won't, and now you're not sitting on their home addresses.
+B: But what if the owner says, I want everything up front? They're the customer.
+A: Then talk it through kindly. Ask them, what do you do with the birthday? If there's a real answer, fine.
+B: And if the answer is, I don't know, it was on my old form?
+A: Then explain the trade. A shorter form is easier to finish, and there's less to lose if something goes wrong.
+B: That's a better pitch than, data is scary.
+A: Much better. Now, do the same walk for Jo's message. Where did it go?
+B: The sheet. The email to the owner. The run history.
+A: So can the email be smaller? Maybe it only says, new lead from Jo, open the sheet.
+B: Then the phone number doesn't sit in an inbox forever.
+A: It's a choice. The owner might prefer the number right there so they can tap and call. Weigh it up, and decide on purpose.
+B: And the run history?
+A: Many tools let you choose how long old runs are kept, or whether successful ones are saved at all. Check what yours does. Keep enough to fix problems.
+B: And my test copies from building it?
+A: Clear them out. Especially if you ever pasted something real into them.
+B: Is this really a beginner thing? It feels like a big company thing.
+A: It's easier for a beginner. You've got one small form. Trimming it now takes a few minutes. Trimming it after it's full of people's details is a lot more work.
+B: So every new box from now on has to get past me.
+A: You're the doorkeeper. Ask it, what's your because?
+B: Common mistakes.
+A: One, copying a big form from somewhere else because it looks professional. Two, forgetting the hidden places, like logs, emails and test sheets.
+B: Three?
+A: Testing with real people's details. Use invented ones. Four, asking for something sensitive just in case. Health, age, identity numbers. If you don't truly need it, don't touch it.
+B: Five?
+A: Removing the box from the page but leaving the old column full of birthdays.
+B: The ghost column.
+A: Spooky and risky.
+B: Check question.
+A: Should a receptionist chat ever take card numbers?
+A: (pause)
+B: No. Send people to a proper payment page made for that.
+A: Right. Payment companies build those pages to handle card details safely. Your chat and your sheet weren't built for it.
+B: And anything about setting up payments, I'd do with a parent.
+A: Always. If a customer types a card number into the chat anyway, it should ask them not to, and you shouldn't keep it.
+B: Task time.
+A: Do all this for Kroverly's lead form, and remove one field if you can.
+B: What if every field has a great reason?
+A: Then you've written the reasons down, which is worth having. But push a bit. Can one be optional? Can one be asked later, on the phone?
+B: How do I start in two minutes?
+A: Open the lead form and type its field names into a list. Next to each one, write the word because. Then try to finish the sentence.
+B: And if I can't finish it, it's in trouble.
+A: It's packing its bags. After that, ask Justin to argue with you about one of them. Whoever loses has to remove it from the workflow too, not only from the form.
+B: Justin will defend the favorite color.
+A: Is there a favorite color box?
+B: No. But there could've been.
+A: Four points. One, you can't lose what you never had. Two, list everything, including the hidden copies. Three, every item needs a real because. Four, no card numbers in the chat.
+B: And my shoe size stays private.
+A: As it should. And if you're ever unsure about a box, leave it off for now. You can always add it on the day someone truly needs it, with a reason you can say out loud. Go trim your form, then finish the course in the app.
+B: Snip snip.

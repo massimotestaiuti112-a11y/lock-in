@@ -1,0 +1,121 @@
+A: Welcome to the Lock In podcast. Here's a puzzle of a course, earn trust with no customers. We are AI voices, the two of us, with zero reviews between us.
+B: Not one star. Not even a mean one.
+A: So why are you still listening to us?
+B: Because you haven't said anything fishy yet. And I can hear you doing the thing, so I can judge for myself.
+A: That's the whole course, and you just gave it away. New companies don't have reviews. You can still show proof.
+B: But proof is reviews, isn't it? Before I order anything, I scroll to the stars.
+A: Reviews are one kind of proof. They're other people saying it works. When you haven't got those, you let someone see for themselves.
+B: Like the free cheese at a market.
+A: Exactly like free cheese. Nobody asks the cheese for references. You taste it.
+B: And if it's your first day selling cheese?
+A: Still tastes the same. Let's use a made-up example. Imagine a florist called Sunny, who doesn't exist. Someone shows Sunny a website chat that's supposed to answer customer questions.
+B: That's Kroverly's job. Answering questions and saving details for the owner.
+A: Right. And Sunny folds their arms and says, who else uses it?
+B: Nobody. It hasn't launched. I'd want to crawl under the table.
+A: Stay above the table. Three steps. Show a working demo. Show your test results. Be open about who you are and what stage you're at.
+B: Step one. A working demo. So I show it working.
+A: Better, let Sunny work it. Sunny types their own question. Do you deliver on Sundays?
+B: That's terrifying. What if Sunny asks something weird?
+A: Sunny will ask something weird. And if the chat says, I'm not sure about that, can I take your details, that's a great moment.
+B: Failing nicely is proof?
+A: It's some of the best. Anybody can show the happy path. Showing what happens at the edge tells Sunny it won't just make things up.
+B: Unless it does make things up.
+A: Then you learn that in practice, not in front of a real owner. Which is why you practice on family first.
+B: And a recorded video, is that a demo?
+A: A recording helps, if it's real and unedited, or you say what you cut. But live is stronger, because nobody can think you staged it.
+B: Step two. Test results. I don't have a laboratory.
+A: You have a notebook. Write fifty questions a florist's customers might ask. Put them through the chat. Mark each one right, wrong, or handed off.
+B: Handed off meaning it took details instead of guessing.
+A: Yes. Now say our pretend round goes like this. Out of fifty, forty are right, six are handed off and four are wrong. Invented numbers, just to show the shape.
+B: And I hide the four.
+A: You show the four.
+B: Excuse me?
+A: Say what they were and what you did about them. It mixed up delivery days, I fixed the facts, I ran it again.
+B: Why would showing mistakes make anyone trust me?
+A: What would you think of a brand new thing with a perfect score?
+B: That somebody's fibbing. Or only asked easy questions.
+A: Right. Four wrong with a note next to each looks like a person who checks their work.
+B: And I shouldn't round forty up to basically perfect.
+A: No. Give the real count, the date, and what kind of questions. And only real runs. Never type in a result you didn't get.
+B: Also, fake questions from fake customers, right? Not real people's info.
+A: Yes, made-up names and numbers only.
+B: Step three. Be open about who you are and what stage you're at.
+A: This is the one people try to skip.
+B: Because I'm a student, and a beginner. I'd rather sound like a big company with a glass building.
+A: And we would like to inform you that our global team...
+B: Our global team is me and Justin.
+A: So say that. I'm building this with my partner, Justin. It's early. It isn't launched. Here's what works, and here's what I'm still testing.
+B: Do I have to tell them everything about myself?
+A: No. Open doesn't mean handing out your life. Stage and honest facts, yes. Your address or school or family details, no.
+B: That's a useful line. Honest and private at the same time.
+A: And if age matters, because someone's talking about an agreement or money, that's where a parent comes in. You don't handle that part alone.
+B: Won't Sunny just walk away when they hear early?
+A: Some people will. They want something proven, and that's fair. Others like being early, because they get a say in how it turns out.
+B: And the ones who'd walk away?
+A: They'd walk away later anyway, much angrier, if you'd pretended.
+B: Let me try the whole answer. Sunny says, who else uses it? And I say, nobody yet, it's not launched. Want to try it yourself? Here's how it did on my test questions, including where it got things wrong.
+A: That's a strong answer. You didn't dodge, and you gave Sunny two things to check.
+B: It's weird. I said nobody, and it sounded fine.
+A: Because you didn't apologize for it. You stated it and offered proof.
+B: Sunny's still got their arms folded. What if they say, fine, but what happens when you get bored and disappear?
+A: That's a fair worry about anybody new. Don't say, never. What can you honestly say?
+B: That I'm working on it now, and I'd tell them if I stopped.
+A: And what would they keep if you did? Think about their side. Can they get their saved customer details out? Can the chat be switched off easily?
+B: I haven't thought about that.
+A: So it goes on the list to work out. An easy way to leave is a kind of proof too.
+B: Showing someone the exit makes them trust the room?
+A: Often, yes. It says you're not trying to trap them.
+B: What about who I am? Sunny might want to know why a student's doing this.
+A: Tell them the honest reason. Maybe you like building things, and you noticed small businesses get the same questions again and again.
+B: And I'm learning n8n as I go.
+A: You can say that. Learning isn't a shameful word. Pretending to be an expert and then getting stuck is much worse.
+B: Should I have a photo of me on a page?
+A: That's a parent decision. A first name and a plain sentence about the stage can be plenty.
+B: Can I ask people who tested it to say something nice?
+A: You can ask for honest feedback. If you want to quote them, ask permission, keep their words as they were, and say they were testing, not buying.
+B: So my cousin isn't a customer.
+A: Your cousin is a tester who happens to be related to you. Say so if you quote them.
+B: That quote's getting weaker by the second.
+A: It's getting truer. Let Sunny weigh it for what it is.
+B: And proof goes stale, right? If I changed the chat since that test round?
+A: Good thought. Run the questions again after a change. Put the new date on it.
+B: Keep the fifty questions, then.
+A: Keep them like a favorite recipe. Every time you change something, cook it again.
+B: And if the new score's worse?
+A: Then you found out before Sunny did. That's the whole reason you test. Fix it, run them once more, and write down both results.
+B: What are the mistakes?
+A: Borrowed trust. Putting logos of companies on your page because you use their tools.
+B: But I do use them.
+A: Using a tool doesn't mean that company backs you. It can look like they do. Don't.
+B: What else?
+A: Writing your own reviews. Amazing service, says A Happy Customer.
+B: Who is suspiciously also me.
+A: And who writes exactly like you. It's dishonest, and it can break laws too. Never.
+B: And big empty words?
+A: Trusted, leading, world class. Anyone can type those. One thing people can test beats ten of those words.
+B: What about promising things to make up for being new? Like, it'll double your sales.
+A: You don't know that. Promise things you control. I'll show you what it does, I'll tell you when I don't know, and I'll fix what I can.
+B: And then do it.
+A: That's the part that builds trust over time. Small promises, kept. Reply when you said you would.
+B: Check question time?
+A: Is it OK to say you're new? Think about it.
+A: (pause)
+B: Yes. Honest and new beats fake and big.
+A: And everyone you admire was new once. Fake and big has to keep being fake, every single day.
+B: That sounds exhausting.
+A: Honest is lower maintenance. So here's your task. List five honest reasons a stranger could trust Kroverly today.
+B: Today? Not after it launches?
+A: Today. If a reason isn't true yet, it goes on a different list, called things to earn.
+B: Two-minute start?
+A: Write the numbers one to five. Then fill in the easiest one. Maybe, you can try it yourself. But check that's true by trying it now.
+B: And the other four?
+A: Ideas to check. I test it before showing it. I say what it can't do. It hands off when unsure. I tell you the stage it's at. Only keep what you've really done.
+B: And if I can only honestly write two?
+A: Then you have two real ones and a very clear plan for the week.
+B: Four things to keep. Let them try it. Show your test results, mistakes included. Say your stage plainly. And keep small promises.
+A: I'd give that a star.
+B: Our first review!
+A: Written by my own co-host. Doesn't count.
+B: Worth a try.
+A: Finish the course in the app, then make your list of five.
+B: No glass building required.

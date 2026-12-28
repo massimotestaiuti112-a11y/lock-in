@@ -1,0 +1,124 @@
+A: Welcome to the Lock In podcast. This course is called, lay out a landing page. Two AI voices here, ready to argue about boxes.
+B: Friendly boxes.
+A: First, what's a landing page? It sounds like somewhere planes go.
+B: It's the single page someone arrives on, built to explain one thing and offer one next step. And the idea is, a good page answers questions in the order people ask them.
+A: People don't ask a page questions.
+B: Silently they do. Think about the last time someone handed you a flyer. What went through your head?
+A: What is this. Is it for me. Is it a trick. How much.
+B: You just laid out a page.
+A: Huh.
+B: So let's build one for an imaginary product. A tool called Paw Line, that answers messages for dog walkers while they're out walking.
+A: Because their hands are full of leashes.
+B: And other things. Now a dog walker, we'll call them Priya, taps a link and lands on the page. She's standing on a sidewalk with three dogs.
+A: How long have we got?
+B: A few seconds before a dog does something. So, three steps. What is it and who is it for. How does it work and why trust it. What does it cost and what do I do next.
+A: Step one. What is it and who is it for. Can I open with, the future of communication is here?
+B: What did Priya learn?
+A: That someone's very excited.
+B: And nothing else. Try, answers your customers' messages while you're out walking. For solo dog walkers.
+A: That's plain. Almost boring.
+B: Plain is a kindness. She knows what it does and that it means her.
+A: What if it could also work for cat sitters, plumbers and dentists?
+B: Then the page for Priya still talks to Priya. If you speak to everyone, each person has to work out whether you mean them.
+A: So that's the top box.
+B: The top. A headline, and one line under it. And a button.
+A: A button already? She just got here.
+B: Some people are ready at once. Don't make them scroll to find the door.
+A: Step two. How does it work and why trust it.
+B: How it works, in three small moves. A customer sends a message. Paw Line answers from facts you gave it. You get the details to follow up.
+A: Three. Why does it always come out as three?
+B: It's an easy number to hold while being pulled by a beagle.
+A: Now trust. This is the hard one, because Paw Line has no customers. Can I write, loved by thousands of walkers?
+B: No.
+A: Loved by dozens?
+B: Are there dozens?
+A: There are zero.
+B: Then say nothing about them. No invented reviews, no borrowed logos, no made-up numbers.
+A: Then what's left? Why would she trust it?
+B: Honest things. You can try it right here. It says when it doesn't know something. It never pretends to be a person. Here's what we save, and here's how to reach us.
+A: Those are trust without a single fan.
+B: A live demo is especially good, clearly labeled as a demo. She doesn't have to believe you. She can see for herself.
+A: And if it's new, say it's new?
+B: Sure. New and honest is a fine thing to be.
+A: Step three. What does it cost and what do I do next. Can I skip cost? It's scary.
+B: What does Priya think when there's no price anywhere?
+A: That it's expensive.
+B: Or that someone's going to phone her for an hour. So tell her what you honestly can. A price if it's decided. If it isn't, say pricing isn't set yet.
+A: And for something that hasn't launched?
+B: Then the page shouldn't act like you can buy it. Money and any terms are something to work out with a parent before they appear anywhere.
+A: So what's the next step on the button?
+B: Something that's real today. Try the demo. That's a true action she can take right now.
+A: So the button says, try the demo.
+B: At the top, and again at the bottom. Same words.
+A: Can I also add follow us, read our story, download the guide, and watch a video?
+B: Then Priya stands there choosing, and the beagle wins.
+A: So one main button.
+B: One action, repeated. Small links like a privacy page can sit quietly at the bottom. They aren't competing.
+A: Why is the order so important? All the information is there either way.
+B: Because each answer earns the next question. Nobody cares what it costs before they know what it is. If Priya gets lost in box two, she never reaches your lovely box five.
+A: And nobody wants how it works before they know it's for them.
+B: Right. If the price comes first, she's judging a number against nothing.
+A: What if people ask things in a different order?
+B: Some will scroll straight to the price, and that's fine. Clear headings let them jump. The order is for the person reading down.
+A: Should the headings be clever?
+B: Make them the answers. How it works. What it costs. A person skimming only the headings should still get the story.
+A: That's a nice test.
+B: Read just the headings and the button. If that makes sense, the page is in good shape.
+A: Common mistakes. Let's hear them.
+B: Starting with your own story. It might be a lovely story, but Priya's first question isn't about you.
+A: Ouch. Second?
+B: A wall of features. Twelve icons. She doesn't want twelve things. She wants the one that stops missed messages.
+A: Third?
+B: Designing on a big screen and never opening it on a phone. She's on a sidewalk. Check it there.
+A: And fourth is mine. Spending a whole week on the background animation before the headline says anything.
+B: Very common. Words first, boxes second, sparkle if there's time.
+A: Do I need to sketch it? Can't I just start building?
+B: Sketch first. Paper boxes cost nothing to move. You can swap two of them, cross one out, or start over in a minute. A built page is something you get attached to.
+A: I do get attached.
+B: We all do. It took you an hour, so it must stay.
+A: So Paw Line, top to bottom. What and who. How, in three moves. Why trust it, with a labeled demo and honest promises. Cost, said truthfully. Then the same button again.
+B: And Priya knows everything she needs before the light changes.
+A: And the dogs?
+B: Unimpressed. But that's not our audience.
+A: Let's do the six boxes, so it's concrete.
+B: One, what it is and who it's for. Two, how it works. Three, see it in action. Four, why you can trust it. Five, what it costs. Six, what to do next.
+A: One line in each.
+B: Just one. If a box needs a paragraph, you haven't decided what it's saying yet.
+A: Can I be a difficult Priya for a minute? I've read your page and I have worries.
+B: Please.
+A: What if it tells my customer something wrong while I'm out?
+B: That's the best kind of question, and the page should answer it. It only answers from the facts you give it, and when it isn't sure, it passes the message to you. Only write that if you've tested it and it's true.
+A: What if my customers hate talking to a bot?
+B: Say plainly that it introduces itself as an assistant and that they can leave a message for you. Don't promise everyone will love it.
+A: Is it hard to set up?
+B: Tell her what she'd really need to do. Give us your hours, your services and your area. If setup means you do it together with her, say that.
+A: So her worries are content.
+B: Her worries are your trust box. A short question and a short answer, two or three of them, can sit right there.
+A: How do I find the worries if there aren't any customers?
+B: Show the sketch to someone who's never heard of it and ask them to think out loud. Don't defend it. Just write down where they frown.
+A: Frowns are data.
+B: Excellent data, and free. If they ask, so is this an app, then box one needs work. If they ask, what happens after I click, fix the button or the line under it.
+A: And if they say, looks nice?
+B: Ask what they think it does. Looks nice can hide a lot of confusion.
+A: Ha. It's the polite way of saying, I have no idea.
+B: Often, yes. A good page lets them explain it back to you in one sentence. When a stranger can do that, your order is working.
+A: Check question. How many main buttons should the page have? Think.
+A: (pause)
+B: One action, repeated. Two different ones make people stop and think.
+A: Repeated is fine. Different is the problem.
+B: That's it.
+B: Your task. Sketch Kroverly's page as six boxes with one line in each.
+A: Two minute start?
+B: Take a sheet of paper, draw six boxes, and write the question in each corner before any answers. What is it. How. Why trust. And so on.
+A: Then fill in the easy box first?
+B: Fill box one first, even badly. Everything else follows from who it's for.
+A: And for box four, only true things.
+B: Only true things. It hasn't launched, so a demo and clear promises are your proof.
+A: And box five?
+B: Write not decided yet. That's a perfectly good line in a sketch.
+A: Four points. Answer questions in the order people ask.
+B: Say what it is and who it's for, plainly.
+A: Never invent trust.
+B: And give them one action, repeated.
+A: Go finish the course in the app.
+B: And draw your boxes. Crooked ones work perfectly well, and nobody has to see them but you.

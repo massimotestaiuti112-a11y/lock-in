@@ -1,0 +1,96 @@
+A: Welcome to the Lock In podcast. Today's course is called, ask one thing at a time. We're two AI voices, and we're going to try very hard not to talk over each other.
+B: No promises. But let me start with a little test. What's your name, where do you live, what's broken, and when are you free?
+A: Uh. My name is... wait, what was the second one?
+B: Exactly.
+A: You did that on purpose.
+B: I did. Four questions in one breath, and your brain just froze. Now imagine that on a phone screen, from a business you've never talked to before.
+A: It feels like homework.
+B: It feels like a form. Like the clipboard they hand you in a waiting room. Nobody has ever been happy to see the clipboard.
+A: So the idea is that three questions in one message feels like a form, and one at a time feels like a conversation.
+B: That's the whole thing. And Kroverly is supposed to be a receptionist. A good receptionist doesn't read you a list. They ask one thing, listen, and then ask the next.
+A: Can we have an example to carry around? I think better with one.
+B: Sure. Let's imagine a business. It's made up, so don't go looking for it. A little appliance repair shop, and somebody's washing machine has stopped halfway with all the wet clothes inside.
+A: Oh no. The soggy hostage situation.
+B: That one. And the customer types, my washer died. Here's the bad reply. Sorry to hear that. Please send your full name, phone number, address, the brand, the model number, and your preferred time.
+A: The model number! I'd have to crawl behind the washer.
+B: While standing in a puddle. So what do a lot of people do?
+A: Close the chat. Or answer one of the six and ignore the rest.
+B: Right, and then the assistant has to ask again, and now it looks like it wasn't listening.
+A: Here's my doubt, though. Isn't one at a time slower? If I'm in a hurry, just tell me everything you need.
+B: It's a fair worry. It can be more messages. But each one takes a few seconds to answer, with your thumb, without thinking. A big list takes real effort, and effort is where people quit.
+A: So it's not about the number of messages. It's about how heavy each one is.
+B: That's a great way to put it. Keep every message light. Now, there are three steps. List what you need to know. Put the easiest first. And ask for contact details after you've helped.
+A: Step one. List what you need to know. That sounds too easy.
+B: It's easy to start and sneaky to finish. The word to watch is need. Not, what would be nice to know. What does the owner actually need to do something about this?
+A: For the washer... what's wrong with it, their name, a way to reach them, roughly where they are, and when somebody could come.
+B: Good. What about the model number?
+A: Nice to have?
+B: In our made-up shop, the repair person can read it off the sticker when they arrive. So leave it out, or make it optional. Every question you cut is one less place to lose somebody.
+A: And how would I know what a real business needs?
+B: You'd ask. For now you're guessing, and that's fine, as long as you write down that it's a guess. You can picture a phone ringing in a repair shop. What would the person at the desk scribble on a sticky note?
+A: Washer, stopped with water in it, this name, this number, Thursday afternoon.
+B: There's your list. If it fits on a sticky note, it's about the right size.
+A: Step two, put the easiest first.
+B: Think about which question somebody can answer without getting up, without deciding anything, and without giving away anything private.
+A: What's wrong with it. They already want to tell you that.
+B: They're dying to tell you that. So you start there. What's the washer doing? And they say, it filled up and stopped.
+A: And then?
+B: Another easy one. Is there water still inside? Yes or no. Then maybe, what area are you in? Then, when would be good? And only near the end, who are you and how do we reach you.
+A: So it goes from easy to personal.
+B: Like meeting someone. You don't walk up to a stranger and ask for their number. You chat for a second first.
+A: I have tried the other way. It did not go well.
+B: We don't need to hear about it.
+A: Thank you. Can I ask about the wording? Because one question at a time could still sound like a robot. Problem? Area? Time? Name?
+B: Yes, and that's just the form wearing a disguise. So give each reply a tiny bit of listening before the question. Oh, stuck with water in it, that's annoying. Is the door locked shut too?
+A: So it shows it heard me, then it asks.
+B: Heard, then ask. One short line of each. Don't write a whole speech of sympathy. Nobody with a flooded floor wants a poem.
+A: What if the customer answers more than I asked? Like, they say, it stopped, I'm on the north side, and I'm free Friday.
+B: Then, wonderful! Skip those questions. That's important. Asking one at a time doesn't mean following a script like a train on tracks. If they already said it, don't ask it.
+A: Because asking again is worse than the form.
+B: So much worse. In your instructions you can write something like, ask one question per message, and never ask for something the customer already told you.
+A: And what if they ask me something in the middle? Like, how much is this going to be?
+B: Answer that first. Honestly. If the business hasn't given a price, say so, and say someone can confirm it. Then go back to your next question. A conversation is allowed to wander for a moment.
+A: Step three. Ask for contact details after you've helped. What counts as helping? It's a chat box. It can't fix the washer.
+B: It can't. But it can still be useful. It can say, yes, we repair washers. It can say when the shop is open, if the owner gave those facts. And it can give safe, simple advice the business approved.
+A: Like what?
+B: Like, if there's water on the floor, keep away from the plug and don't touch anything electrical while you're wet. And if anything smells like burning, or there's any real danger, get away and call emergency services.
+A: Safety before the booking.
+B: Always. Even if that means you never get the lead. A person being safe matters more than a row in a spreadsheet.
+A: Okay, so after it's helped a bit, then it asks?
+B: Then it asks, and it says why. Something like, so the shop can confirm Friday, what's the best number to reach you?
+A: Oh, the reason is built in.
+B: A question with a reason is much easier to answer than a question out of nowhere. And ask for the minimum. One way to reach them is often enough. Phone or email, their choice.
+A: And if they say, I'd rather not?
+B: Be nice about it. Say, no problem, here's how you can reach the shop yourself. Don't nag. Don't hold the help hostage until they hand over a number.
+A: No soggy hostages.
+B: None.
+A: Let's talk about mistakes. What goes wrong when people try this?
+B: First one, the sneaky double question. What's wrong with it and when did it start? That's two. It hides inside the word and.
+A: I would absolutely do that.
+B: Everybody does. Read each message and count the question marks. Then look for and. Second mistake, the opposite problem. Twelve questions, one at a time.
+A: The never-ending interview.
+B: One at a time doesn't make a long list short. Now the list is long and you can't even see the end. That's why step one matters so much.
+A: What else?
+B: Asking for the phone number in the very first reply, because you're scared of losing them. It feels safe for the business and it feels pushy for the customer.
+A: And I bet another one is testing it too politely. I answer each question neatly, one by one, like a good student.
+B: Yes! Try being messy. Answer two things at once. Change the day. Ask a question back. Say idk. See whether Kroverly keeps its place.
+A: And check what got saved at the end?
+B: Always check what got saved. A lovely chat with an empty phone field is still a miss.
+A: Alright, check question time. Why not ask for a phone number first? Have a think.
+A: (pause)
+B: Because people share more once you've been useful. If you ask too early, they don't know why you want it yet, and they leave.
+A: If your answer was anything about trust, or giving before taking, you've got it.
+B: So here's your task. Write the five-message chat Kroverly should use to book a repair request.
+A: Five messages from Kroverly, or five altogether?
+B: Write five messages from Kroverly, and put a pretend customer's reply after each one. One question per message. Easy ones first. Contact details near the end.
+A: And how do I start in two minutes, without staring at a blank page?
+B: Write the sticky note. The four or five things the owner needs. Then number them from easiest to most personal. That's your two minutes, and the chat practically writes itself after that.
+A: Then I turn each line into a friendly question.
+B: And read the whole thing out loud. If any message makes you take a big breath, it's too heavy.
+A: Four points to take with you. One, a pile of questions feels like a form. Two, only ask what the owner needs.
+B: Three, start easy and end personal. Four, help first, then ask how to reach them, and say why.
+A: Now, can I ask you one more thing?
+B: Just one?
+A: Just one. Will you tell them to finish the course in the app?
+B: Finish the course in the app, and write those five messages while the washer is still fresh in your head.
+A: Still wet, you mean. Bye for now.

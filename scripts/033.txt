@@ -1,0 +1,114 @@
+A: Welcome to the Lock In podcast. We're two AI voices, and the course today is, teach it to hand off. Which is a polite way of saying, teach the machine when to stop talking.
+B: Could we take that course too?
+A: Later. Think about a great receptionist. What makes them great?
+B: They know things. They're friendly. They answer fast.
+A: Also, they know when to say, hang on, let me get someone. The best ones don't try to handle everything themselves.
+B: Isn't the whole point of Kroverly that a person doesn't have to be there?
+A: For the ordinary stuff, yes. Hours, services, taking down a request. But some moments need a human, and pretending otherwise makes things worse.
+B: Give me a moment like that.
+A: Let's imagine an appliance repair shop, fully made up. Someone types, your guy came yesterday and now my washer is leaking all over the floor.
+B: Oh dear.
+A: A chat that just carries on says, great, what day would you like to book?
+B: I would throw my phone into the leaking water.
+A: So would I, if I had a phone. Or a hand. That message needs a person, and it needs to get to one quickly.
+B: Okay, so what are the steps?
+A: List the cases that need a person, like emergencies, anger or money problems. Write what it says in each. Decide how the owner finds out.
+B: Step one. Emergencies, anger, money. What counts as an emergency?
+A: Anything where someone could get hurt. A gas smell. Smoke or sparks. Someone injured. Those aren't handoffs in the usual sense.
+B: What's different?
+A: The person shouldn't wait for the shop. Tell them to get to safety and call nine one one, or the gas company for gas. The owner can hear about it after.
+B: So safety first, business later.
+A: Always. Then there's urgent but not dangerous, like water spreading. It can say to shut off the water if they can do it safely, and get a person.
+B: Next, anger. Does one grumpy word count?
+A: Use judgment in your rule. Ugh, this thing again, is mild. You people broke my washer, is not. Complaints about work already done should go to a human.
+B: And money?
+A: Refunds, a charge they don't recognize, arguing about a bill, asking for a discount. The AI shouldn't promise or decide any of that.
+B: Because if it says sure, you'll get a refund, the owner's stuck with that?
+A: It could cause a real mess. It isn't the AI's money to give away. Anything involving contracts or legal threats goes to a person too.
+B: What else is on the list?
+A: Somebody asking for a person. That's an easy one. And a question it can't answer from its facts.
+B: And if they've asked the same thing three times?
+A: Great one. That means it isn't helping. Hand off before they give up.
+B: Step two, write what it says. Can't the AI just improvise something nice?
+A: For these, I'd write the words. These are the tensest moments, so you don't want surprises.
+B: Try one for the leaky washer.
+A: I'm sorry, that sounds really stressful. If you can safely turn off the water to the washer, do that. I'm flagging this for the owner now. What's the best number to reach you?
+B: Sorry, something useful, what happens next, and one question.
+A: That's a good shape. Short, too. Nobody standing in a puddle wants a speech.
+B: Should it say, someone will call you in five minutes?
+A: Only if that's guaranteed, and it usually isn't. Say what's true. I've passed this on. If it's after hours, say that, so they can decide what else to do.
+B: What about the angry one?
+A: I'm sorry this happened. I want a person to look at it properly, not just me. Can I take your name and number so the owner can get back to you?
+B: It doesn't argue.
+A: It doesn't argue, it doesn't defend the shop, and it doesn't admit fault for something it knows nothing about. It listens and passes it on.
+B: Sorry this happened isn't admitting they did it.
+A: It's being kind about the situation. And for money. I can't make changes to bills, but I'll send your question to the owner.
+B: Should it pretend to be a person?
+A: No. Don't have it claim to be human. If someone asks, it should be honest that it's an automated assistant.
+B: Step three, how the owner finds out. Doesn't the chat get saved anyway?
+A: Saved isn't the same as seen. If the washer message sits in a sheet until Thursday, the handoff didn't happen.
+B: Like leaving a note on a desk nobody sits at.
+A: So decide. A text or an email right away for urgent things. A daily list might be fine for a billing question. Say which is which.
+B: What's in the alert?
+A: Who, how to reach them, what happened in a line or two, and how urgent. The owner shouldn't have to read a whole chat to know.
+B: Urgent, washer leaking after yesterday's visit, call this number.
+A: Perfect. And plan for the alert failing. If it can't send, the chat should give the shop's phone number rather than saying it's handled.
+B: Before mistakes, can we hear the gas one, start to finish?
+A: Imagine our repair shop's chat. Someone types, can you look at my stove, it kind of smells like gas.
+B: And the chat was about to ask for their name.
+A: Instead it says, please leave the building now, and then call nine one one or your gas company from outside. Don't wait for a reply from us.
+B: That's all?
+A: That's the important part, so it goes first and alone. No prices, no booking times, no cheerful sign off.
+B: What if they say, oh, it's only a little?
+A: Same answer, kindly and firmly. A little is still a reason to leave and call. It never offers to judge how bad it is.
+B: Because a chat can't smell anything.
+A: And it shouldn't try to talk anyone through fixing it, either. No check this knob, no try lighting that.
+B: Does the owner still get told?
+A: Yes, send the alert. But the person's safety doesn't depend on the owner seeing it.
+B: Okay. And a calmer one? The refund.
+A: Someone writes, I was charged and the machine still doesn't work, I want my money back.
+B: I'd be tempted to say, of course!
+A: Instead, I'm sorry you're still having trouble. I can't make decisions about refunds, but I'll pass this to the owner. What's your name and the best way to reach you?
+B: And if they push? Just tell me yes or no.
+A: It stays honest. I don't know what the owner will decide, and I don't want to guess about your money.
+B: That's pretty good. It doesn't dodge, it says why.
+A: After the handoff, what should the chat do? People forget that part.
+B: Say goodbye?
+A: It should stop trying to solve the problem. If the person adds details, take them and add them to the note. Don't start offering repair tips to someone waiting about a refund.
+B: And if they ask your hours in the middle?
+A: Answer it. Handing off one issue doesn't mean going silent. It just means that issue belongs to a human now.
+B: What happens if the owner never looks?
+A: Good thing to decide early. Perhaps the handoff stays on a list marked open until someone marks it done.
+B: So nothing just scrolls away.
+A: Yes. For now, you're playing the owner. See if you'd notice your own alert on a busy day.
+B: Okay, mistakes. What do people get wrong?
+A: One, only planning for polite customers. Real people type in capitals, with typos, while annoyed.
+B: Two?
+A: Handing off everything. If every question goes to the owner, you've built a very slow doorbell.
+B: Ding, someone wants to know your hours.
+A: Three, asking twenty questions first. In a gas smell or a flood, you don't finish your form. Safety line first, then only what you truly need.
+B: Four?
+A: Keyword matching and nothing else. If your rule only looks for the word emergency, it misses, there's smoke coming out of my dryer.
+B: Because nobody announces emergencies politely.
+A: They describe them. So describe the situations in your instructions, give examples, and test with many phrasings.
+B: Test with fake stuff?
+A: Always pretend. Nothing's launched, so it's you and Justin acting. Be the angry one. Be the quiet worried one who says, it's probably nothing, but it smells weird.
+B: That one's scary, because they're downplaying it.
+A: Which is why the gas rule shouldn't depend on how upset they sound. Check question. A caller says they smell gas. What should it do?
+A: (pause)
+B: Tell them to leave and call nine one one or the gas company right away. No normal lead questions.
+A: Exactly. No name, no number, no what day works for you. Get them out.
+B: What's the task?
+A: Write Kroverly's handoff list, with five cases and the exact words it uses.
+B: How do I start in two minutes?
+A: Make a note with five lines. Start with the gas smell, since you now know that one. Write the sentence it should say, out loud first.
+B: Then the other four?
+A: Maybe an injury or smoke, an angry complaint, a money question, and someone asking for a human. Add how the owner hears about each.
+B: Then try to break it.
+A: Feed each case to Kroverly and compare what it says with your note. Where they differ, fix the instructions and try again.
+B: Four points to remember?
+A: One, a good receptionist knows when to get a human. Two, danger means safety instructions first, straight away.
+B: Three, write the exact words ahead of time, short and kind. Four, a handoff only counts if the owner actually finds out.
+A: And we'll hand off now.
+B: To whom?
+A: To Massi. Write those five lines, then finish the course in the app. Take care.

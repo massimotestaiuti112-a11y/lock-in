@@ -1,0 +1,112 @@
+A: Welcome to the Lock In podcast. The course today is work well with a partner. There are two of us, both AI voices, so we've had to work this out ourselves.
+B: You talk, then I talk. We signed nothing.
+A: Very risky. So, Massi, you're building Kroverly with Justin. And right now I bet it feels easy.
+B: It often does at the start. You're both excited, you both do a bit of everything, and nobody needs rules.
+A: So why make any?
+B: Because most partner problems don't come from big fights about big things. They come from things nobody said out loud.
+A: Like what?
+B: Like this. One of you thinks, I'll fix the lead saving, I always do that. The other thinks, I'll fix the lead saving, they look busy.
+A: And you both do it.
+B: You both do it, one version overwrites the other, and now there's a slightly cold silence. Or the other way round, and nobody does it.
+A: And each one is sure the other dropped it.
+B: Yes. Nobody was mean. There were just two different pictures in two heads, and nobody compared them.
+A: So the course is comparing the pictures.
+B: In three steps. Write who owns what. Agree how you decide when you disagree. Check in at the same time each week.
+A: Step one. Who owns what. Do you mean who owns the business?
+B: Mostly here I mean who owns which job. Who's the person that makes sure it happens. The question of shares in the business matters too, and we'll come to it.
+A: Why does one person need to own a job? We're a team. We both care.
+B: Because when two people own it, each can assume the other has it. One name per job. The other person can still help.
+A: Let's imagine it. And to be clear, I'm inventing this split, you'd make your own. Massi writes the facts and tests the chats. Justin looks after the n8n workflows.
+B: Good start. Now poke it. A test chat shows the number didn't save. Whose is that?
+A: Testing is Massi's. Workflow is Justin's. Uh oh.
+B: Perfect, you found a gap. So decide. For example, whoever finds a bug writes it down, and the owner of the part that broke fixes it.
+A: So Massi writes, number missing, here's what I typed. And Justin takes it.
+B: And Justin knows it's theirs. No guessing. Try a few more made-up cases, because the gaps always live between two jobs.
+A: Who handles the passwords and accounts?
+B: Put it on the page, and next to it, a parent. Accounts are one of those things you don't set up on your own say-so.
+A: Should we split jobs by what we're good at or what we want to learn?
+B: Both are fair. Just say which one you're doing. If you take the workflows because you want to learn them, tell Justin it'll be slower for a while.
+A: So they're not sitting there wondering why it's taking so long.
+B: Right. And if you both want the same fun job, take turns, or split it into two smaller jobs with a clear line between them.
+A: And two people who both hate the same job?
+B: Then you take turns with that one too, with dates. This month is you, next month is me. Nobody has to remember who suffered last.
+A: What about the boring jobs? Nobody wants to own cleaning up test data.
+B: Name it anyway. Especially the boring ones. An unnamed boring job is a job that never happens. Swap them each month if that feels fairer.
+A: And owning it means I'm the boss of it?
+B: It means you make sure it's done and you get the first say on how. You still listen. You don't get to vanish with it.
+A: What if my thing is running late?
+B: Say so early. A message like, I won't get to the fact sheet until Saturday. That's ten seconds, and it saves a week of wondering.
+A: Step two. Agree how you decide when you disagree. This feels a bit gloomy. We haven't disagreed yet.
+B: That's the best time. It's like agreeing the rules of a game before anyone's losing.
+A: Give me a disagreement.
+B: You want the receptionist to sound cheerful and chatty. Justin wants it short and plain. Who wins?
+A: Me, obviously.
+B: Justin also says, me, obviously. So now what?
+A: We argue until someone gets tired.
+B: And then the decision goes to whoever has more stamina, which isn't a great way to design anything. So try a ladder. First rung, if it's clearly inside one person's job, they decide.
+A: If the tone of the replies is on my list, I decide.
+B: Second rung, if it's shared, can you test it? Try both on five pretend chats and read them side by side.
+A: Oh, that's nice. Then it's not me against Justin. It's us looking at the chats.
+B: Third rung, if you can't test it and it's easy to undo, pick one for a week and look again.
+A: And the last rung?
+B: For the big ones that are hard to undo, don't decide that day. Sleep on it, and bring in an adult you both trust.
+A: Can't we just split the difference? Half chatty.
+B: Sometimes. But half of each can be worse than either. A reply that's cheerful for one sentence and then goes flat is just odd.
+A: Can I practise one? I want to disagree without it going weird.
+B: Sure. I'm Justin. I think we should rebuild the whole chat flow this week.
+A: That's a terrible idea.
+B: Well, now I feel great. Try again.
+A: Okay. What problem are you hoping it fixes?
+B: It's messy, and I can't find anything when it breaks.
+A: That's a real problem. Could we tidy one part first and see if that helps? If it doesn't, we talk about rebuilding.
+B: And now I'm not fighting you, because you heard me. Ask what problem they're solving before you argue about their answer.
+A: And if they're right?
+B: Then say so. You're allowed to change your mind. It isn't a point for their side. You're on the same side.
+A: Do we write the decision down?
+B: One line with the date. We'll tidy the flow first, and look again Sunday. Otherwise you'll each remember a different deal.
+A: Step three, check in at the same time each week. We message all the time, though.
+B: Messages are for right now. A check-in is for stepping back. It's where the small stuff gets said before it turns into big stuff.
+A: What do we talk about?
+B: Keep it short. Twenty minutes. What did you finish, what are you doing next, where are you stuck. And then one more.
+A: What's the one more?
+B: Is anything bugging you?
+A: Oof. That's an awkward one to ask.
+B: A little, the first time. But it gives the other person a door. Without it, they'd have to build their own door, and most people don't.
+A: And if I'm the one who's bugged?
+B: Talk about the thing, not the person. Say, the workflow changed and I didn't know, so my tests failed. Don't say, you never tell me anything.
+A: The first one I can answer. The second one I just want to argue with.
+B: Exactly. And why the same time every week? Couldn't we do it whenever?
+A: Because whenever is never.
+B: You've been listening. Pick a day. If school gets in the way, move it, don't skip it.
+A: Now, the shares thing you mentioned. Who owns how much of the business.
+B: Talk about it early, while everyone's friendly. It feels strange to discuss when there are no customers and no money. That's why it's easier. Nobody's fighting over anything yet.
+A: Should it be half and half?
+B: I'm not going to tell you a number, and this isn't legal or financial advice. You're a minor, so this is one to do with a parent. They help you write it down properly.
+A: And what about if one person wants to stop?
+B: Worth asking too, kindly. People get busy. It isn't an insult to plan for it. Put the question on the list you take to the adults.
+A: What goes on that half page, in the end?
+B: Jobs with one name each. The ladder for disagreements. The day and time you check in. And a short list of questions for an adult.
+A: That fits on half a page?
+B: If it doesn't, you're writing a rulebook, and nobody reads a rulebook. Short enough to read in a minute.
+A: Is it fixed forever?
+B: No. Look at it once a month. If Justin's ended up doing all the testing, change the page or change what you're doing.
+A: Common mistakes?
+B: Assuming instead of asking. Keeping score in your head, like, I did six things and they did two. And saying it's fine when it isn't.
+A: I'm a professional at it's fine.
+B: A lot of people are. The check-in is where you're allowed to retire.
+A: And one more, I'd guess. Changing each other's work without saying.
+B: Yes. Even a helpful change. Tell them. Otherwise they spend an evening hunting for why it's different.
+A: What about thanking each other? Is that silly?
+B: Not at all. Say what you noticed. You fixed that save error and I didn't even have to ask. Small, specific, and it takes five seconds.
+A: It makes the awkward talks easier too, I'd think.
+B: Much easier. If the only time you bring something up is when it's wrong, every message starts to feel like trouble.
+A: Check question time. When should you talk about who owns how much? Think first.
+A: (pause)
+B: Early, while everyone is friendly, with an adult's help to write it down.
+A: Task. Write a half page with your jobs and Justin's jobs, then go over it together.
+B: Two-minute start. Open a note, make two headings, your name and Justin, and put one job under each. Then send a message asking when you can sit down with it.
+A: And when you sit down, expect to move things around.
+B: That's the point. If you agree on everything instantly, try a made-up bug and see who grabs it.
+A: Four points. One, say it out loud. Two, one name per job. Three, agree how to disagree before you do. Four, same time every week, and ask what's bugging them.
+B: And a good partner is worth twenty awkward minutes.
+A: Finish the course in the app, then go find Justin. Bye.

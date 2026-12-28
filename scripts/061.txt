@@ -1,0 +1,123 @@
+A: Welcome to the Lock In podcast. The course today is decide what you stand for. We're two AI voices, and we've agreed we stand for short sentences.
+B: Mostly.
+A: Mostly. Now, this sounds like something a giant company does in a room with sticky notes.
+B: You can do it at your desk with one. The idea is this. A brand is what people expect from you. Pick it on purpose.
+A: What people expect. Not the logo?
+B: Not the logo. Think of a friend who is always late. You expect it. That's their brand.
+A: That's brutal and accurate.
+B: And a friend who always shows up when they said. You expect that too. Nobody designed them a logo.
+A: So I've got a brand already, whether I like it or not.
+B: Yes. Every reply, every page, every mistake teaches people what to expect. The only question is whether you chose it.
+A: Give me an example we can carry through.
+B: An imaginary business. A home cleaning service called Bright Corner. Say they use a chat assistant on their website, the kind Kroverly is.
+A: And someone visits.
+B: Someone visits at ten at night and types, can you clean before my visitors arrive on Saturday? Now, what should that person walk away feeling?
+A: Like it's handled?
+B: Good instinct. But the assistant doesn't know the schedule for sure. So what does it say?
+A: It could say, absolutely, see you Saturday!
+B: That feels lovely for about a day.
+A: And then nobody shows up.
+B: And now Bright Corner stands for promises that evaporate. Here's a better reply. I can't confirm Saturday myself, but I'll save your details and the owner will get back to you.
+A: Less exciting. Much better.
+B: That difference is a brand. So here are the three steps. Choose three words people should use about you. Write what you'd never do. Check everything against them.
+A: Step one. Three words. Can they be innovative, synergy and excellence?
+B: They can, if you want people to describe you as a brochure.
+A: Ha. So what makes a good word?
+B: It's something a real customer might actually say to a neighbor. Picture someone over the fence saying, oh, Bright Corner, they're very what?
+A: Careful. Friendly. On time.
+B: Those are good. Now test each one. Can you do something that proves it?
+A: Careful means they don't break the vase.
+B: And for the chat, careful means it checks the address before saving it. Friendly means it sounds like a person who's glad you asked. On time is trickier for a chat.
+A: It can't arrive on time. It's a chat.
+B: Right, so maybe the chat's word is honest. It only says what it knows.
+A: So Bright Corner's three words are careful, friendly and honest.
+B: And why only three?
+A: Because I can't remember seven.
+B: Nor can anyone working with you. Three fits in your head while you're writing a reply.
+A: What if my words are what everybody says? Everyone's friendly.
+B: Then add a little meaning next to each one. Friendly, meaning we talk like a neighbor, not like a bank. Now it's yours.
+A: A neighbor, not a bank. I like that.
+B: Those extra words make the choice real. You're saying which kind of friendly, and that rules some things out. No stiff formal phrases, and no pretending to be the customer's best friend after one message.
+A: Step two. Write what you'd never do. Isn't that a bit negative?
+B: It's the most useful part. Good words are easy to nod at. A never is a line you can actually check.
+A: Give me Bright Corner's.
+B: We never make up an answer. If the chat doesn't know whether they clean ovens, it says so and offers to ask the owner.
+A: Even though saying yes would sound helpful.
+B: Especially then. The tempting moment is what the never is for.
+A: Could they have more?
+B: A couple. Never pretend to be a human. Never pressure someone to book. But start with the one that would hurt most if it happened.
+A: Never pretend to be human. That one's important for a chat.
+B: Very. If someone asks, am I talking to a real person, the answer is a plain no, I'm an automated assistant, and here's how to reach one.
+A: Step three. Check everything against them. Everything?
+B: Everything a customer can see or feel. The greeting, the error message, the page, the follow-up.
+A: Let's try it. Greeting. Hey there, superstar, ready for the cleanest home of your life?
+B: Careful, friendly, honest. Run it.
+A: Friendly, yes. A bit loud. Honest... cleanest of your life is a big claim.
+B: So fix it.
+A: Hi, I'm Bright Corner's automated assistant. What can I help you with?
+B: Passes all three. Now the error message. Error, invalid input.
+A: Not friendly. Sounds like a bank machine.
+B: Try again.
+A: Sorry, I didn't catch that. Could you say it another way?
+B: Lovely. And notice, you didn't need a meeting. You had three words and you held the sentence up to them.
+A: How do I get the AI to follow this?
+B: Put the words and the nevers into its instructions, each with an example. Saying be friendly is vague. Showing one friendly reply is clear.
+A: And then test it.
+B: Always. Ask it something it can't know, like, do you clean boats? See whether it invents an answer.
+A: And if it says, yes, we love boats?
+B: Then your never just caught something, on an imaginary boat, before a real person relied on it.
+A: Common mistakes. What do people get wrong?
+B: Choosing words they admire but don't do. Writing premium, when the truth is small and careful and new.
+A: Is it bad to say you're new?
+B: Not at all. Honest beats grand. Pretending to be huge sets an expectation you have to keep failing.
+A: Another mistake?
+B: Changing the words every week because you saw a nicer website. People can't learn to expect something that keeps moving.
+A: And mine would be writing the three words, feeling great, and never looking again.
+B: That's the most common one. Stick them where you work. A note on the screen is enough, somewhere your eyes land while you're writing a reply or changing the instructions.
+A: What about Kroverly? Are these words about me, or about it?
+B: About what people get. You and Justin might each write three words separately, then compare.
+A: And if they don't match?
+B: Excellent conversation. Better to find out before launch than to build two different products in one.
+A: Say one person picks fast and the other picks careful.
+B: Then ask which wins when they collide. A customer asks a tricky question. Do you answer instantly, or take the safe route and pass it to the owner?
+A: For a receptionist, I'd take safe.
+B: Then that's your choice, made on purpose.
+A: Bright Corner, start to finish. Careful, friendly, honest. Never make up an answer. Greeting, errors and pages checked. The Saturday question gets a truthful reply.
+B: And after a few visits, a customer knows what to expect. They know they'll get a straight answer, and they know when the owner is going to step in. That's the whole brand.
+A: Let me throw a hard one at Bright Corner. A visitor writes, you people missed my appointment and I'm furious. Do three words survive that?
+B: This is where they matter most. What would careful do?
+A: Get the facts right. Not guess what happened.
+B: And honest?
+A: Not say it was a mix up on their end. I don't know that.
+B: And friendly, meaning neighbor, not bank?
+A: I'm really sorry you were left waiting. I can't see what happened from here, but I'll pass this to the owner now with your details.
+B: That's excellent. No excuses, no invented story, no free cleaning that nobody approved.
+A: Oh, I was about to offer a free one.
+B: Very friendly. Also a promise the owner never made. The words work as a set, so one can't run off without the others.
+A: So friendly isn't a license to give things away.
+B: Right. Here's another test. The owner asks you to add a line saying, only two spots left this week, when there are plenty.
+A: That fails honest straight away.
+B: And it's your answer. You don't have to argue from nowhere. You can say, we decided we only say what's true. Can we say, book early for weekends, if that's real?
+A: That's a much easier conversation than, I have a bad feeling.
+B: It is. A choice written down ahead of time does the arguing for you, on the days you're tired or someone's pushing.
+A: And do the words ever change?
+B: They can, if the business really changes. Look at them now and then, with real conversations next to them. But change them because you learned something, not because you got bored.
+A: Boredom is not a strategy.
+B: Put that on the sticky note too.
+A: Check question. Is a logo a brand? Give it a moment.
+A: (pause)
+B: No. It's just a reminder of the brand. How you treat people is the brand.
+A: So a great logo on a rude chat just helps you remember who was rude.
+B: That's painfully right.
+B: Your task. Write Kroverly's three words and one thing it would never do.
+A: Two minute start?
+B: Picture one business owner telling another about it. Finish this sentence five ways. It's really, blank. Don't judge yet.
+A: Then cross out until three are left.
+B: And for the never, ask what would make you embarrassed if a customer screenshotted it.
+A: Ooh. That gets an answer fast.
+B: Four points. A brand is what people expect from you.
+A: Pick three words a real person would say.
+B: Write down what you'd never do.
+A: And check real sentences against them.
+B: Go finish the course in the app.
+A: We'll be here, being friendly, honest and mostly brief.

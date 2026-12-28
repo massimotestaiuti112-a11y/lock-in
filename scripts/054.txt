@@ -1,0 +1,113 @@
+A: Welcome to the Lock In podcast. Today's course is called, keep customers apart. We're two AI voices, one of whom is about to try breaking in somewhere. With permission.
+B: Breaking in? I thought this was a nice podcast.
+A: It's very nice. You'll be breaking into your own stuff. Here's the idea. Business A must never see Business B's leads.
+B: Well, obviously. I wouldn't show them.
+A: Not on purpose. But say you build one system and two businesses use it. All their leads might sit in the same place. What stops one seeing the other's?
+B: Um. Good manners?
+A: That's why it's one of the biggest promises you make. An owner hands you their customers. If the shop down the road can read that list, trust is gone.
+B: Example, please. I need faces.
+A: Two imaginary businesses. A tutoring service and a car wash. Made up, both of them. They each have a chat like Kroverly. Parents ask the tutor about math lessons. Drivers ask the car wash about waxing.
+B: And all the messages go into one big table.
+A: One big table. And the nightmare is the car wash owner opens their list and sees a parent's name, a phone number, and a note about their kid's math trouble.
+B: Oh, that's awful. That's somebody's child.
+A: So, three steps. Tag every record with its business. Filter by that tag on every read and write. Test by trying to break in with your own test accounts.
+B: Step one. Tag every record.
+A: Every row gets a label saying whose it is. A business ID. The tutor might be one code, the car wash another.
+B: Why not just use the business name?
+A: Names change, and two places can have the same one. A code that never changes is safer.
+B: So the lead says, parent, phone number, math lessons, belongs to tutor.
+A: Yes. And the important part is, who writes that label? Not the customer's browser.
+B: What do you mean?
+A: If the web page simply says, I'm the tutor, anyone can change what the page says. Your server should work out which business it is from something it can check.
+B: Every record, though? Even chat messages?
+A: Leads, chats, settings, the business's facts, uploaded files. Anything that belongs to someone. An untagged record is a lost sock. You don't know whose it is.
+B: Step two. Filter by the tag on every read and write.
+A: Read means looking. Write means adding, changing or deleting. Each time, the system asks, whose is this, and is this person allowed?
+B: Reading I get. Why writing?
+A: Suppose the car wash can't see the tutor's leads, but can send a request that deletes one. Is that fine?
+B: Definitely not fine.
+A: So check both. For each logged in owner, the server looks up their business, then only touches rows with that tag.
+B: Can't my page just hide the other rows?
+A: No. That's like putting a towel over the other shop's filing cabinet. Anyone curious can lift the towel. The data's already on their computer.
+B: So it never gets sent in the first place.
+A: Exactly. Some databases can also enforce it themselves, with rules on each row. If yours offers that, it's a strong extra lock.
+B: What about n8n? My workflow just grabs the sheet.
+A: Then look at every step that reads or writes. Does it have the filter? Including the boring ones, like the weekly summary email.
+B: The summary email! That could mail the whole lot to one owner.
+A: Easily. And what if the business tag is missing or empty on a request? The answer should be, show nothing. Never, show everything.
+B: Fail closed.
+A: Yes. When in doubt, the door stays shut.
+B: Does the chat itself need this too? Could it blab?
+A: Good thought. If the assistant is given both businesses' information, it might repeat the wrong one. So only hand it the facts for the business it's serving. It can't leak what it never saw.
+B: Step three. Try to break in. My favorite.
+A: Make two test businesses, with fake leads you'd recognize. Put a lead called purple giraffe in one, and orange walrus in the other.
+B: So if a walrus shows up on the giraffe's screen, we've got a problem.
+A: A walrus on the wrong screen. Log in as giraffe and hunt for walrus. Look at the list, the search box, any export or download, and the emails.
+B: And if I don't see it?
+A: Now try harder. Change things you're not supposed to change. If the web address has the business code in it, swap it for the other one.
+B: People do that?
+A: Curious people do. Ask the chat too. What leads do you have for other businesses? Pretend you're walrus.
+B: And it should say nothing doing.
+A: And only do this on your own system, with your own test accounts. Poking at someone else's isn't testing, and it can be against the law.
+B: Noted. Only my own giraffes.
+A: Also, do it again after any change. A new feature is a new door.
+B: What if I find a leak after real people are using it?
+A: Shut off the leaking part, then tell a parent right away. There may be rules about telling the affected businesses. Don't quietly patch it and hope.
+B: Can we run the break in together? I'm nervous and excited.
+A: Go. You've made the tutor and the car wash, with fake leads. Who are you?
+B: I'm signed in as the car wash.
+A: What do you try first?
+B: Look at my list. I see orange walrus and nothing else.
+A: Good start. Don't celebrate yet. What's next?
+B: Search box. I type giraffe.
+A: Nothing comes up.
+B: Export button. I download the whole thing and open it.
+A: And there, at the bottom, is purple giraffe.
+B: No! It was so well behaved on the screen!
+A: That's the classic surprise. The screen had the filter. The export was built separately and didn't.
+B: So the fix is adding the same filter to the export.
+A: Yes, and then ask, what else was built separately?
+B: The weekly email. The count on the dashboard. The delete button.
+A: Check each one. Even a number can leak. If the car wash sees two new leads this week and only has one, they've learned something about the tutor.
+B: I wouldn't have thought a number counted.
+A: It does. Now try writing. Signed in as the car wash, try to change the giraffe lead.
+B: I can't even see it.
+A: But suppose you know its number. If records are numbered one, two, three, you can guess the next one.
+B: And ask the server for number two.
+A: And the server has to say no, because number two isn't yours. Checking that you're logged in isn't enough. It has to check you own that row.
+B: Logged in, and also yours.
+A: Those are two separate questions. Lots of leaks come from asking only the first.
+B: How would I even send a request like that?
+A: An AI helper or a more experienced builder can show you, on your own test system. Or ask your builder tool to write a test that tries it.
+B: And the best answer back is a boring one.
+A: Very boring. Not found, or not allowed. No details about the other business.
+B: After the fix, I run all of it again.
+A: All of it, not just the export. And keep the list, so next time it's quick.
+B: Common mistakes.
+A: One, filtering the main screen but forgetting search, exports and emails. Two, trusting the business code sent by the page without checking it.
+B: Three?
+A: Testing with only one business. Everything looks perfectly private when there's nobody else.
+B: That's funny. And a bit worrying.
+A: Four, sharing one login among businesses. Five, copying one business's workflow for another and forgetting to change the sheet inside it.
+B: That sounds exactly like a late night thing.
+A: So after copying, send a test and watch where it lands.
+B: Check question.
+A: Where should the check happen?
+A: (pause)
+B: On the server. Hiding things on the page isn't protection.
+A: That's it. The page is in the customer's hands. The server is in yours.
+B: So the towel doesn't count.
+A: The towel never counts. Now your task. Make two test businesses and prove that one can't see the other's leads.
+B: Prove it how?
+A: Write down what you tried and what happened. Signed in as giraffe, searched walrus, got nothing. A few lines like that. Screenshots help.
+B: And Justin?
+A: Great partner for this. You build the lock, and Justin tries to pick it, on your test setup.
+B: How do I start in two minutes?
+A: Write the two fake businesses at the top of a page, and add a business column wherever your leads are stored. Then type in one giraffe lead and one walrus lead.
+B: What if I don't have logins yet?
+A: Then prove it at the level you have. Show that each workflow or view only pulls its own tag. And put real logins and checks on the list before any second business joins.
+B: Good thing there aren't any customers yet.
+A: It's the best time. Four points. One, every record gets an owner tag. Two, filter every read and write. Three, check on the server and fail closed. Four, try to break in yourself, on your own test accounts.
+B: And protect the walrus.
+A: And keep your two test businesses around after today. They're your permanent guinea pigs. Every time you add a new screen, export or message, sign in as one and go looking for the other. It takes a few minutes, and it protects a promise that's very hard to earn back once it's broken. Protect the walrus, then finish the course in the app.
+B: The giraffe sends its regards. From a safe distance.

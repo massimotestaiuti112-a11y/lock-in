@@ -1,0 +1,118 @@
+A: Welcome to the Lock In podcast. The course is answer hard questions. You're hearing two AI voices, so go ahead and interrogate us. We can take it.
+B: Why should anyone listen to you?
+A: Wow. Straight in.
+B: Did that feel like an attack?
+A: A little one. My pretend heart sped up. And that's exactly the thing. A question feels like somebody's trying to knock your work over.
+B: Because it's your work. You made it. They're poking it.
+A: But here's the course's idea. A question isn't an attack. It usually means they're interested.
+B: Interested? When my uncle says, and why would anyone use that, he sounds more like a tired judge.
+A: Maybe. But think about people who aren't interested. What do they ask?
+B: Nothing. They say, oh, cool, and look at their phone.
+A: Right. Nobody cross-examines something they've stopped caring about. A hard question means they're picturing it in their life and checking where it could go wrong.
+B: Huh. So the tired judge is shopping.
+A: The judge is window shopping at least. Let's use one example the whole way. An imaginary bakery owner named Maria, who we made up, is looking at your Kroverly demo.
+B: The AI receptionist, the website chat. And it's not launched, so this is all practice.
+A: Exactly. Someone at home can play Maria. And Maria says, what if it says something wrong?
+B: My instinct is, it won't! It's really good!
+A: And Maria knows that isn't true, because nothing is never wrong. Three steps. Listen to all of it. Agree with the part that's true. Answer in two sentences.
+B: Step one. Listen to all of it. That sounds like the easy one.
+A: It's the hardest one. Listen to what Maria actually says. What if it says something wrong, because we change our cake prices every season, and last year a sign was out of date and a customer got really upset.
+B: Oh. That's not about AI at all. That's about old prices.
+A: And if you'd jumped in at the word wrong, you'd have given a speech about how smart the model is.
+B: And missed the sign story completely.
+A: So let them finish. Then take one breath. The breath feels long to you and normal to them.
+B: What if I don't understand the question?
+A: Ask. Do you mean wrong like old prices, or wrong like it makes something up? That's not weakness, that's aiming.
+B: Step two. Agree with the part that's true. But what if I don't agree? I think it's good.
+A: You don't agree that your thing is bad. You find the true piece. Is it true that a chat can get something wrong?
+B: Yes.
+A: Is it true that old prices upset people?
+B: Also yes.
+A: Then say so. You're right, if the facts are old, the answer will be old.
+B: Saying that out loud feels like losing.
+A: It does the opposite. Maria was braced for you to argue. Now you're both looking at the same problem from the same side.
+B: Like two people staring at a leaky pipe.
+A: Instead of two people arguing about whether it's wet. Step three. Answer in two sentences.
+B: Two? For that? I could talk about that for ten minutes.
+A: That's the danger. The longer you talk, the more it sounds like you're nervous. Two sentences, then stop. If they want more, they'll ask.
+B: Okay. Let me try. You're right, old facts give old answers. It only uses the facts we put in, so you'd update prices in one place, and when it isn't sure, it should take the person's details for you instead of guessing.
+A: That's lovely. But here's my follow up. Have you tested that?
+B: Some of it.
+A: Then say that. Only claim what you've checked. It's meant to take details when it isn't sure, and I'm still testing how well.
+B: So meant to and does are different words.
+A: Very different. Next one from Maria. Why not just hire someone?
+B: Because people are expensive and slow and... no. That's mean to people.
+A: And Maria probably likes her staff. Find the true part.
+B: A person is better at a lot of things. Like calming down somebody who's upset about a birthday cake.
+A: Great. Now two sentences.
+B: A person's better for the tricky stuff, and I wouldn't replace them. This is for the simple questions when you're busy or closed.
+A: Kind, honest, short. And if Maria has a person who already covers all of that, it's fine to say, then you might not need it.
+B: I'd be talking someone out of it!
+A: You'd be someone she believes next time.
+B: Third one. Is my data safe? This one scares me.
+A: It should get your full attention. First, don't say completely safe. Nobody can promise that.
+B: So what's the true part?
+A: That she's right to ask. Customer names and numbers matter. Then you say only what you really know. What gets saved, where it goes, and who can see it.
+B: And if I don't know where one of those goes?
+A: Then find out before you ever handle anyone's real details. That's homework, not something to smooth over. And the legal side of holding people's information is a talk to have with a parent.
+B: So, two sentences. That's the right thing to ask. It saves a name, a number and their question, and I'll show you exactly where it goes and who can open it.
+A: And it has to be true when you say it.
+B: What if Maria fires all three at once? Is it wrong, why not hire someone, is it safe, go.
+A: Then slow the whole thing down. Say, those are all fair, let me take them one at a time.
+B: And pick the easiest one first so I look clever?
+A: Pick the one that seems to worry her most. If you're not sure, ask. Which of those matters most to you?
+B: She says safety.
+A: Then safety gets your full attention, and the others wait their turn. Don't squash three answers into one giant sentence.
+B: And what about the follow up? I give my two sentences and she says, but still.
+A: But still means there's something left. Say, what's the part that's still bothering you?
+B: Maria says, what if it tells somebody a cake has no nuts, and it does?
+A: Oh, that's the most serious one of the day. What's true?
+B: That could actually hurt someone.
+A: Yes. So agree completely. Then the answer is that a chat shouldn't be guessing about allergies at all. It should send that person to a staff member.
+B: Two sentences. You're right, that could make somebody very ill. It shouldn't answer allergy questions by guessing, it should tell them to speak to your staff, and I'd test that before anyone used it.
+A: That was three, and I'll allow it. Safety earns an extra sentence.
+B: And if I test it and it guesses anyway?
+A: Then it isn't ready for that, and you fix it first. No demo or sale matters more than somebody's health.
+B: That question actually made the thing better.
+A: That's the gift. Maria knows things about a bakery that you'd never think of.
+B: So I should be writing her questions down.
+A: Every one, in her words. And what about tone? Say your two sentences with a sigh.
+B: Sigh. You're right, old facts give old answers.
+A: Now it sounds like she's exhausting you.
+B: Say it cheerfully, then. You're right, old facts give old answers!
+A: Too cheerful. Now it sounds like great news.
+B: You're right, old facts give old answers.
+A: There. Level, like you're both at the same table. Practice the sound as well as the words.
+B: And if my voice shakes?
+A: Let it. A shaky honest answer beats a smooth invented one.
+B: What mistakes do people make?
+A: Arguing. Well, actually. Those two words end more good conversations than any bug.
+B: More?
+A: Talking past the question. They ask about price, you talk about how hard you worked.
+B: Guilty in advance.
+A: Making up an answer is the worst one. It works for one minute, then it falls over and takes everything else with it.
+B: And getting your feelings hurt?
+A: That one's natural. You're allowed to feel it. Just don't answer from it. Breathe, then agree with the true part.
+B: What if someone asks something just to be rude?
+A: It happens. Give the same calm two sentences and move on. You don't have to win.
+B: And if it's a question nobody taught me anything about?
+A: That's our check question. You don't know the answer. What do you say?
+A: (pause)
+B: I don't know yet. I'll find out and tell you. Then actually do it.
+A: That last part is the whole thing. Write their question down where they can see you do it. Then go find out.
+B: And come back even if the answer's bad?
+A: Especially then. I checked, and it can't do that yet. That's a person who can be trusted.
+B: It's weird that I don't know can make you look better.
+A: It tells them your other answers were real.
+A: So, the task. Write answers to three questions. What if it says something wrong? Why not hire someone? And is my data safe?
+B: Two-minute start?
+A: Copy the three questions onto a page with space under each. Under the first, write only the true part. Just one line starting with, you're right that.
+B: Then add the two sentences.
+A: Then read it aloud. If you run out of breath, it's too long. And circle anything you haven't checked. That's your testing list.
+B: Oh, that's a nice side effect.
+A: The hard questions tell you what to work on. Four things to keep. A question usually means interest. Listen to all of it. Agree with what's true. Two sentences and stop.
+B: And I don't know yet is a real answer.
+A: A very good one. Get a family member to be Maria, and let them be a little tough.
+B: My uncle's been training for this his whole life.
+A: Perfect casting. Finish the course in the app, and write those three answers.
+B: And may your judges be interested ones.

@@ -1,0 +1,119 @@
+A: Welcome to the Lock In podcast. This course is called, give the least access. We're two AI voices, and between us we have the keys to absolutely nothing.
+B: Which, I'm guessing, makes us very secure.
+A: Extremely. Here's the idea. Everyone and every tool should have only the access their job needs.
+B: That sounds a bit unfriendly. Like I don't trust people.
+A: Think about a house. You might give a neighbor a key to water the plants. Do you also give them your phone password?
+B: No. They're watering a plant.
+A: Right. You're not saying they're bad. The job just doesn't need it.
+B: Okay, that's not rude. Give me a work one.
+A: Let's imagine a small yoga studio. Made up. It has a chat like Kroverly that saves leads into a sheet. Over a year, people pile up. The owner, a helper who builds it, a friend who fixed something once, and a few apps that got connected to try them out.
+B: Oh, I know that friend.
+A: The friend can still open the sheet. So can a form tool nobody uses anymore. And the sheet is shared as, anyone with the link can edit.
+B: Anyone? With the link?
+A: Anyone. If that link gets forwarded, a stranger can read the leads, or wipe them.
+B: Right. What are the steps?
+A: Three. List who and what has access. Lower anything too powerful. Remove what nobody uses.
+B: Step one. Who and what. What do you mean, what?
+A: Tools count. An automation that can read your email is a kind of person with a key. So is a browser add-on, or a service you connected to your sheets with one click.
+B: I click allow on everything. It's a hobby.
+A: Then this list will be interesting. Look in the sharing settings of each file. Look at the users list in n8n. And in your main account, there's usually a page showing apps with access.
+B: What goes on the list?
+A: Four columns. Who or what, where they can get in, what they're allowed to do, and why.
+B: And for the yoga studio?
+A: Owner, everything, it's their business. Helper, edit the workflows, to fix things. Friend, edit the sheet, no idea why. Old form tool, read and write, was a test.
+B: The no idea why is doing a lot of work there.
+A: It usually does. Don't forget keys, either. The long secret codes that let one tool talk to another. List where each one is used, but never write the key itself in the list.
+B: Step two. Lower anything too powerful.
+A: Most tools have levels. Look, comment, edit, admin. Ask what this person really does, and pick the lowest level that still lets them do it.
+B: Example?
+A: Someone who only needs to read the leads gets view, not edit. That way they can't delete a row by accident.
+B: And tools?
+A: Same. If a workflow only adds new rows, see whether it can be limited to that one file, instead of your whole drive.
+B: Can you always do that?
+A: Not always. Some tools ask for everything or nothing. Then you decide whether you're comfortable, or use a separate account that only holds what that job needs.
+B: What about, anyone with the link?
+A: Change it to named people. Then check the workflow still runs, because it may have been relying on that.
+B: Ooh. So lowering access can break stuff.
+A: It can, so change one thing, then test. Send a fake lead through. If it fails, give back only the bit it needed.
+B: What about me? Do I lower myself?
+A: In a way, yes. Some people keep an everyday login and a separate admin one. At the least, don't stay signed in as admin on a shared computer.
+B: Step three. Remove what nobody uses.
+A: The easiest and most satisfying one. Old form tool, gone. Friend who helped once, thanked and removed. Test account from last spring, gone.
+B: Won't the friend be offended?
+A: Send a nice note. Thanks for the help, I'm tidying up access. A sensible friend will be glad. It means if something goes wrong, nobody can wonder about them.
+B: And if I'm not sure something's used?
+A: Switch it off before you delete it. Wait a little while, watch for errors. If all's quiet, remove it properly.
+B: And keys?
+A: If a key isn't used, cancel it in the service it came from. Deleting your copy isn't enough, because a key that got copied still works.
+B: Let's tidy the yoga studio for real. I'll be the builder helping the owner.
+A: Great. Start your list. What's first?
+B: The leads sheet. I press share. There's the owner, the helper, the friend, and the link setting.
+A: What does the link say?
+B: Anyone with the link can edit.
+A: What do you do?
+B: Panic.
+A: Then?
+B: Then check who really needs it, add them by name, and switch the link to restricted.
+A: And test. You send a fake lead. Does it still save?
+B: Let's say it fails.
+A: Why might that be?
+B: Because the workflow was getting in through the open link?
+A: Possibly. So the right fix is to give the workflow's own account access by name. Not to open the door to the world again.
+B: Give it the little key it needs.
+A: Exactly. Next, the friend.
+B: Friend gets a thank you and gets removed.
+A: The old form tool?
+B: I go to the connected apps page, and I find it. Read and write. It hasn't been used in ages.
+A: Remove it. Anything else on that page?
+B: A calendar thing nobody remembers. A free font app that can somehow see all files.
+A: Why does a font app need your files?
+B: It doesn't. Bye.
+A: Now n8n. Who's on the users list?
+B: Owner and helper. The helper is admin.
+A: Should the helper be?
+B: If they're building it, they need to edit. Maybe not to manage everyone else.
+A: So lower it if the tool allows that. And ask the owner, since it's their business. Don't decide alone.
+B: What about passwords the friend saw?
+A: Good catch. If a password or key was ever shared with someone who's left, change it. Removing their name doesn't remove what they copied.
+B: That's the bit I'd have forgotten.
+A: Most people do. Then write the date on your list, and what you changed.
+B: So next time I can see if anything crept back.
+A: And if something stops working next week, you know where to look.
+B: What would you say to the owner afterwards?
+A: Something plain. I removed two apps and one person who didn't need access, and your leads now open only for named people.
+B: I'd like getting that message.
+A: It's also a nice habit for when someone leaves or a project ends. Remove their access that same day.
+B: Including mine, if I stop helping them.
+A: Including yours. A good builder doesn't keep keys to a house they've finished working on.
+B: Common mistakes.
+A: One, making everyone admin because it saves a minute. Two, sharing one login, so you can't remove a person without changing everything.
+B: Three?
+A: Cleaning up once and never again. Access creeps back. Put a reminder to look again every few months.
+B: Four?
+A: Forgetting the tools. People check the humans and skip the apps. Five, removing things in a rush without testing, then giving everyone admin again to fix it.
+B: That would be me, in a panic, at night.
+A: So do this on a calm afternoon.
+B: Real question, though. What if it's just me and Justin? We're hardly a giant company.
+A: Smaller list, quicker job. And you each still have accounts that could be stolen, and fingers that can press delete.
+B: Do we need a rule between us?
+A: A simple one helps. Who can change the live workflow, and do you tell each other first? It's not about who's the boss. It's so nothing changes by surprise.
+B: Check question.
+A: Why limit people you trust?
+A: (pause)
+B: Because accounts get stolen and mistakes happen. Less access means less damage.
+A: Exactly. Trust is about the person. Access is about what happens on their worst day, or on the day someone else gets their password.
+B: That makes it much less awkward to explain.
+A: Now your task. Check who can open Kroverly's sheets and n8n, then remove one you don't need.
+B: What if I find nobody extra?
+A: Then look at apps and old test copies. If it's truly tidy, lower one level that's higher than needed, or just write down why each one stays.
+B: And if I find something weird, like a name I don't know?
+A: Remove its access, change the passwords on that account, and tell a parent and Justin. Don't keep it to yourself.
+B: How do I start in two minutes?
+A: Open your main leads sheet and press share. Read every name, and check the link setting. That's it, you're already doing step one.
+B: And before removing Justin by accident?
+A: Ask first. Very good for partnerships. And if account settings or anything with money comes up, loop in a parent.
+B: Four points?
+A: One, access should fit the job. Two, list the people, the tools and the keys. Three, lower what's too strong and test after. Four, remove what nobody uses, and look again later.
+B: Goodbye, mystery form tool.
+A: It had a good test run. And remember, this isn't a one time spring clean. Every time you try a new app or invite a new helper, add a line to your list on the same day, with the reason. Then removing it later is easy, because you know it's there. Go remove one, then finish the course in the app.
+B: I'm keeping the plant key with the neighbor, though. The fern has been through enough, and watering it is exactly the job that key was made for.

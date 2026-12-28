@@ -1,0 +1,119 @@
+A: Welcome to the Lock In podcast. Today's course is back up what matters. We're two AI voices, and I want to start with a small horror story.
+B: Is it a ghost?
+A: Worse. You sit down to work, you turn on your little computer, and nothing happens. No light. No project. Three months of work, gone.
+B: Okay, that's scarier than a ghost.
+A: Luckily it's made up. And this course is how you keep it that way.
+B: Here's the whole idea in one line. If something exists in one place, it's one accident from gone.
+A: What kind of accident? I'm careful.
+B: A spilled drink. A dropped device. A storage card that just stops working one morning. A wrong click that deletes a folder. Careful helps, but careful isn't a second copy.
+A: Fine. Give me the example.
+B: Picture an imaginary dog groomer called Pup Palace. Say they use a chat assistant like Kroverly, running on a Raspberry Pi with n8n.
+A: A Raspberry Pi being that tiny computer, not dessert.
+B: Not dessert. It sits on a shelf. It holds the workflows that run the chat, the list of saved leads, and the facts it answers from. Opening hours, prices for a bath, which days they're closed.
+A: All on one little shelf computer.
+B: All on one. Now somebody knocks it off the shelf.
+A: A very excited poodle.
+B: A very excited poodle. What's lost?
+A: Everything?
+B: Could be. And the workflows are annoying to lose, but the saved leads are worse. Those are people waiting for a call back.
+A: And they don't know the poodle ate their request.
+B: They just think Pup Palace ignored them. So here are the three steps. List what you can't rebuild. Keep a copy somewhere else. Test restoring it.
+A: Step one. Can't I just back up everything and skip the list?
+B: You can copy a lot. But the list tells you what has to be there. Otherwise you find out what you missed on the worst day.
+A: So how do I decide what goes on it?
+B: Ask one question about each thing. If this vanished right now, could I get it back exactly, without much pain?
+A: n8n itself?
+B: No need. You can install it again.
+A: My workflows?
+B: That's weeks of fiddling and fixing. On the list.
+A: The leads?
+B: You cannot recreate what a stranger typed last Tuesday. Top of the list.
+A: The business facts?
+B: On the list. And the instructions you wrote for the AI, the ones you tuned one sentence at a time.
+A: Oh, I'd never remember those.
+B: Nobody would. Now there's a sneaky one. Settings and keys. n8n locks your saved logins with a secret key, called the encryption key.
+A: And if I copy everything but lose that key?
+B: Then you may have a copy with a locked box inside, and no way to open it. So the key goes on the list, stored safely and privately.
+A: Privately meaning not pasted into a chat or a public code folder.
+B: Never in public. A password manager is a good home for things like that.
+A: Alright, I've got a list. Step two. Somewhere else. How else is else?
+B: Far enough that one accident can't get both. A different device at least. Better, a different place.
+A: What about a second folder on the Pi called backup?
+B: The poodle doesn't care what you named the folder.
+A: Rude poodle.
+B: If the Pi goes, both folders go. A second copy on your laptop is much better. A copy in an online storage service is better again, because it isn't in the same room.
+A: Why does the room matter?
+B: Water leaks, a power surge, someone tidying up. Things in one room tend to have bad days together.
+A: Online storage means an account, though.
+B: It does, so set that up with a parent, especially if there's anything to pay or terms to agree to. And remember that leads are people's names and phone numbers.
+A: So the backup is private stuff too.
+B: Just as private as the original. Put a strong password on it, don't share the link, and don't keep old customer details longer than you need.
+A: How often do I copy?
+B: Ask yourself how much you could stand to lose. For leads, losing a week would hurt. So daily makes sense. For workflows, copy after any big change.
+A: And I'll remember to do it every day.
+B: Will you?
+A: For about three days.
+B: So make the machine do it. A scheduled workflow or a simple scheduled job can copy the files every night. And have it tell you if it fails.
+A: Tell me how?
+B: A message or an email. Or even better, something you'd notice if it goes quiet. A backup that silently stopped in spring is a nasty surprise in autumn.
+A: Should I keep only the newest copy?
+B: Keep a few older ones too. Say you break a workflow on Monday, and the night job cheerfully copies the broken version.
+A: And now my only backup is also broken.
+B: Exactly. If you keep the last several days, you can reach back to Sunday.
+A: Time travel.
+B: A very boring, very useful kind.
+A: Step three. Test restoring it. Why? I can see the file. It's right there.
+B: A file being there and a file working are different things. It could be empty. It could be half copied. It could be missing that key.
+A: So how do I test without wrecking the real one?
+B: Never test on top of the live one. Restore into a spare place. Your laptop, or a fresh test copy of n8n.
+A: And then what counts as passing?
+B: Can you open the workflows? Is the lead list there, with yesterday's test lead in it? Do the facts load? Then try one fake customer message.
+A: Hi, how much is a bath for a very excited poodle?
+B: And if it answers correctly from your restored copy, you have a real backup.
+A: What if it fails?
+B: Then that's wonderful news.
+A: Wonderful?
+B: You found out on a calm afternoon, with the original still working. Write down what was missing, add it to the list, and try again.
+A: And write down the steps I took, I suppose.
+B: Yes. A short restore note. Where the copy is, and what to do, in order. On a bad day your brain will be soup.
+A: Where do I keep the note? Not only on the Pi, I'm guessing.
+B: You're learning.
+A: Common mistakes. Let me guess. Same device copy.
+B: That's the first. Second, backing up once and feeling finished forever.
+A: Like going to the gym once.
+B: Third, never testing. Fourth, forgetting the key or the settings. Fifth, only one person knowing where the copy is.
+A: So Justin should know.
+B: If you're building it together, both of you should be able to find it and restore it.
+A: Is syncing a backup? Like a folder that copies itself to the cloud?
+B: It helps, but careful. If you delete a file, sync can happily delete it on the other side too. You want older versions that stay put.
+A: Let me do Pup Palace from start to end. The list is workflows, leads, facts, instructions and the key.
+B: Good.
+A: Every night a job copies them off the Pi to a private place. It keeps several days. It complains if it fails. And once in a while, I restore it on the laptop and ask about poodle baths.
+B: Then the poodle can knock over whatever it likes.
+A: Within reason.
+B: Within reason. It's still a shelf.
+A: Hang on. Suppose the poodle strikes tonight. What does the morning actually look like?
+B: Good exercise. First, don't panic and don't start typing over things. Open your restore note. Is the Pi really dead, or did a cable just come out?
+A: Always check the cable.
+B: Always. If it's truly broken, you set up n8n on another machine, bring over the newest good copy, add the key, and switch the workflows on one at a time.
+A: And the website chat in the meantime?
+B: That's worth deciding now. Maybe it shows a short line saying the assistant is away, with another way to reach the business. A visitor shouldn't be typing into silence.
+A: What about leads that came in after last night's copy?
+B: Those could be gone, and that's the gap your schedule decides. If each new lead also goes to the owner as a message right away, there's a second trail you can rebuild from.
+A: So the owner's inbox is a tiny accidental backup.
+B: A helpful extra, not the plan. The plan is the copy you made on purpose and tested. When you do your practice restore, time it too. Knowing it takes one evening is very calming.
+A: Check question. Is a copy on the same Pi a real backup? You know this one.
+A: (pause)
+B: No. If the Pi or its card dies, both copies are gone.
+A: Your task. Check when Kroverly's data was last backed up, and where that copy is.
+B: And the honest answer might be never, and nowhere. That's a fine answer. It's useful.
+A: How do I start in two minutes?
+B: Open a note and write two lines. Last backup, question mark. Where it lives, question mark. Then go look. Find the newest copy and read its date.
+A: And if there isn't one?
+B: Then make one copy right now, onto a different device. Imperfect today beats perfect someday. Automate it later.
+A: Four points. List what you can't rebuild.
+B: Keep a copy somewhere else, not just another folder.
+A: Keep a few older versions, and protect them like the original.
+B: And a backup isn't real until you've restored it.
+A: Go finish the course in the app, and then go check that date.
+B: Tell the poodle we said hello.

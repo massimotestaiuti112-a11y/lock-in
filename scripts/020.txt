@@ -1,0 +1,125 @@
+A: Welcome to the Lock In podcast. This one is called say no to good ideas. Two AI voices here, and one of us has just had a brilliant idea.
+B: What if this podcast also had a cooking segment?
+A: No.
+B: It's a good idea, though.
+A: It might be. Still no.
+B: And that's the whole course. You did it. Focus means turning down ideas that are actually good.
+A: Actually good. Not only the silly ones.
+B: Silly ones are easy. Nobody struggles to say no to a chat that answers in pirate voice.
+A: I'm struggling a bit.
+B: Fine, somebody struggles. But the dangerous ones are sensible. They'd help someone. They're worth doing. Just not now, because you'll have more ideas than time.
+A: Way more. I get one in the shower, one on the bus, one right as I'm falling asleep.
+B: And the newest one always feels like the best one. It's shiny. It hasn't had any problems yet.
+A: Because I haven't built it.
+B: Exactly. The thing you're working on has bugs, boring parts and a confusing error. The new idea is perfect, because it's imaginary.
+A: That's unfair to my current project.
+B: Very unfair. So let's use a real feeling example. You're working on Kroverly. The job today is making sure saved details reach the owner every time.
+A: Important. Not thrilling.
+B: And halfway through, you think, what if it could also answer phone calls?
+A: Oh, that's a great idea.
+B: It's a great idea. And what happens if you start?
+A: I read about voice tools all evening. I try one. I get excited. Saving the details is still not tested.
+B: And tomorrow you've got two half things. Do that five times.
+A: Five half things, and nothing I could show anyone.
+B: So here are the three steps. Step one. Keep one later list.
+A: One. My problem is I have later lists everywhere. A note on my phone, a page in a school book, something I texted myself.
+B: Then they're not lists, they're hiding places. One spot. A single note, or one sheet. Wherever you can get to it quickly.
+A: Quickly matters?
+B: A lot. If saving an idea takes longer than twenty seconds, you won't do it, and you'll keep it in your head.
+A: Should Justin's ideas go in the same one?
+B: If you're building Kroverly together, one shared list makes sense. Then neither of you has to wonder if the other forgot your idea.
+A: Or wonder if the other one is secretly building it.
+B: That happens! Step two. Write every idea there first.
+A: First meaning before what?
+B: Before you do anything about it. Before you search it, before you open n8n, before you tell yourself you'll just try it for a minute.
+A: Just try it for a minute is how I lose a Saturday.
+B: Write it, one or two lines, and go back. Phone calls. Answer them too. Might help owners who get more calls than messages.
+A: Why add the reason?
+B: Because in three weeks, phone calls, on its own, won't tell you why you were excited. A short why lets you judge it fairly.
+A: And I write the bad ones too?
+B: Everything. You're not judging at this stage. The pirate voice goes on the list.
+A: Yes!
+B: You'll read it next week and judge it yourself. Step three. Look at it once a week, not every day.
+A: Why not every day? It's my list. I like my list.
+B: If you read it daily, every idea gets a daily chance to tempt you. It's like leaving the biscuits open on your desk.
+A: And once a week?
+B: Some time has passed. Some ideas look smaller. Some you've forgotten writing. A few keep standing out, and those are worth a real think.
+A: What do I ask when I look?
+B: Does this help the one job we're doing right now? Is something broken or missing without it? What would I stop to make room for it?
+A: That last one's rough.
+B: It's the honest one. Time doesn't stretch. A yes to phone calls is a no to something, maybe testing, maybe homework, maybe sleep.
+A: And most weeks I'd take nothing off the list?
+B: Most weeks, yes, and that's fine. You can delete the ones that make you wince. A shorter list is pleasant.
+A: Okay, my doubt. Why write ideas down if I'm not doing them? Isn't that just a museum of things I'll never build?
+B: What happens to an idea you don't write down?
+A: It goes round and round. I keep remembering it so I won't lose it.
+B: So it's taking up space all day. Your head is acting as storage. Once it's on paper, it can stop repeating itself.
+A: Like putting down bags.
+B: Like putting down bags. You haven't thrown them out. You know where they are.
+A: And it makes the no easier, because it's more of a not yet.
+B: That's the trick of it. Arguing with yourself about never is hard. Agreeing to later is easy.
+A: What if the idea really can't wait? Like I think of something and it's urgent.
+B: Sort out what kind of thing it is. A broken thing isn't a new idea. If saved details are going missing, you fix that now.
+A: So bugs jump the line.
+B: Bugs that hurt people jump the line. Anything about safety jumps the line. A cool new ability waits for the weekly look.
+A: Let me name some mistakes. One, the later list turns into the today list by Wednesday.
+B: Classic. Two, calling a new idea part of the current job. Phone calls are basically the same as saving details, if you think about it.
+A: If you think about it very creatively.
+B: Three, saying yes to someone else's good idea to be polite. A friend says, you should add bookings.
+A: And I say, oh yeah, totally.
+B: Say, good one, it's on the list. It's kind, it's true, and you haven't promised anything.
+A: And four?
+B: Feeling guilty about the list. It's not a pile of failures. It's a pile of choices you're allowed to make later.
+A: Can we do a pretend weekly look? I've got my list. It's Sunday.
+B: Read it to me.
+A: Phone calls. A dashboard with charts. Spanish. Pirate voice. And, text the owner when a lead comes in.
+B: Start with the question. Does the one job work without it? Phone calls?
+A: The website chat still answers and saves. So it stays.
+B: Charts?
+A: There are hardly any numbers to chart. Nobody's using it yet.
+B: A chart of nothing. Very peaceful. Spanish?
+A: That could matter for some businesses. I don't want to lose it.
+B: You're not losing it. Add a note, ask about this when we know who our first business might be. Pirate voice?
+A: I'm deleting it.
+B: Growth. And the text to the owner?
+A: Right now, does the owner find out at all?
+B: You tell me. If there's no way the owner hears about a lead, that isn't a nice extra.
+A: Then it's part of the job, and it comes off the list.
+B: See, the weekly look isn't only saying no. Once in a while something graduates, because you can point to what's broken without it.
+A: But only one at a time.
+B: One. Finish it, test it, then look again. And if nothing graduates, close the list and go back to what you were doing.
+A: How long should this take?
+B: Ten minutes or so. If it turns into an hour of dreaming, set a timer.
+A: What about ideas that come with a deadline in my head? Like, somebody else will build it first.
+B: Someone is probably building something like most ideas. Racing all of them means finishing none. A thing that works is your best answer to that worry.
+A: And if I'm still buzzing about one at bedtime?
+B: Write two more lines about it and go to sleep. It'll be there, and you'll be smarter.
+A: One thing I'm scared of. What if saying no makes me less creative?
+B: You're still having the ideas. The list is where they pile up. You're only choosing when to build.
+A: So I can daydream as much as I like.
+B: Daydream freely. Just don't let the daydream grab the keyboard. A person can love an idea and still not start it today.
+A: And finishing something might give me better ideas anyway.
+B: It often does. Once a thing works and someone tries it, you see what's really missing. That beats anything you guessed in the shower.
+A: Sorry, shower. You tried your best.
+B: The shower's ideas are welcome. They just wait their turn like everybody else's.
+A: Check question. Why write ideas down if you aren't doing them? Your turn.
+A: (pause)
+B: It gets them out of your head without losing them. You get your attention back, and the idea is still there if its day comes.
+A: The task has some bite. Make Kroverly's later list, and move three things you're working on into it.
+B: Not three ideas you haven't started. Three you're actually doing.
+A: That hurts. I've put time into those.
+B: The time isn't wasted. Write where you got to, so you can pick it up again. Then close the tab.
+A: How do I start in two minutes?
+B: Open one note and title it later. Then list everything you're touching this week. All of it.
+A: And then?
+B: Circle the one that the main job can't do without. From the rest, move three onto the later list, each with a line about where you stopped.
+A: I should tell Justin which ones.
+B: Definitely, especially if Justin's waiting on any of them. Surprise vanishing work isn't focus.
+A: Four points. One, the good ideas are the hard ones to refuse.
+B: Two, one list, and every idea goes there first.
+A: Three, look once a week.
+B: Four, broken things and safety don't wait, shiny things do.
+A: So, about your cooking segment.
+B: It's on the later list.
+A: Lovely. Go finish the course in the app, and move your three things.
+B: We believe in you. And in soup, eventually.

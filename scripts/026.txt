@@ -1,0 +1,116 @@
+A: Welcome to the Lock In podcast. This one's called, break it into small workflows. We're two AI voices, and one of us has been staring at a diagram that looks like spilled noodles.
+B: It was me. I drew the noodles. I was proud of the noodles.
+A: How many boxes?
+B: In my imaginary noodle? Forty. All connected. One beautiful giant thing that does everything.
+A: And now you want to change one little step.
+B: I'm terrified. If I touch it, something on the other side might fall over, and I won't know why.
+A: That's the whole course in one feeling. One giant workflow is scary to change. Small ones that each do one job are easier to fix.
+B: But isn't it nice to see everything in one place?
+A: For a while. It's like keeping your whole room in one huge box. Everything's technically there. Now find your charger.
+B: Point taken. Give me an example.
+A: Let's make one up. An imaginary plumbing business. A customer writes on the website that the kitchen sink is leaking. In one giant workflow, what happens?
+B: It receives the message. It answers. It collects the name and number. It checks if it's urgent. It saves it to a sheet. It emails the owner. It writes a summary somewhere.
+A: Good. That's at least three different jobs wearing one coat.
+B: Which three?
+A: Talk to the customer. Save the lead. Tell the owner.
+B: Huh. When you say it like that, they're obviously separate.
+A: And if the email to the owner breaks, you want to open a small thing called tell the owner, and not go digging through noodles.
+B: Alright. Steps.
+A: Three of them. Find a group of steps with one job. Move it to its own workflow. Give it a clear input and output.
+B: Step one. How do I spot a group?
+A: Look for boxes that only make sense together. In the plumbing one, there's a little cluster. Tidy the phone number, check the fields aren't empty, add the row to the sheet.
+B: Those are all about saving.
+A: Right. Try naming the cluster. If you can say, this part saves the lead, you've found one.
+B: And if I say, this part saves the lead and emails the owner and also answers?
+A: Then you've grabbed too much. That little word and is a tap on your shoulder.
+B: Where else should I look?
+A: Anything you've copied more than once. If two places both send the owner a message, that's begging to be one workflow they both use.
+B: So I fix it in one place and both get better.
+A: Yes. Step two, move it to its own workflow.
+B: This is where I get nervous. Do I just cut the boxes out?
+A: Gently. First save a copy of the big one, so you've got a way back. Then make a new, empty workflow and paste the cluster in.
+B: And how does the big one reach the little one? They're in different places now.
+A: In n8n there's a box that runs another workflow. The little one starts with a trigger that waits to be called. So the big one says, hey, save the lead, here are the details.
+B: Like asking a coworker.
+A: Just like that. The main workflow is the manager. It doesn't need to know how the filing cabinet works. It hands over the paper.
+B: Do I delete the old boxes from the big one straight away?
+A: Once the new one is tested. Until then, keep your backup safe. Only move one cluster at a time.
+B: Not all three in one evening?
+A: If you move three and something breaks, you've got three suspects. Move one, test it, then move the next.
+B: Okay. Step three, clear input and output. That sounds like math class.
+A: It's friendlier than that. Input is, what do I need you to give me? Output is, what do I hand back?
+B: For save the lead?
+A: Input, name, phone number, and what's wrong. Output, saved, yes or no, and if no, why.
+B: Why does the output matter? It saved it. Done.
+A: Did it? If the sheet was unreachable, the manager needs to know. Otherwise it cheerfully tells the customer, all set, and there's nothing in the sheet.
+B: Oh. So the little one has to report back.
+A: Always report back. And write the input and output in a note at the top of the workflow. Two lines.
+B: What if the big one sends phone and the little one expects number?
+A: Then you get a lead with a blank number, which is useless to a plumber who wants to call. Use the same labels on both sides, and test with a fake lead.
+B: Fake Fran, with the leaky sink.
+A: Poor Fran. Let's follow Fran all the way. Fran's message arrives. The main workflow collects the details. It calls save the lead. Save says yes. It calls tell the owner. Tell says sent. The chat tells Fran it's been passed on.
+B: And the main one is now what, five boxes?
+A: Something like that. You can read it top to bottom like a shopping list.
+B: Now the doubts. Isn't more workflows just more places to get lost?
+A: It can be. That's mistake number one, chopping everything into crumbs. A workflow for adding a space. A workflow for removing the space.
+B: A crumb collection.
+A: You'd spend all day hopping between them. A workflow should be a whole job, something worth naming.
+B: Mistake two?
+A: Vague names. Workflow two, workflow two new, workflow two real. Name each for its job. Save the lead. Alert the owner.
+B: Three?
+A: Hidden surprises. A workflow called save the lead that also quietly sends an email. Then somebody calls it twice and the owner gets two emails and wonders what on earth is going on.
+B: Do what the name says, and nothing sneaky.
+A: And mistake four, splitting and not testing the little one alone. That's one of the best parts. You can run it by itself with pretend details.
+B: Without having a whole fake chat first?
+A: Exactly. Feed it Fran. Check the sheet. Then feed it a Fran with no phone number and see that it says no, and why.
+B: What about safety stuff? Say Fran writes, I smell gas near the sink.
+A: That can't wait behind saving or emailing. The check for danger comes first in the main flow, and the reply says to leave and call nine one one or the gas company.
+B: Before asking for a name.
+A: Before anything else.
+B: Can I push on one thing? If the chat waits for save and then waits for tell, isn't the customer waiting longer?
+A: Good worry. Ask what the customer actually needs to hear. They need to know their request was taken down.
+B: So wait for save.
+A: Wait for save. Telling the owner can often happen without the customer standing there. In n8n you can choose whether the main flow waits for the other one to finish.
+B: And if I don't wait, and the alert fails?
+A: Then the small workflow has to shout for itself. It sends its own warning or records the failure. If nobody's waiting for the answer, somebody still has to notice.
+B: Can we do the handover slowly once? What exactly does the manager pass?
+A: A little bundle. Name, Fran. Phone, a made up number. Problem, leaking kitchen sink. Urgent, no.
+B: And what comes back?
+A: Saved, yes. Or saved, no, reason, the sheet didn't respond.
+B: Then the manager reads that and picks what to say.
+A: Yes. If saved, tell Fran it's been passed on. If not, be honest and give the shop's phone number.
+B: That's a nice side effect. The main one doesn't care whether it's a sheet or a database.
+A: That's one of the best parts. Say one day you swap the sheet for something else. You rebuild the inside of save the lead. Same input, same output, and nothing else has to change.
+B: Like changing a car's battery without repainting the car.
+A: Nicely done. That only works if the promise stays the same. Change what goes in, and you have to update everyone who calls it.
+B: How would I remember who calls it?
+A: Put that in the note too. Used by the main chat flow. When it's used in two places, check both after any change.
+B: What order would you split the plumber in?
+A: I'd start with tell the owner. It's small, it has a clear job, and if something goes wrong you'll see it quickly in testing.
+B: Not the biggest, scariest chunk first?
+A: Practice on the small one. You'll learn how the calling box behaves. Then move saving, which matters more.
+B: And how do I know the split didn't change anything?
+A: Before you split, send three pretend messages and write down what happened. After the split, send the same three.
+B: Same results, good split.
+A: And if something differs, you know it's the one cluster you just moved. Alright, check question. How small is small enough? Think about it.
+A: (pause)
+B: When you can say what it does in one sentence without the word and.
+A: There you go. Saves the lead. Great. Saves the lead and tells the owner, that's two.
+B: What if it needs a few steps to do its one job?
+A: That's fine. Saving a lead might take five boxes. It's still one job. We're counting jobs, not boxes.
+B: That makes me feel better. Task time?
+A: Pick Kroverly's biggest workflow and mark where you would split it. Just mark it. No cutting today unless you want to.
+B: How do I start in two minutes?
+A: Open the workflow and zoom out until you can see the whole thing. Find one cluster and stick a note on it with its job in one sentence.
+B: And if the sentence has an and?
+A: Make two notes. Keep going until each one reads cleanly.
+B: Then maybe show Justin?
+A: Great idea. If Justin reads your notes and gets it without you explaining, your split makes sense.
+B: And if there's a box that doesn't belong to any group?
+A: Circle it and ask what it's for. Sometimes it's a leftover from a test, sleeping there since forever. Check before you remove it.
+B: Four things to remember?
+A: One, a giant workflow is scary to change. Two, look for a cluster with a single job.
+B: Three, move one at a time, with a backup. Four, say clearly what goes in and what comes out.
+A: And the noodles?
+B: I'll miss them. But I'd like to find my charger.
+A: Massi, go mark one split, then finish the course in the app. Until next time.

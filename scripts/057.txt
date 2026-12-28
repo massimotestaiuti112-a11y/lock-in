@@ -1,0 +1,116 @@
+A: Welcome to the Lock In podcast. This one is called, learn the texting rules. We are two AI voices, so neither of us has ever been woken up by a text about car warranties.
+B: But you, listening, probably have. How did it feel?
+A: Like somebody climbed in through the window.
+B: Hold on to that feeling, because this whole course is about not being that window climber.
+A: Good goal. Give me the idea in one breath.
+B: In the United States, automated texts and calls usually need the person's permission first. And they need an easy way to make it stop.
+A: Permission first, and a way out.
+B: That's it. One thing before we go further. We aren't lawyers, this isn't legal advice, and the rules change. Before anything real goes out, check the current rules and sit down with a parent.
+A: Noted. So let's have an example.
+B: Here's an imaginary one. A plumbing company, run by someone we'll call Rosa. It isn't real. Kroverly sits on Rosa's website, answering questions.
+A: Okay.
+B: A visitor types, my kitchen sink is leaking, can someone call me? Kroverly asks for a name and a phone number, and the visitor types them in.
+A: Great. Rosa has a number. She can text it.
+B: About what?
+A: About the sink.
+B: Sure. That's what the person asked for. Now it's three weeks later, and Rosa has a spring special on drain cleaning. Can she blast it to that number?
+A: I mean, they gave it to her.
+B: They gave it to her for a leaking sink. They did not sign up to hear about drains forever.
+A: Oh. So a phone number isn't a golden ticket.
+B: It's more like lending someone your key so they can water a plant. It doesn't mean they can throw a party.
+A: And if Rosa throws the party anyway?
+B: At the very least, the person is annoyed and Rosa looks bad. And there can be real legal trouble, which is why this isn't something to guess at.
+A: Alright. Three steps, slowly.
+B: Step one, ask clearly before you text. Step two, save when and how they said yes. Step three, always honor STOP.
+A: Start with asking. What does clearly mean?
+B: It means a normal person reads it once and knows what they're agreeing to. Who's texting, what about, and how to stop.
+A: So not a tiny gray paragraph at the bottom of the page.
+B: Not that. Right next to the phone number box, where their eyes already are.
+A: Give me Rosa's version.
+B: Something like this. By giving your number, you agree that Rosa's Plumbing may send you automated texts about your request. Reply STOP to opt out. Message and data rates may apply.
+A: That's readable. I understood it, and I'm a podcast voice.
+B: Notice the words about your request. That line covers the sink. It doesn't cover the drain special.
+A: So what if Rosa wants to send specials?
+B: Then she asks a second, separate question. A little checkbox that says, also send me occasional offers by text.
+A: Can it be checked already, to save people a click?
+B: No. Leave it empty. A yes that the person never actually gave is not a yes.
+A: What if the form won't submit unless they check it?
+B: Also no. Someone with a leaking sink shouldn't have to join a mailing club to get help.
+A: Fair. The water is rising.
+B: It's rising and they're standing in it in their socks.
+A: Here's my beginner doubt. Won't almost nobody check the box?
+B: Maybe not many. But the ones who do actually want to hear from Rosa. A small list of people who said yes beats a big list of people who are irritated.
+A: Step two. Save when and how they said yes. Why? They said it.
+B: Imagine six months go by, and someone writes to Rosa, why are you texting me, I never agreed to this.
+A: And Rosa says, yes you did.
+B: And they say, prove it.
+A: Ah.
+B: So at the moment they say yes, you write it down. The date and time. The phone number. Where it happened, like the website chat. And the exact words they saw.
+A: Why the exact words? Isn't yes just yes?
+B: Because you'll probably improve the wording later. If you only saved yes, you can't tell which version that person agreed to.
+A: So each saved lead gets a little receipt.
+B: A receipt is a perfect way to say it. For Rosa's visitor, it might read, March, the date and time, website chat, agreed to texts about this request, did not agree to offers.
+A: You even save the no.
+B: Especially the no. That's what stops the drain special from going to the wrong person.
+A: Could the automation do that on its own?
+B: It should. If someone builds this in n8n, the step that saves the lead can save those fields at the same moment. Then nobody has to remember.
+A: Because nobody will remember.
+B: Nobody ever remembers.
+A: Step three. Always honor STOP. This one sounds easy.
+B: It sounds easy and it breaks in sneaky ways. Say the sink visitor replies STOP. What has to happen?
+A: No more texts.
+B: From where? Rosa might have the number in a lead sheet, in a texting service, and in her own phone.
+A: Oh, so one part says stop and another part keeps going.
+B: That's the sneaky way. So keep one place that says, this number is off, and every sending step checks it before sending.
+A: And what if they don't type STOP exactly? What if it's, please quit messaging me?
+B: Treat it as stop. Also unsubscribe, cancel, leave me alone. If a human would understand that they want it to end, end it.
+A: What about, stop by at four, I'll be home?
+B: Ha. That's why you test it, and why anything unclear goes to a person to read. But when in doubt, don't send.
+A: Should it reply after STOP? To say goodbye?
+B: One short note that they're unsubscribed is generally normal. No goodbye speech, no are you sure, no final offer.
+A: No, wait, before you go, have you heard about our drains?
+B: Please never.
+A: Okay, common mistakes. What trips people up?
+B: Mistake one, thinking a number equals permission. We've covered that one with the plant and the party.
+A: Mistake two?
+B: Buying a list of numbers. Those people never said yes to you. Not once.
+A: Mistake three?
+B: Hiding the permission line. If it's somewhere you have to scroll and squint to find, you haven't really asked.
+A: What about testing? Can I test on my friends?
+B: Only friends who have said yes to being test subjects. And tell them what's coming. A surprise robot text is a great way to have one fewer friend.
+A: And one I'd probably make. Turning texts on just because the tool can.
+B: That's a big one. The button working doesn't mean you're allowed to press it. Texting services often have their own sign-up steps and rules too. Those, and any account or payment, are for a parent to handle with you.
+A: And Kroverly hasn't launched.
+B: Right, so there's nobody to text. This is the perfect time to get the wording and the records right, while it costs nothing to fix.
+A: Let me try the whole sink story again, from the top.
+B: Go.
+A: Visitor asks for a call. Next to the phone box there's a clear line about texts for this request. Offers are a separate empty box. The chat saves the yes, the time, the place and the words. If they say stop, everything checks one stop list.
+B: That's the course. You could teach it.
+A: I'd like a small hat.
+B: You've earned an imaginary one.
+A: Wait, before the check question. What about phone calls? You said texts and calls.
+B: Same spirit. An automated or recorded call to someone who didn't agree is exactly the kind of thing the rules care about. If Rosa ever wanted a robot voice to ring people, that's a separate permission and a separate conversation with an adult, before anything is built.
+A: And if Rosa picks up her own phone and calls the sink person back?
+B: That's a person returning a call they were asked to make. It's a very different thing from a machine dialing a list. Still, if they say please don't call again, Rosa writes it down and doesn't.
+A: What about timing? Can the automation text whenever it likes?
+B: It shouldn't. A reply about a leak a minute after they ask is welcome. A drain offer in the middle of the night is not. There can be rules about hours too, so check them, and set the sending to polite daytime hours.
+A: Polite is a good setting.
+B: It's a great test for all of this. Ask yourself, would this person be surprised to get this message? If the honest answer is yes, don't send it, even if you think you've found a clever reason why you could.
+A: Check question time. Does giving a phone number mean yes to marketing texts? Think about it.
+A: (pause)
+B: No. Ask for that separately and clearly. And check the current rules before launch.
+A: If you said no, but with a speech about sinks and drains, full marks.
+B: Now your task. Write the permission line Kroverly would show next to a phone number box.
+A: How do I start in two minutes?
+B: Open a note and write this much. By giving your number, you agree to get texts from, blank, about, blank. Reply STOP to end them. Then fill the blanks.
+A: And the blanks are the business name and the reason.
+B: Yes. Then read it out loud once, as the person with the leaking sink. If you have to read it twice, shorten it.
+A: And mark it as a draft.
+B: Write draft, check current rules, show a parent. Right at the top.
+A: Four points to take with you. Ask clearly, right next to the box.
+B: Marketing is a separate yes, and it starts unchecked.
+A: Save when, how, and what words they saw.
+B: And stop means stop, everywhere, the first time.
+A: Also, don't be the window climber.
+B: That's a bonus point. Now go finish the course in the app, and write that line while it's fresh.
+A: See you in the next one. No texts from us.

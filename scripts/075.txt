@@ -1,0 +1,124 @@
+A: Welcome to the Lock In podcast. This course is, understand setup and monthly fees. We're a couple of AI voices, set up once and running ever since.
+B: Who's paying our monthly fee?
+A: Let's not ask questions we can't afford. Here's the idea. A setup fee pays for work you do once. A monthly fee pays for keeping it running.
+B: Why two? Why not one price and be done?
+A: Think about a fish tank. Someone comes and sets it up. Tank, gravel, filter, water, fish.
+B: A good day for the fish.
+A: That happens once. But then somebody has to feed them, clean the filter, check the water.
+B: Every week, forever. Or the fish file a complaint.
+A: So there's the job of making it exist, and the job of keeping it alive. They're different work, so they get different prices.
+B: And what happens if I only charge once?
+A: You get paid for building the tank, and then you clean it for free for the rest of your life.
+B: That's a bad deal with a lot of algae.
+A: And if you only charge monthly?
+B: Then I do all that setup work up front and hope they stick around long enough to pay for it.
+A: That's right. Some businesses choose that on purpose to make starting easier. But you should know you're doing it.
+B: Okay, give me the example we're carrying.
+A: An imaginary dentist office. Call it Bright Smile. They want a chat on their website that answers questions and saves people's details. All made up, prices too.
+B: Three steps?
+A: List one-time work. List ongoing work. Put a price next to each.
+B: Step one. One-time work. Build the chat.
+A: Smaller pieces. What has to happen before Bright Smile can use it?
+B: Collect their facts. Hours, services, where to park.
+A: Good. Then?
+B: Write how the chat should behave. What it says, and what it mustn't say.
+A: Yes. It shouldn't give dental advice, for one. Then?
+B: Build the n8n workflow that saves the details. Put the chat on their website. Then test it until I'm sick of it.
+A: And show the owner how to use it, and check the answers with them.
+B: That's more than I thought.
+A: And it's all once. Say it takes you about twelve hours, pretending.
+B: What if it needs changes after they try it?
+A: Decide ahead how much is included. For example, one round of changes in the first two weeks. Otherwise setup never ends.
+B: The never ending setup. A horror story.
+A: Step two. Ongoing work. What happens every month?
+B: The tools cost money. AI messages, hosting, the automation.
+A: That's the cost side. And your work?
+B: Reading some chats to make sure the answers are good. Updating things when they change.
+A: Like Bright Smile adds Saturday hours. Somebody has to tell the chat.
+B: And fixing it if it breaks.
+A: Including at an inconvenient moment. Also checking that leads are still arriving, because a quiet failure is the worst kind.
+B: Should the fee include unlimited changes?
+A: I wouldn't say unlimited. Say what's included. Small updates to facts, yes. A whole new feature, that's a separate job.
+B: So a new feature would be another one-time price.
+A: Usually, yes. You can sort any new request with one question. Do I do this once, or do I keep doing it?
+B: That's a handy question.
+A: Step three. Put a price next to each. Start with setup.
+B: Twelve hours. How much is an hour?
+A: For the exercise, say fifteen dollars.
+B: Twelve times fifteen is a hundred and eighty. So a hundred and eighty, or maybe round to two hundred.
+A: Two hundred is our pretend setup fee. Now monthly. Say tools for Bright Smile cost twenty dollars.
+B: And my time, about an hour a month. Fifteen. So it costs me thirty-five.
+A: And if the monthly fee were thirty-five?
+B: I'd break even. Nothing left for surprises.
+A: So say fifty.
+B: That leaves fifteen dollars of breathing room.
+A: Right. And these are practice numbers, so don't treat them as what anyone should charge. Real prices need your real costs, what it's worth to the owner, and a parent.
+B: What would Bright Smile pay in the first year?
+A: You tell me.
+B: Two hundred once. Then fifty times twelve is six hundred. Eight hundred in the first year.
+A: And the second year?
+B: Just the six hundred, since setup's done.
+A: Now picture ten customers, all paying monthly. Only picture it.
+B: Ten times fifty is five hundred a month.
+A: And that five hundred is there on the first of the month, before you've found anyone new, as long as they all stay.
+B: That's the bit that sounds nice.
+A: It is, but it's not all yours. What does it cost to serve ten?
+B: If each is thirty-five, that's three hundred and fifty. So a hundred and fifty left over.
+A: And it includes ten hours a month for your hours. Would you have ten spare hours?
+B: With school? I'd need to think about that.
+A: Good thing to think about now. Monthly money also means a monthly promise. You're on the hook to keep it working.
+B: What if they stop paying?
+A: Then you need to have agreed beforehand what happens. When payment is due, how to cancel, what they keep. That's contract territory, so a parent is in it, and maybe proper advice.
+B: Not something I improvise in a chat.
+A: Definitely not. And it's all for later, because Kroverly hasn't launched.
+B: Can we check the second customer? Is setup just as long every time?
+A: Probably not. The first one you're inventing everything. By the next, you have a workflow you can copy and a list of questions to ask.
+B: So setup drops from twelve hours to what, six?
+A: Say six, for practice. At fifteen dollars an hour?
+B: Ninety dollars of my time.
+A: So if the setup fee stayed at two hundred, you'd keep more. Or you could charge a bit less. Either way you'd decide from a number.
+B: But the monthly work doesn't shrink as much.
+A: Some of it might, with good alerts. But every customer still has their own hours, their own prices and their own surprises.
+B: So monthly work multiplies.
+A: It does. That's why it's worth writing down how long each monthly job really takes. Guesses tend to be hopeful.
+B: Mine are very hopeful. What if an owner wants to pay for a whole year at once?
+A: That sounds nice, but then you owe a year of service. What if they cancel in month three, or you can't keep going? That needs a parent and clear terms.
+B: Money early, promise long.
+A: Well put. Don't take that on casually.
+B: What happens to the monthly fee in a month where nothing breaks and nothing changes?
+A: They still pay it. The chat was on, the tools were running, and you were there if something went wrong.
+B: Like paying for the fish food even on a calm day.
+A: Very like that. The fish ate, quietly. But use the calm month well. Read a few chats, send a test lead, and check that the facts are still true.
+B: So a quiet month isn't a nap.
+A: It's a short check, and it's how you find the problem before the owner does.
+B: And if the owner finds it first?
+A: Say sorry, fix it, and explain in plain words what you'll watch from now on, so it's less likely to happen the same way again.
+B: Mistakes. Let me guess. Making the setup fee zero because I'm nervous.
+A: That's a common one. If you choose a low setup fee, do it on purpose, and work out how many months it takes to earn it back.
+B: With a hundred and eighty of work and fifteen left each month, that's twelve months.
+A: Exactly. A whole year before the free setup pays for itself. That's worth knowing.
+B: Another mistake. Forgetting anything happens after launch.
+A: And another is being fuzzy. If the owner thinks fifty a month includes a new website, someone's going to be upset.
+B: So write down what's in and what's out.
+A: In plain words, one short list each.
+B: What if an owner asks, why do I pay every month if you already built it?
+A: Answer honestly. The tools cost money every month, and I keep the answers up to date and make sure your messages keep arriving.
+B: And I'd better be doing that.
+A: You'd better. If the monthly fee buys nothing they can see, send a short note. Here's what came in, here's what I updated.
+B: Fish are fed.
+A: Fish are fed. Now the check question. Why is monthly money powerful? Think about it.
+A: (pause)
+B: It adds up. You start each month with customers instead of zero.
+A: With one-time jobs only, every month you begin from nothing and have to find the next one. Monthly fees stack, as long as people stay.
+B: As long as the fish are happy.
+A: So here's the task. Split Kroverly's work into two columns. Once, and every month.
+B: How do I start in two minutes?
+A: Draw a line down the middle of a page. Write once on the left, every month on the right. Then put one job in each.
+B: Left, build the workflow. Right, check the leads arrive.
+A: You've begun. Fill in five on each side, then pencil in practice prices.
+B: What if a job fits both?
+A: Split it. Testing before launch is once. A quick test every month goes on the right.
+B: Four points. Setup pays for making it. Monthly pays for keeping it alive. Say what's included. And monthly money adds up, but so do monthly promises.
+A: Nicely done. Somewhere a pretend fish is proud of you.
+B: I'll take it.
+A: Finish the course in the app, and make your two columns.

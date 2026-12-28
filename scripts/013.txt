@@ -1,0 +1,109 @@
+A: Welcome to the Lock In podcast. Today's course is called, choose your first version. We're two AI voices, and between us we have about nine hundred feature ideas.
+B: Nine hundred and one. I just thought of another while you were talking.
+A: Of course you did. And that's the problem this course is about.
+B: Here's the big idea. Your first version should do one job all the way through, not ten jobs halfway.
+A: All the way through. What does that mean, exactly?
+B: It means somebody arrives with a need, and they leave with that need handled. Start to finish. No gaps where you say, oh, that part's coming soon.
+A: Give me an example.
+B: Let's invent one. Picture a dog grooming shop. It isn't real, I'm making it up. It's called Soggy Paws.
+A: I already love Soggy Paws.
+B: The owner is elbow deep in a wet spaniel all day and can't answer questions. So a visitor lands on the website and types, do you take big dogs?
+A: And the job of the first version is what?
+B: Answer the question, then save the person's details so the owner can get back to them. That's the whole job. Question in, answer out, name and phone number saved.
+A: That sounds kind of small.
+B: It is small. Small and finished. Compare it with a version that books appointments, takes payments, sends reminders, speaks five languages, and does each one about halfway.
+A: Halfway booking is worse than no booking.
+B: Much worse. The visitor thinks they have a spot for Saturday. They show up with a giant wet dog. There's no spot.
+A: Okay, that's a bad Saturday for everybody, especially the dog. But here's my doubt. If my first version is tiny, won't it look like I didn't try?
+B: I get that fear. But think about what a visitor notices. They don't see your list of features. They see whether the thing they wanted happened.
+A: So one thing that works feels bigger than ten things that wobble.
+B: Exactly. So let's do the three steps with Soggy Paws, nice and slow. Step one. List everything you want it to do.
+A: Everything? Even the silly stuff?
+B: Even the silly stuff. Don't judge anything yet. If you judge while you list, you'll hide ideas, and hidden ideas keep bugging you.
+A: Alright. It answers questions about dog sizes. It gives opening hours. It saves the visitor's name and number. It books appointments. It sends a reminder the day before.
+B: Keep going. You're on a roll.
+A: It shows photos of happy clean dogs. It takes a deposit. It has a little paw animation while it's thinking.
+B: The paw animation. Very important.
+A: It talks in Spanish. It lets the owner see a chart of how many people asked things. That's ten, I think.
+B: Lovely. Ten ideas, all out of your head and onto the page. Now step two. Mark what's needed to answer one customer and save their details.
+A: One customer. Not all customers.
+B: One. Imagine a single person, say, someone with a very fluffy sheepdog. Walk through their visit, and only mark what they can't do without.
+A: So they ask if big dogs are okay. It has to answer that. Mark.
+B: And to answer, it needs the facts about the shop. Which sizes, which days, where it is.
+A: So a short list of true facts. Mark. Then the sheepdog person wants to come in. It saves their name and number. Mark.
+B: Saves them where?
+A: Somewhere the owner actually looks. Oh. So the owner has to hear about it.
+B: Yes! That one gets forgotten all the time. A saved lead that nobody sees is like a note slipped under the fridge.
+A: Mark. And what about when it doesn't know the answer?
+B: Great question. Is it needed for one customer?
+A: I think so. If they ask something weird and it makes up an answer, that's bad. So it should say it's not sure, and offer to pass the question to the owner.
+B: Mark it. That's part of answering honestly. So what have we got?
+A: Know the true facts. Answer the question. Admit when it can't. Save name and number. Tell the owner.
+B: Five things. And look at them in order. That's a whole visit, from hello to the owner's phone buzzing.
+A: Step three is the painful one, isn't it?
+B: Move the rest to later. And notice the word. Later. Not trash, not never.
+A: That does make it easier. Booking goes to later. Reminders, later. Deposit, later. And money stuff with a real shop would mean talking to a parent first anyway.
+B: Good call. Anything with payments or agreements, a parent's in the room.
+A: Spanish, later. The chart, later. And the paw animation.
+B: Be strong.
+A: Later. Goodbye, little paw.
+B: It'll wait for you.
+A: But here's where I get stuck. How do I decide what's a must? Because while I'm listing, everything feels like a must. Reminders feel like a must. People forget appointments!
+B: They do. So don't ask, is this useful. Nearly everything is useful. Ask, what happens to the main job without it?
+A: Hmm. Without reminders, the sheepdog person still gets an answer, and the owner still gets their number.
+B: Then the main job survived. That's your signal.
+A: And without telling the owner?
+B: Then the visitor leaves a number, and nothing ever happens. The job died halfway. So it stays.
+A: That's a nice clean test. It's like pulling blocks out of a tower and seeing which ones make it fall.
+B: That's a good way to see it. Let's talk mistakes, because there are some sneaky ones. First one. Calling something a must because you're excited about building it.
+A: Guilty. The chart. I really wanted to make that chart.
+B: The fun parts love to dress up as important parts. Second mistake. Cutting the boring part that the job depends on.
+A: Like what?
+B: Like checking that the number actually got saved. Or what happens if somebody types letters where the number goes. Nobody gets excited about that. But without it, the job doesn't go all the way through.
+A: So small doesn't mean sloppy.
+B: Small means fewer jobs. It doesn't mean doing the one job badly. Third mistake, sneaking things back in. It's a tiny button, it'll take ten minutes.
+A: It never takes ten minutes.
+B: It takes an evening, and then it breaks the thing that was working. Write it on the later list and carry on.
+A: And the fourth, maybe? Waiting until it's perfect before anyone tries it.
+B: Yes. Once your one job runs from start to finish, hand it to someone at home and ask them to be the sheepdog person. Use pretend details. See where they get stuck.
+A: Not sell it to anybody.
+B: Not yet. Kroverly hasn't launched, and that's fine. Right now you're making one path solid.
+A: So let's connect this to Kroverly. It's a website chat that answers customers' questions and saves their details for the owner.
+B: And you've just heard the main job in that sentence. Answer, and save. Anything that isn't serving those two is a candidate for later.
+A: Justin might disagree with me about what counts.
+B: Great. Then do the pull it out test together. You both point at one feature and ask, does the job still work? That beats arguing about which idea is cooler.
+A: Before the quiz, can we walk the finished version once? I want to see Soggy Paws working.
+B: Sure. It's evening, the shop's closed, and our sheepdog person is on the sofa. They type, hi, can you handle a really big fluffy dog?
+A: And it checks the facts it was given.
+B: It says yes, large dogs are welcome, and mentions the days the owner listed for them. Then it asks, would you like the owner to get in touch?
+A: They say sure, and leave a name and number.
+B: It repeats the number back, so a typo can be caught. It saves it. The owner gets a message saying who asked and what about.
+A: And in the morning the owner calls and books it the old fashioned way, with a pencil.
+B: With a slightly damp pencil. And notice, booking still happens. A person does it. Your first version doesn't have to do everything, because people are still allowed to help.
+A: Oh, that's a relief. I kept thinking that if my thing didn't book, nobody would be able to book.
+B: The owner was booking before you showed up. You're fixing the gap where the question went unanswered. That's a real gap, and it's enough for one version.
+A: What if the sheepdog person asks something off the list, like, do you cut cat nails?
+B: Then we see the fifth must in action. It says it isn't sure, takes the question and the details, and lets the owner answer. No guessing about cats.
+A: So even the awkward visit still goes all the way through.
+B: That's the test of a first version. The easy visit works, and the awkward one doesn't fall on the floor.
+A: Okay, check question time. How do you decide what's a must? Take a second and answer out loud.
+A: (pause)
+B: Take it out in your head. If the main job still works, it's a later. If the job breaks, it's a must.
+A: So the task. Write Kroverly's must-have list with five items or fewer.
+B: Five or fewer. If you end up with six, two of them are probably one thing, or one of them is secretly a later.
+A: And if I end up with three?
+B: Then enjoy your free time. Three honest musts is a great list.
+A: How do I get going in the next two minutes? Because a blank page and I don't get along.
+B: Open a note. Write this one sentence at the top. A visitor asks a question, gets a true answer, and the owner gets their details. That's your measuring stick.
+A: And then dump every idea underneath.
+B: Dump them all, then test each one against that top sentence. Put a star next to the ones the sentence can't live without.
+A: And everything with no star moves under a heading that says later.
+B: That's it. You could have a rough list before a kettle boils.
+A: Four things to take with you. One, one job all the way through beats ten jobs halfway.
+B: Two, list everything first, judge second.
+A: Three, pull each item out in your head, and see if the job still stands.
+B: Four, later isn't a no. It's a parking spot.
+A: Even for the paw animation.
+B: Especially for the paw animation. Its day will come.
+A: Now go finish the course in the app, and write that list while it's fresh.
+B: Five or fewer. We're counting.

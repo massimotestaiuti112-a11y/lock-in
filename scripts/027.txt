@@ -1,0 +1,120 @@
+A: Welcome to the Lock In podcast. We're two AI voices, and the course on the table is, name things clearly. Which is funny, since we're called A and B.
+B: I've been B my whole life. I don't know what I do either.
+A: That's exactly the problem. Picture opening a workflow and seeing a box called H T T P request seven.
+B: Seven! What happened to the other six?
+A: They're all there. H T T P request, H T T P request one, two, three, and so on. Which one saves the lead?
+B: No clue. I'd have to open every single one.
+A: And that's the idea of this course. A name like that means nothing next month. A good name saves you from opening every box.
+B: But when I'm building, I know what each one does. It's fresh in my head.
+A: It's fresh today. Think about a container in the freezer with no label. The day you put it in, you knew. It's soup. Obviously soup.
+B: And a month later it's a brown mystery.
+A: A frozen brown mystery, and you're defrosting it to find out. That's you, clicking open box after box at night when something's broken.
+B: Okay, I'm sold on labels. How do I write a good one?
+A: Three steps. Start with a verb. Say what it acts on. Use the same words everywhere.
+B: Let's have an example we can keep.
+A: An imaginary piano tutor. Pretend business. A parent uses the website chat to ask about lessons, and the workflow takes it from there.
+B: What are the boxes called right now?
+A: Webhook. If. Edit fields. Google sheets. Send email one.
+B: Those are just the kinds of box.
+A: Exactly. That's like naming your pets dog and other dog. It tells you the type, not the job.
+B: Step one, then. A verb.
+A: A doing word. Get, save, send, check, clean, find. Start the name with what the box does.
+B: Why at the start? Couldn't it go anywhere?
+A: Because your eye reads the left side first. Glance down a workflow and you see, receive, check, clean, save, send. You've got the story before you've read the rest.
+B: Like a recipe. Chop, fry, stir.
+A: Yes. And be honest about the verb. Handle and process are sneaky. Process lead. What does that mean?
+B: It means I didn't want to think about it.
+A: Pretty much. If you're tempted to write process, ask what actually happens. Are you tidying it, checking it, saving it?
+B: Step two, what it acts on.
+A: The thing. Save what? Send what, to whom? So our google sheets box becomes, save lead to sheet.
+B: And send email one?
+A: Email owner new lead. Or, send owner lead alert.
+B: What about the if box? Verbs and if don't feel like friends.
+A: They get along fine. Check if parent left a phone number. Or write it as a question, has phone number?
+B: And the webhook at the start?
+A: Receive chat message. Now read them in a row. Receive chat message. Check for phone number. Tidy phone number. Save lead to sheet. Email owner new lead.
+B: Oh, that's nice. I could hand that to anyone.
+A: Step three, use the same words everywhere.
+B: Meaning what?
+A: Pick one word for each thing and stick to it. Is our parent's request a lead, an inquiry, a contact, a prospect or a signup?
+B: I'd use whichever one I felt like that day.
+A: And then you search for lead and miss the three boxes where you wrote inquiry.
+B: Ouch. So I pick lead, and it's lead forever.
+A: Lead forever. In box names, in column headings, in the workflow's name. Same with owner. Don't call them owner here, boss there and client somewhere else.
+B: Especially client, since that could mean the tutor or the parent.
+A: Great catch. Words that could mean two people are the worst ones. You might even keep a tiny word list. Lead, the person asking. Owner, the business.
+B: Now let me be difficult. Renaming is boring, and it doesn't change what the workflow does.
+A: It doesn't change what it does. It changes how fast you can fix it. And the best time is the moment you add the box, while it takes five seconds.
+B: And if I've already got a pile of mystery boxes?
+A: Do ten at a time. Which brings us to the mistakes. First, renaming and never testing.
+B: Why would a name break anything?
+A: Some steps refer to other steps by name. n8n usually updates those references when you rename, but code or text you typed yourself can be missed. So run a test afterwards.
+B: Rename, then run. Got it. Second mistake?
+A: Writing a whole paragraph. This step takes the message and looks for the number and if it finds it, and on and on.
+B: A name with a plot.
+A: Aim for about three to six words. If you need more explaining, add a note beside it.
+B: Third?
+A: Names that lie. You called it email owner, then you changed it to send a text, and never renamed it.
+B: That's worse than request seven. At least seven doesn't pretend.
+A: Much worse. A wrong label sends you hunting in the wrong place. When you change a box's job, change its name right then.
+B: Any fourth?
+A: Putting private stuff in names. Don't name a test box after a real person or paste a phone number or a key in there. Names end up in screenshots.
+B: Fake parent, fake number.
+A: And don't forget the workflows themselves. My workflow three is request seven's cousin. Call it, capture piano lesson lead.
+B: Before the game, can I ask about the piano tutor's sheet? Do column headings count?
+A: Very much. A heading that says info is request seven wearing a tie.
+B: So what should the headings be?
+A: Parent name. Parent phone. Student age. Lesson request. Date received. Say what's in the column, not just that something is.
+B: Why not just name and phone?
+A: Whose name? There's a parent and a student. That's the same two people problem as client.
+B: And fields inside the workflow?
+A: Same rule. If it's parent phone in the sheet, call it parent phone everywhere. Then you aren't translating in your head at every step.
+B: What about when I have two boxes that do nearly the same thing?
+A: Then the names need to show the difference. Email owner new lead, and email owner failed save. Same verb, same person, different reason.
+B: Not email owner and email owner one.
+A: Right. If the only difference is a number, the difference is hidden.
+B: Do capital letters and style matter?
+A: Pick one style and keep it. Capital on the first word only is easy to read. The important part is that you don't mix five styles.
+B: How about emoji? A little rocket on the important ones.
+A: Tempting. But you can't easily search for a rocket, and a month later you won't remember what it meant.
+B: Rocket means fast? Rocket means finished? Rocket means I was excited?
+A: Almost certainly the last one. Use words. Words explain themselves.
+B: Here's a real doubt. What if I can't name a box because it does too much?
+A: Then the name is telling you something. If the honest name is, check number and save lead and email owner, that's probably three boxes.
+B: So a hard name is a hint to split it.
+A: Often, yes. A clear job is easy to name. A muddle fights back.
+B: Can I see the payoff? Something breaks at the piano tutor's. What happens?
+A: The run shows an error on a box called save lead to sheet. You already know the problem is somewhere around the sheet.
+B: And with the old names?
+A: Error in google sheets two. You open it, then you open google sheets and google sheets one to work out which is which.
+B: While a pretend parent waits.
+A: And while you get grumpier. The good name did half the detective work before you started.
+B: Alright, now I want my game.
+A: You've earned it.
+B: Can I play a round? Give me a mystery box.
+A: It takes the parent's message and makes it shorter so the owner can read it fast.
+B: Shorten text.
+A: Good start. Which text, and for whom?
+B: Summarize parent message for owner.
+A: Lovely. Verb, thing, and even who it's for. Another. It looks up whether this phone number is already in the sheet.
+B: Find lead by phone number.
+A: You're a natural. Now the check question. What's a good test of a name?
+A: (pause)
+B: Someone new could guess what the step does without opening it.
+A: Right. And the someone new might be you, in March, having forgotten all of it.
+B: March me is basically a stranger. What's the task?
+A: Rename ten steps in one Kroverly workflow, using names like save lead to sheet.
+B: And how do I get going in two minutes?
+A: Save a copy of the workflow first. Then find the worst name in it, the one with a number on the end. Open it, read what it does, and rename it.
+B: One down, nine to go.
+A: And the first one is the hardest, because you're choosing your words. Write down the ones you pick, like lead and owner, and reuse them.
+B: What if I open a box and can't tell what it does?
+A: That's a discovery. Run a test and watch what goes in and what comes out. If it does nothing useful, you might have found a leftover.
+B: And could I try the naming test on a real person?
+A: Sure. Show Justin the names, with every box closed, and ask what the workflow does. Where Justin hesitates, rename.
+B: Okay, four points.
+A: One, a number on the end of a name is a sign you haven't named it yet. Two, start with a verb, then say what it acts on.
+B: Three, one word for one thing, everywhere. Four, if someone new can guess the job, it's a good name.
+A: And if they guess soup?
+B: Then it's a mystery container, and we relabel.
+A: Massi, go rescue ten boxes, then finish the course in the app. See you soon.

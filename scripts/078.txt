@@ -1,0 +1,125 @@
+A: Welcome to the Lock In podcast. This one is, keep simple books. We're two AI voices, and no, these aren't the kind of books with dragons.
+B: I'm already disappointed.
+A: Maybe one very small dragon called, where did that money go.
+B: Okay, I'm listening.
+A: Keeping books just means recording money as it moves. Money comes in, you write it down. Money goes out, you write it down.
+B: That's the whole thing? It sounds like a grown-up thing with calculators and stress.
+A: It can get complicated in big companies. For a tiny project, it's a list.
+B: So why don't people just do it at the end of the year?
+A: Imagine trying to remember what you had for lunch every day since last spring.
+B: A sandwich. Probably.
+A: Now imagine each sandwich needs a price, a date and proof.
+B: Oh, that's a terrible weekend.
+A: That's doing books once a year. A pile of emails, mystery charges, and you squinting at something called a service fee.
+B: Who is service fee? What does service fee want?
+A: Do it the same day and you know exactly what it was. So let's use one example. An imaginary student, Sam, building a little website helper. Invented numbers.
+B: Let's meet Sam's money.
+A: Three steps. Make a sheet with date, what, in, out. Add things the same day. Save every receipt.
+B: Step one. The sheet. Do I need special software?
+A: Not to begin. Any spreadsheet works. Four columns across the top. Date. What. In. Out.
+B: What goes in what?
+A: A few plain words that future you will understand. Not, stuff. Try, hosting, monthly. Or, domain name, one year.
+B: Let's fill it in. I'll be Sam. On the third of the month I paid for hosting.
+A: Say ten dollars.
+B: Date, the third. What, hosting. In, nothing. Out, ten.
+A: On the fifth, the AI tool, fifteen dollars.
+B: Fifth, AI model usage, out, fifteen.
+A: On the ninth, a relative gives Sam twenty-five dollars toward the project.
+B: In, twenty-five! Sam's first income.
+A: Careful. Write it in, but call it what it is. It's a gift or help from family, not a sale.
+B: Why does that matter?
+A: So you don't later think the business earned it. A parent can tell you how to treat it.
+B: Twelfth of the month?
+A: Domain name, twelve dollars.
+B: Out, twelve. Now let me total. In is twenty-five. Out is ten plus fifteen plus twelve. Thirty-seven.
+A: So the difference?
+B: Twelve dollars more went out than came in.
+A: And you know that in ten seconds. That's what the sheet is for.
+B: Could I add a column for the running total?
+A: If you like. After those four lines it reads minus ten, minus twenty-five, zero, minus twelve.
+B: Wait, let me check. Minus ten, minus twenty-five, then the gift of twenty-five takes it to zero, then the domain makes it minus twelve. Yes.
+A: And it matches the totals. Matching two ways is a good habit.
+B: Step two. Add things the same day. What if I forget?
+A: Then tie it to something. When the receipt email lands, you add the line before you close it.
+B: And for charges that happen automatically?
+A: Those are the sneaky ones. Pick a day each week, five minutes, and check the statements with a parent, or have them check with you.
+B: A money check-in.
+A: With a snack, ideally. And if you can't work out what a charge is, don't delete it or guess. Write, unknown, and find out.
+B: Because it might be a tool I forgot.
+A: Or something that isn't yours at all. An unfamiliar charge is one to show a parent right away.
+B: Step three. Save every receipt. Even a two dollar one?
+A: Every one. A receipt is the proof that the line on your sheet really happened.
+B: Where do I put them?
+A: One folder. Name each file the same way, date first, then what it is. Like, the date, then hosting.
+B: So they line up in order by themselves.
+A: As long as you write the year first, then the month, then the day.
+B: And paper ones?
+A: Take a photo that day. Some paper receipts fade, and they all like to hide in pockets.
+B: And get washed.
+A: A clean receipt that says nothing. Also keep a backup of the folder, because computers have bad days.
+B: Then there's keeping business money separate. My money is just my money.
+A: It gets muddy quickly. Sam buys a snack and a hosting plan from the same place. A month later, which was which?
+B: The snack was for morale.
+A: Morale is not on the sheet. Keeping it apart can mean a separate account, and that's something a parent has to set up or decide on.
+B: And if there isn't one yet?
+A: Then at least keep the business lines on their own sheet, and only put business things there.
+B: What about taxes? The word makes me want to lie down.
+A: Good records make that much easier. But whether anything is owed, and what has to be filed, depends on where you are. That's one for a parent, and maybe a tax professional.
+B: Not for two AI voices.
+A: Definitely not. Our job is, have the information ready.
+B: Mistakes people make?
+A: Writing only the money coming in, because it's fun. Leaving out small or free things.
+B: Free things? There's no money.
+A: A free trial that will start charging is worth a note, with the date. Not as money, just as a warning.
+B: What else?
+A: Writing a sale before the money arrives. If someone says they'll pay, that's a promise, not money in.
+B: So the in column only gets real, arrived money.
+A: For this simple method, yes. Keep promises in a separate note. And refunds get their own line too.
+B: Don't just erase the old one?
+A: Don't erase. If money went out and came back, show both. The history should tell what happened.
+B: What if I made a typo?
+A: Fix a typo, sure. But check it against the receipt, not your memory.
+B: And how do I know the sheet is right?
+A: Once a month, compare it to the statement. Every charge there should have a line, and every line should have proof.
+B: And if there's a gap, I've only got a month to search.
+A: Much nicer than a year. Then total the month, and start the next.
+B: I could even learn something from it.
+A: You will. You'll see which tool costs the most, and whether costs are creeping up.
+B: Can we do a second month, so I get the feel of it? I'm Sam again.
+A: Go. What happened?
+B: Hosting, ten. AI usage, eighteen. A design tool I tried, eight. And I sold nothing, because there's nothing to sell yet.
+A: So what goes in the in column?
+B: Nothing. Out is ten plus eighteen plus eight. Thirty-six.
+A: And month one was thirty-seven out, so the two months together?
+B: Seventy-three out. Twenty-five in, from the family gift. So forty-eight dollars more gone than arrived.
+A: Right. Now look at the lines. What do you notice?
+B: The AI went from fifteen to eighteen. And the domain isn't there, because it's once a year.
+A: Good eyes. The first tells you usage is growing, so watch it. The second means next year, that charge will come back.
+B: So I put a reminder.
+A: A reminder a few weeks ahead, with a note. Do we still want this name?
+B: And the design tool?
+A: Ask whether you're going to use it again. If not, talk to a parent about cancelling, and write the date you did it.
+B: The sheet is basically asking me questions.
+A: That's when it starts earning its five minutes. A list of the past becomes a way to decide what's next.
+B: Would a screenshot of the statement count as a receipt?
+A: Keep it, it's better than nothing. But get the real receipt or invoice when you can, since it shows what was actually bought.
+B: And if I can't find one at all?
+A: Still write the line, and add a note that the receipt is missing. An honest gap beats a pretend proof.
+B: And if Justin paid for something and I paid for something else?
+A: Write both, and add a few words saying who paid. Don't settle it from memory later. How you share costs or money between you is something to agree early, with your parents involved.
+B: Better a short talk now than a long argument later.
+A: Much better. A clear line on a sheet is very hard to argue with, and it keeps the two of you working on the product instead of on who bought what. Look over the sheet together once a month, so you both see the same numbers and neither of you gets a surprise later on.
+B: Check question. Why keep business money separate? Think for a second.
+A: (pause)
+B: So you can see how the business is really doing, and taxes are far easier.
+A: If your snacks and your software are mixed, you can't answer, is this thing paying for itself?
+B: And the task?
+A: Set up Kroverly's money sheet and enter this month's costs. With Justin, since you build it together, so nothing is counted twice or missed.
+B: How do I start in two minutes?
+A: Open a new sheet. Type date, what, in, out. Then add the one cost you're sure about.
+B: And if I don't know the amount?
+A: Find the receipt. Don't guess. If a parent pays for it, ask them, and note who paid.
+B: Four points. Four columns. Same day. Keep every receipt. And keep business money apart.
+A: And your dragon is defeated.
+B: It was only a service fee.
+A: They're the toughest ones. Go finish the course in the app, and write down that very first line while you're still thinking about it.

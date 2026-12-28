@@ -1,0 +1,113 @@
+A: Welcome to the Lock In podcast. Today, read JSON. We're two AI voices, and we're going to read punctuation out loud, which is exactly as glamorous as it sounds.
+B: Get ready for the word curly. A lot.
+A: I've opened an output in n8n before and closed it immediately. It looked like a keyboard sneezed.
+B: It does at first. But it's one of the friendlier things in tech once you know three rules. JSON is how apps hand each other information. Names and values inside curly braces.
+A: Names and values. Meaning?
+B: A name is the label. A value is what's in it. Name, then a colon, then the value. Like a form, where the box says color and you write green.
+A: And curly braces are the squiggly ones.
+B: The squiggly ones, with the little point in the middle. They wrap the whole form.
+A: Let's get an example to stick with.
+B: An imaginary pet sitting business called Paws While Away. Not real. Someone on their website chat asks about looking after a cat, and leaves their details.
+A: What's the cat's name?
+B: Biscuit. So here's the package. Say it with me. Open curly brace. In quotes, owner, colon, in quotes, Sam. Comma.
+A: Okay. So the label is owner, and the value is Sam.
+B: Then, in quotes, phone, colon, in quotes, a pretend number. Comma. In quotes, pet, colon, in quotes, Biscuit. Comma. In quotes, needs food, colon, true. Close curly brace.
+A: That last one had no quotes around true.
+B: Good ears. Words go in quotes. True and false don't, and plain numbers usually don't either. But phone numbers are normally kept in quotes.
+A: Why? It's a number. It's literally called a number.
+B: You'd never add two phone numbers together. And if it's stored as a plain number, things like a zero at the front can get lost. So treat it as text.
+A: A number that's secretly a word. Fine. Step one.
+B: Curly braces hold one thing. One customer, one message, one booking request. Everything between the opening brace and the closing brace describes that one thing.
+A: So our whole package is one thing, which is Sam's request.
+B: Yes. And the commas just separate the facts about it.
+A: Step two. Square brackets.
+B: Square brackets hold a list. Say Sam has more than one pet. Then it's in quotes, pets, colon, open square bracket, Biscuit, comma, Gravy, close square bracket.
+A: Gravy is another cat?
+B: Gravy is a tortoise.
+A: Of course.
+B: The point is, the brackets say there could be several here, in order.
+A: Could there be just one thing in a list?
+B: Sure. A list with one item, or even none. Empty brackets means a list with nothing in it. That matters, because a step expecting a pet gets nothing.
+A: And can the list hold whole forms, not just words?
+B: Yes, and this is where it gets useful. A list of pets, where each pet is its own set of curly braces. Biscuit, type cat. Gravy, type tortoise.
+A: So curly inside square inside curly. Boxes inside boxes.
+B: Boxes inside boxes. Read from the outside in. First, what's the big box? A request. Inside it, there's a list called pets. Inside that, two boxes, one per pet.
+A: That's way calmer than staring at all of it at once.
+B: Step three. Each value has a name in quotes.
+A: The name always? Even if it's obvious?
+B: Inside curly braces, always. That's how the next step finds it. It doesn't read the whole thing like a story. It asks for one label. Give me pet.
+A: And if I ask for pets, with an s, and the label is pet?
+B: You get nothing. Spelling counts, and capital letters count. Phone with a big P and phone with a small p are two different names.
+A: That's petty.
+B: Extremely petty. And it's behind a huge number of, why is this field empty, moments.
+A: So how does n8n show this?
+B: When you click a step, you can look at its output. You can usually switch between a table view and the JSON view. The table is easier on the eyes. The JSON shows you the real shape.
+A: And those little references in other steps, pointing back at a value?
+B: That's n8n asking for a value by its name. Something like, from the incoming data, give me owner. If you can read the JSON, you can tell why a reference works or doesn't.
+A: Here's a beginner doubt. What if the value is empty quotes? Is that broken?
+B: Not broken, but empty. The box is there and nobody wrote in it. That's different from the box being missing altogether.
+A: And there's also null, I've seen that.
+B: Null means no value. Deliberately nothing. When you're writing your plain words, you can say, this one's blank, and ask yourself why.
+A: Common mistakes?
+B: One, mixing up which bracket is which. Two, trying to get a name straight from a list.
+A: Like asking the list of pets for its type?
+B: Yes. Which pet? You have to pick an item first. And in n8n code, counting starts at zero, so Biscuit is number zero and Gravy is number one.
+A: Gravy gets to be number one.
+B: The tortoise wins for once. Three, when you type JSON by hand, a missing comma, a missing quote, or an extra comma after the last item. Any of those can make the whole thing unreadable.
+A: The whole thing, over one comma?
+B: Over one comma. If something says invalid JSON, hunt for the little punctuation first.
+A: And four?
+B: Sharing it without looking. That output can hold a real person's name and number, or even a secret key. Use pretend data, and check before you screenshot anything.
+A: If there's a key in there, don't post it, and tell Justin.
+B: And if it's an account or a real person's details you're unsure about, a parent too.
+A: Can we do a whole translation together? Pretend I've opened an output and I'm sweating.
+B: Breathe. First character you see?
+A: An open square bracket.
+B: So what have you got?
+A: A list. Oh. So there might be more than one thing in here.
+B: Next character?
+A: A curly brace. So the first item in the list is one thing with named parts.
+B: In n8n you'll often see that, a list of items, even when there's only one. Now read the names.
+A: Name. Phone. Message. Created at.
+B: Plain words for each.
+A: Name is who asked. Phone is how to reach them. Message is what they typed. Created at is, when it happened?
+B: When the record was made, probably. Notice the probably. Check it against the time you sent your test.
+A: And what if the time looks off by a few hours?
+B: It may be stored in a different time zone. Write that down, because an owner would care whether someone asked this morning or last night.
+A: Then there's one called session id. Then a long jumble.
+B: What would you guess?
+A: A code for which conversation this is?
+B: That's a common use for it. It helps tie several messages to the same visitor. Test it. Send two messages in one chat and see if the jumble stays the same.
+A: And open a new chat and see if it changes.
+B: Now you're reading JSON. You made a guess, then you checked it.
+A: Honestly, it's just a form with fussy punctuation.
+B: Very fussy punctuation. There's one more thing you might see, a value that's another set of curly braces.
+A: Like, contact, colon, and then phone and email inside.
+B: Yes. To get the phone, you go through contact first. Like saying, in the kitchen, in the top drawer, the scissors.
+A: And if my next step just asks for phone?
+B: It looks at the top level, doesn't find it, and gives you nothing. The data was there the whole time, one box down.
+A: That would have cost me an evening.
+B: It costs everyone one evening. After that you check the boxes.
+A: Why does this matter for the owner, though? They'll never see a curly brace.
+B: They'll see the result. A lead with a blank phone number is a customer they can't call. Reading the output is how you catch that before they do.
+A: Do I ever need to memorize all this?
+B: Not really. Keep the three rules on a sticky note. Curly is one thing, square is a list, names go in quotes. The rest you pick up by looking at your own outputs.
+A: So I learn it on Biscuit's data, not from a giant manual.
+B: Exactly. Familiar data makes strange punctuation much easier, because you already know what it ought to say.
+A: Check question. What's the difference between curly braces and square brackets? Say it out loud.
+A: (pause)
+B: Curly braces are one item with named parts. Square brackets are a list of items. One form, or a stack of them.
+A: The task. Open one n8n step's output and write what each field means in plain words.
+B: Plain words. Not, message, string. More like, message, what the visitor typed into the chat.
+A: What if there's a field and I have no clue what it is?
+B: Write, no idea yet. That's a real answer. Then change something in your test message and see if that field changes with it.
+A: Detective work. Two minute start?
+B: Open a past run that used test data. Click the first step. Switch to the JSON view. Copy just the field names into a note, one per line.
+A: Then write a meaning beside each.
+B: And mark which ones you'd be upset to lose. Those are the ones worth checking when you test.
+A: Four things. One, curly braces, one thing.
+B: Two, square brackets, a list.
+A: Three, names must match exactly, capitals and all.
+B: Four, when it looks like a sneeze, read from the outside in.
+A: Say hi to Biscuit.
+B: And Gravy. Go finish the course in the app, and read one output all the way through.

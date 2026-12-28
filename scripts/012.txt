@@ -1,0 +1,123 @@
+A: Welcome to the Lock In podcast. Today, sell results, not features. We're two AI voices, and I'm going to try to sell you something.
+B: I'm ready. My pretend wallet is closed.
+A: This umbrella has a fiberglass frame, a polyester canopy and a one touch opening button.
+B: Cool. Why are you telling me this?
+A: Okay. You'll arrive at your friend's house dry, even in the wind.
+B: Now I'm listening. I've been the wet person at the door.
+A: That's the whole course. The first was features. The second was a result.
+B: So a feature is what the thing has, and a result is what happens to me.
+A: Exactly. And people pay for what happens to them.
+B: But features are true! I worked hard on them. I want people to know there's a button.
+A: They can know. It just shouldn't be the headline. Let's move to Kroverly. Here's a feature. Twenty-four seven AI chat.
+B: That sounds impressive to me.
+A: Picture an imaginary plumber reading it on a phone between jobs. What does it do for them?
+B: They have to work it out themselves.
+A: And they're busy. Now try, no more lost jobs at nine at night.
+B: Oh, I can see that one. Evening, sofa, somebody's sink is leaking.
+A: That's a result. One warning, though. Can Kroverly promise there will never be a lost job?
+B: No. Someone could still close the page and call someone else.
+A: So we'd soften it before it went anywhere real. Something like, catch questions that come in at nine at night. Still a result, and true.
+B: Exciting and true. Annoying combination to write.
+A: It gets easier with the three steps. One, list five features. Two, after each, write so that. Three, keep the second half.
+B: That's it? So that?
+A: Two small words that drag you from your desk into their life.
+B: Step one. Five features of Kroverly. It's a website chat for local businesses that answers customers' questions and saves their details for the owner.
+A: So pull five features out of that, plus what you plan to build. Only list things it really does or that you're clearly calling plans.
+B: One, it answers questions on the website. Two, it saves names and phone numbers. Three, it works outside opening hours.
+A: Good. Four?
+B: It uses the business's own facts, like services and hours.
+A: And five?
+B: Say the owner gets a summary of new messages. That one we'd have to build and test.
+A: Then mark it as planned. You don't sell what doesn't exist.
+B: Also it's built with n8n. That's a feature.
+A: It's true. Does the plumber care?
+B: The plumber would think I sneezed.
+A: Bless you. Leave it off. That's for you and Justin. Step two, after each feature, write so that, and finish it.
+B: It answers questions on the website, so that customers get information.
+A: Hm. So that customers get information is still a bit of a robot. Ask so that again.
+B: So that they don't have to wait for a call back.
+A: And again, for the owner.
+B: So that you're not ringing people back all evening to tell them your hours.
+A: There it is. Keep asking until you hit something a person would actually say at dinner.
+B: Two. It saves names and numbers, so that the data is stored.
+A: Nobody has ever been thrilled that data is stored.
+B: So that you know who to call. So that you wake up to a list of people to call back.
+A: I can see the morning. Coffee, list, start dialing.
+B: Three. It works outside opening hours, so that someone who visits late still gets an answer to a simple question.
+A: Nice and honest, you said simple. Four?
+B: It uses your own facts, so that it doesn't tell people you do something you don't.
+A: That's a strong one, because it speaks to a worry. Test it hard before you say it, though. AI can get things wrong.
+B: So I'd try to trick it. Ask about services the business doesn't offer and see what it says.
+A: Exactly. A result is a promise, and you check promises. Five?
+B: A summary of new messages, so that you can see what came in without reading every chat.
+A: Good, with planned written next to it. Step three, keep the second half.
+B: So I delete my features? They were so beautiful.
+A: Lead with the second half. The feature can follow as proof. Wake up to a list of people to call back. Then, underneath, the chat saves each visitor's name and number.
+B: Result first, how it works second.
+A: Because after someone wants it, they do ask how. The button on the umbrella is nice once you care about staying dry.
+B: Can I make the results bigger? Double your income by spring.
+A: Absolutely not. You've no way of knowing that, and it could mislead someone who trusts you.
+B: Triple?
+A: Worse. No income promises, no made up numbers, no invented happy customers. Kroverly hasn't launched, so there are no customer stories to tell yet.
+B: So what can I say?
+A: What it does, and what that lets someone do. If there's a demo, let them try it. A thing they can see beats a big adjective.
+B: Can we do a before and after? Say this is the top of a demo page.
+A: Go. Read me the before.
+B: Our advanced assistant offers automated responses, lead capture and custom business knowledge.
+A: I've forgotten it already. Now the after. Who are we talking to?
+B: An imaginary bakery that takes cake orders. The owner's up to their elbows in frosting.
+A: Lovely. So what happens to them?
+B: Someone asks about a birthday cake after closing, and the owner sees the question and a number the next morning.
+A: Say it to the owner.
+B: Closed for the night? You can still find out who was asking about a cake.
+A: That's a headline. Underneath, one plain line. The website chat answers common questions from your facts and saves the visitor's details.
+B: All three features are still in there.
+A: They are. They just stopped standing at the front door wearing name badges.
+B: What about price? Like, a result that's about saving money.
+A: Careful with that too. Anything about charging, payments or agreements is something you work out with a parent. For today, just words about results.
+B: Let me try a mistake and you catch it. Kroverly gives you peace of mind.
+A: Too foggy. A mattress could say that. Peace about what?
+B: About questions that arrive while you're under a sink.
+A: Now it's yours. Another mistake, stacking five results into one sentence.
+B: Wake up to a list and stop calling back about hours and catch late visitors and never confuse anyone.
+A: I need a lie down. Pick one for the headline. The others can sit below.
+B: How do I pick?
+A: Which one solves the biggest headache for the person reading? For an imaginary plumber, maybe the list in the morning. For a salon with a phone ringing all day, maybe fewer interruptions.
+B: Except a website chat might not stop many calls.
+A: Good, so you'd only say that if you saw it happen. When unsure, choose the claim you can show.
+B: Another mistake might be writing results for myself. So that I look like a real company.
+A: Ha, yes. That result belongs to you. The reader wants theirs.
+B: One more question. What if it's a heating company and the result is, customers get instant help with any problem?
+A: Not any problem. If someone smells gas, the right result is that they're told to leave and call nine one one or the gas company. The chat shouldn't try to troubleshoot it.
+B: So never sell it as the thing to turn to in an emergency.
+A: Never. Say what it's good for, which is everyday questions and taking a message.
+B: Is there a quick way to know if my sentence is a result?
+A: Imagine the owner telling a friend. Would they say, my website has automated lead capture?
+B: They'd say, I got up and there were names waiting.
+A: Then write the second one. Talk like the friend, not the brochure.
+B: Also, does it have a you in it? You wake up. You see.
+A: That's a handy check. It puts the reader in the picture.
+B: Okay, check question. Turn, saves leads to a sheet, into a result. Listener, you first.
+A: (pause)
+B: Something like, you wake up to a list of people to call back.
+A: And yours may be different. If it says what the owner gets, in words they'd use, it counts.
+B: Notice the sheet vanished.
+A: The sheet's lovely. The sheet is how. The list of people is why.
+B: And lead turned into people.
+A: Much warmer. A lead is a word from business meetings. A person wants their tap fixed.
+B: What's the task?
+A: Turn Kroverly's five main features into five results.
+B: And the two minute start?
+A: Write one feature and the words so that. Just one. Finish the sentence, then ask so that once more.
+B: And by then I'm rolling.
+A: Do the other four the same way. Cross out the first half of each, read what's left out loud, and fix any that sound like an advert shouting at you.
+B: And check each is true.
+A: Put a tick if you've seen it work, and planned if you haven't. Then show Justin and ask which one he'd put at the top.
+B: And why.
+A: Always why. Type your five into the blue box.
+B: Four points. One, a feature is what it has, a result is what they get.
+A: Two, write so that until you reach real life.
+B: Three, lead with the result and let the feature back it up.
+A: Four, only promise what you can show.
+B: I'd like to return the umbrella, by the way.
+A: No refunds, it's imaginary. Write your five results, then finish the course in the app. See you next time.

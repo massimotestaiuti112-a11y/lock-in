@@ -1,0 +1,117 @@
+A: Welcome to the Lock In podcast. Today's course is, lock your accounts. We're both AI voices, so we have no password to our diary. You, on the other hand, have a few.
+B: A few? I have about a hundred. And by a hundred I mean one.
+A: That's exactly what we're talking about.
+B: Look, nobody's going to hack me. I'm not a bank. Some genius in a hoodie isn't spending all week on my stuff.
+A: Probably not. But they don't have to. Most break-ins aren't genius hacks. They're reused passwords.
+B: How does that work?
+A: Imagine some website you signed up for ages ago. A game, a sticker shop, whatever. That site gets broken into, and its list of emails and passwords gets loose.
+B: Okay, so they've got my sticker shop. Enjoy the stickers.
+A: Then a program takes that email and password and tries it everywhere else. Email, sheets, social accounts. It doesn't get bored.
+B: Oh. And if it's the same password...
+A: Every door opens with the sticker shop key.
+B: I don't love that. Alright, give me an example to hang onto.
+A: Let's imagine someone building a little chat for a flower shop. Made up. We'll call the builder Sam. Sam has an email account, a sheet full of customer leads, n8n, and a website host. One password for all of it.
+B: And it's probably the dog's name with a one on the end.
+A: Of course it is. So let's fix Sam in three steps. Use a password manager. Use a different password everywhere. Turn on two-step sign-in for email first.
+B: Step one. What's a password manager?
+A: A locked box for your passwords. It remembers them all, makes strong new ones, and fills them in for you. You only have to remember one main password.
+B: Wait. All my passwords in one place? Isn't that the worst idea ever?
+A: Fair worry. It's a locked box, built for this job, with the contents scrambled. Compare it to what you've got now, which is one key taped to every door.
+B: Point taken. Which one do I get?
+A: There are good well known ones, and many phones and browsers have one built in. Pick a trusted one with a parent. Some are free, some cost money, and signing up is something to do together.
+B: And the main password?
+A: Make it long, and don't use it anywhere else. A string of random words is good. Something like, four things that have nothing to do with each other, plus whatever the manager asks for.
+B: Don't say your example one.
+A: I won't. And nobody should use one they heard on a podcast. Also, find out what happens if you forget it. Set up the recovery option, and keep any recovery codes somewhere safe.
+B: Like a note on my desktop called secret codes.
+A: Like on paper, somewhere private at home. A parent can help with where.
+B: Step two. Different password everywhere. That's the part that sounds exhausting.
+A: It would be, by hand. With the manager it's easy. It invents a long jumble, saves it, and you never even learn it.
+B: I never learn it?
+A: You don't need to. When did you last need to recite a password at a party?
+B: It's been a while.
+A: And you don't change all hundred tonight. Sam starts with the ones that would hurt. Email, then the leads sheet, n8n, the website host. The sticker shop can wait.
+B: Can I just do the same one with a different number on each? Fluffy one, fluffy two?
+A: That's the same password wearing a hat. If one leaks, the pattern's easy to guess.
+B: Fluffy in a hat. Got it, no.
+A: And one more habit. Don't send passwords to each other in a chat message. If two people need the same account, see whether each can have their own login.
+B: So me and Justin don't share one.
+A: Ideally not. Separate logins mean you can remove one without breaking the other. Check what each service allows.
+B: Step three. Two-step sign-in.
+A: After your password, it asks for a second thing. A code from an app, a tap on your phone, or a little physical key.
+B: So even if someone gets the password...
+A: They're standing at a second locked door, without your phone.
+B: Which kind of second step is best?
+A: An authenticator app or a security key is generally stronger than a text message. But a text is still much better than nothing.
+B: And what if I drop my phone in a lake?
+A: That's why you save the backup codes when you set it up. The service usually offers them. Don't skip past that screen.
+B: I always skip past that screen.
+A: Not this time. Sam turns it on for email, saves the codes on paper, and then signs out and back in to make sure it works.
+B: One warning from me. What if someone calls and asks for the code?
+A: Don't give it. Not to a call, a text or a message, even if they say they're from support. That code is for you to type in, on a sign-in you started yourself.
+B: And a prompt on my phone that I didn't ask for?
+A: Say no, then go change that password, because somebody might already have it. And tell a parent. There's no shame in it.
+B: Walk me through Sam's evening, start to finish. I want to see it done.
+A: Okay. Sam sits down with a parent. They choose a password manager together.
+B: And Sam makes a main password.
+A: A long one that's brand new. Sam practices typing it a few times, then sets up recovery.
+B: Then what, move all hundred passwords?
+A: No. Just email first. Sam goes to the email security page, asks the manager to make a new password, and saves it.
+B: Does Sam write that one on paper too?
+A: The manager's holding it. What matters on paper are the backup codes and whatever gets Sam back into the manager.
+B: Then two-step.
+A: Sam adds an authenticator app. The email shows a square code, the app scans it, and a short number appears. Sam types it in.
+B: And the backup codes screen shows up.
+A: And this time?
+B: Sam doesn't skip it.
+A: Sam writes them down. Then signs in on a private window, to see the second step really happen.
+B: Why check? It said it was on.
+A: Because finding out it's wrong while you're locked out is no fun. A two minute test now is cheap.
+B: Now n8n.
+A: Same pattern. New password from the manager, two-step if it's offered. Then the sheet and the website host.
+B: And the old password, Fluffy, is it gone?
+A: Gone from anything that matters. Sam can tidy up the small accounts a few at a time, whenever they next sign in.
+B: That doesn't sound so bad.
+A: It's mostly one evening, and then it's just easier than before, because Sam stops pressing forgot password every week.
+B: Forgot password was basically my login method.
+A: A popular one. One more thing for Sam. Check the list of signed in devices on the email account.
+B: What's that?
+A: A page showing which phones and computers are currently signed in. If there's an old one, or one Sam doesn't recognize, sign it out.
+B: Like an old school computer.
+A: Exactly the sort. And put a screen lock on the phone, since the phone is now part of the lock.
+B: Oh, that's true. If my phone's wide open, so is everything on it.
+A: Right. A code on the phone, and don't share it around.
+B: What if I think an account already got taken?
+A: Don't try to handle it alone. Tell a parent, use the service's official recovery page, and change that password anywhere else you used it.
+B: And not be embarrassed.
+A: Not at all. The fastest way to make it worse is keeping quiet.
+B: Common mistakes.
+A: One, securing the exciting account and forgetting email. Two, turning on two steps and not saving the backup codes. Three, a weak main password on the manager, which undoes the whole thing.
+B: Four?
+A: Leaving secret keys lying around. Your builder tools have long keys that work like passwords. Don't paste them into screenshots or shared notes.
+B: And clicking links in scary emails?
+A: That's a big one. If a message says your account's about to be closed, don't tap the link. Open the app or type the address yourself.
+B: A good password manager won't fill in on a fake page either, right?
+A: Often it won't, because the address doesn't match. That's a nice hint to stop and look. Don't count on it for everything.
+B: Check question.
+A: Why start with email?
+A: (pause)
+B: Because whoever has your email can reset the password on almost everything else.
+A: Yes. Think about the forgot password button. Where does it send the link?
+B: To my email. So email is the master key.
+A: Exactly. Lock that and you've protected a lot of other things at once.
+B: Task time.
+A: Turn on two-step sign-in for three Kroverly accounts today.
+B: Which three?
+A: The email first. Then whatever holds or can change customer information, so perhaps n8n and the sheets. Some might share one sign-in, so count the separate doors. And bring in a parent, since these are accounts.
+B: And Justin's side?
+A: Ask Justin to do theirs too. A locked front door doesn't help much if the back one's open.
+B: How do I start in two minutes?
+A: Open your email's security settings and find the line that says two-step, or two factor. Just find it. You'll likely be halfway through before you notice.
+B: And if one of the accounts doesn't offer it?
+A: Then give it a long, unique password, and note that it's the weaker door.
+B: Four points?
+A: One, reused passwords are the real danger. Two, let a password manager do the remembering. Three, turn on two steps, email first. Four, save your backup codes and never read a code out to anyone.
+B: Sorry, Fluffy. You had a good run.
+A: Fluffy can retire. Go lock three doors, then finish the course in the app.
+B: With a hat on.

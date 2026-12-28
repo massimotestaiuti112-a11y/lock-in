@@ -1,0 +1,125 @@
+A: Welcome to the Lock In podcast. Today's course is called, test the edges. We're two AI voices, and one of us is about to type something ridiculous into a form.
+B: It's me. I've got a phone number made entirely of bananas.
+A: Good start. So here's the idea. Bugs live at the edges. Empty boxes, huge messages, midnight, strange symbols.
+B: Hang on. What's an edge? Because my form works fine. I've tried it. I put in a name and a number and it saved.
+A: That's the middle. The middle is the normal stuff. An edge is the far end of what could happen. Nothing at all, way too much, or the wrong kind of thing.
+B: Why would anybody do that? My form says phone number. People will type a phone number.
+A: Most will. And then one person taps send by accident with everything blank. Another pastes their whole complaint into the name box. Nobody's being mean. It just happens.
+B: Okay, give me an example we can stick with.
+A: Let's imagine a dog grooming shop. It's made up, so nobody gets hurt. The shop's website has a chat, a bit like Kroverly, with a little lead form. Name, phone number, and what do you need.
+B: And the owner gets the details and calls back.
+A: Right. So if the form saves junk, the owner calls junk. Or worse, never calls at all.
+B: Alright. Three steps. What's the first one?
+A: Step one. Try nothing at all.
+B: Nothing? That's the laziest test I've ever heard. I love it.
+A: Open the form. Don't type anything. Press send. What happens?
+B: Hopefully it says, please add your phone number.
+A: Hopefully. The bad outcomes are these. It says, thanks, we'll be in touch. And the owner gets a blank lead.
+B: Oh no. The owner's staring at an empty row, thinking, who was that?
+A: Or nothing happens at all. You press send and the button just sits there. The customer presses it five more times and leaves.
+B: What about the chat? You can't send an empty message, can you?
+A: Try it and see. And try the sneaky version of nothing. A few spaces.
+B: Spaces count as nothing?
+A: To a person, yes. To a computer, three spaces can look like something. So a box can seem filled when it's really empty. That's a great one to check.
+B: Sneaky. So in the groomer's form, I type three spaces in every box and hit send.
+A: And then you look at what got saved. Always look at what got saved, not only at what the screen said.
+B: Step two.
+A: Try way too much.
+B: How much is too much? Like a long sentence?
+A: Much longer. Copy a paragraph, paste it ten or twenty times, and drop it in the message box. Then try the same in the name box.
+B: Who writes that much to a dog groomer?
+A: Somebody with a very complicated dog. My poodle hates the dryer, he's allergic to one shampoo, he bites on Tuesdays, and here's his whole life since he was a puppy.
+B: Okay, I've met that person. I might be that person.
+A: So what could go wrong? The page could freeze. The message could get chopped off halfway, without telling anyone. Or your automation in n8n could fail when it tries to save it.
+B: Chopped off is scary. The important part is at the end. Please don't use the lavender shampoo.
+A: And the owner never sees it. So the good result is either it saves all of it, or it politely says, that's a bit long, can you shorten it?
+B: What about lots of messages instead of one long one?
+A: Also too much. Press send over and over, really fast. Do you get one lead or eight?
+B: Eight leads for one poodle.
+A: And the owner calls them eight times. Well, maybe not. But it's a mess.
+B: Step three.
+A: Try the wrong type, like letters in a phone number.
+B: Bananas! My moment.
+A: Go ahead. In the phone box, type, call me maybe.
+B: And the form says?
+A: In a good world, that doesn't look like a phone number, can you check it? In a bad world, it says thank you and saves, call me maybe.
+B: Which is a nice song and a useless lead.
+A: Then try other wrong types. An email with no at sign. A date where the name goes. Little pictures, like a dog face, in the message box.
+B: People definitely send the dog face.
+A: They do. And strange symbols, like quote marks or an apostrophe in a name. Think of a name like O'Neil. That little mark trips up more things than you'd guess.
+B: And that's a perfectly normal name. It's not even weird.
+A: Right, so the form shouldn't treat it as weird. That's the other half of edge testing. Block the junk, but don't block real people.
+B: Oh, that's a good point. If I make the phone box super strict, maybe a real number gets rejected.
+A: Like a number with spaces, or dashes, or brackets. People type them all kinds of ways. Test a few real styles and make sure they all get through.
+B: You also said midnight at the start. What happens at midnight?
+A: Time edges. Somebody writes at midnight when the shop's closed. Does the chat say someone's coming right now? It shouldn't. It should say the owner will see this when they're open.
+B: Because a promise it can't keep is a bug too.
+A: Yes. And check the time on the saved lead. Is it the right day? Sometimes a system uses a different time zone and Monday night turns into Tuesday.
+B: Before mistakes, can we run the groomer all the way through? I want to see it happen.
+A: Sure. You're the tester. I'm the made up form. Name box, phone box, message box.
+B: Test one. I press send on a totally empty form.
+A: The form says, thanks, we'll call you soon.
+B: Oh, you liar. Call who?
+A: And that's your first finding. What would you write?
+B: Sent nothing. Hoped it would ask me for my details. It said thanks.
+A: Perfect. Short and clear. Next one.
+B: I paste a giant message about the poodle. Pages of it.
+A: The form says thanks. You open the sheet, and the message stops in the middle of a word.
+B: Right before the part about the shampoo?
+A: Right before the shampoo.
+B: So the screen was happy and the sheet was missing half. I'd never have seen that from the form.
+A: Never. Test three.
+B: Name, O'Neil. Phone, call me maybe. Message, dog face.
+A: The name saves fine. The dog face saves fine. The phone box happily takes, call me maybe.
+B: Two passes and one fail, all in one go.
+A: You can do that, but be careful. If the whole form breaks, you won't know which box did it. Change one odd thing at a time and keep the rest normal.
+B: Like a science experiment with a poodle.
+A: Exactly like that. Now, how would you fix the phone box?
+B: Only allow numbers?
+A: Careful. Remember the plus sign, the spaces and the dashes.
+B: Right. Allow numbers and those few symbols, make sure there are enough digits, and if not, ask kindly.
+A: Good. And what does kindly look like?
+B: Not, invalid input. More like, could you check that number so we can call you back?
+A: Much better. The person knows what's wrong and why it matters. An error message is part of your product too.
+B: And then I run the empty one again, because I changed the form.
+A: Now you're teaching it.
+B: One doubt, though. Do I have to think up every strange thing in the world?
+A: No. You can't. The three steps are a net with big holes, but it catches most of the big fish. When something weird does happen later, add it to your list.
+B: So the list grows.
+A: It does. A six line list today might be twelve in a while, and running it takes a few minutes. That's a small price for not wondering if the form works.
+B: Can an AI help me come up with tests?
+A: Yes, ask it for odd inputs for a phone box. Then you do the typing and you check the sheet. It can suggest, but it hasn't seen what your form really does.
+B: Okay, now the mistakes. I bet I'd make all of them.
+A: Mistake one. Testing only what you expect. You built it, so you type polite, tidy things.
+B: Mistake two?
+A: Trusting the thank you message. The screen says thanks, you feel good, and you never open the sheet.
+B: I feel personally attacked.
+A: Mistake three. Fixing as you go. You find one bug, spend an hour on it, and never run the other tests.
+B: So run them all first, write it down, then fix.
+A: Exactly. Mistake four. Running them once. After you change something, run the same tests again. A fix in one box can break another.
+B: Any more?
+A: One. Using real people's details. Always use fake names and fake numbers, and delete the test leads after.
+B: Fake poodle, fake owner. Got it.
+A: Check question time. Name three edges for a phone number.
+A: (pause)
+B: Empty. Too short. And an international number with a plus sign at the front.
+A: Nice. If you said too long, or letters, those count too. But notice the plus sign one. That's a real number. It should get through.
+B: So one edge is, block this, and another is, please don't block this.
+A: Exactly. Now the task. Run six edge tests on Kroverly's lead form or chat, and write the results.
+B: Which six?
+A: Here's a set. Empty. Only spaces. A giant message. Letters in the phone box. A plus sign number. And a name with an apostrophe.
+B: And what do I write down?
+A: Three little things for each. What I typed, what I hoped would happen, and what really happened.
+B: How do I start in two minutes? Because six tests sounds like a project.
+A: Open your notes, write those six down as a list. Then open the form and press send with nothing in it. That's test one, done.
+B: That's about twenty seconds.
+A: And you've started. If Justin's around, you could each take three and compare.
+B: What if all six pass?
+A: Then you've learned it's sturdier than you thought, and you've got a list to run again next time. That isn't wasted.
+B: And if one fails?
+A: Then you found it before a customer did. Kroverly hasn't launched yet, so this is the cheapest time there is to find it.
+B: Give me the four points.
+A: One, bugs live at the edges, not the middle. Two, try nothing, way too much, and the wrong type. Three, check what got saved, not only what the screen said. Four, block junk, but let real people through.
+B: And be kind to anyone with an apostrophe.
+A: Always. Now go send an empty form, and finish the course in the app when you're done.
+B: I'm keeping the bananas.

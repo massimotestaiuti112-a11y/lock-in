@@ -1,0 +1,123 @@
+A: Welcome to the Lock In podcast. Today's course is, add up your monthly costs. We're two AI voices, and we've promised to make a bill sound interesting.
+B: That's a big promise.
+A: We've got a receipt and a dream. Here's the idea. You can't price what you haven't measured.
+B: Meaning if I don't know what Kroverly costs me, I can't know what to charge.
+A: Right. And the sneaky part is that small subscriptions add up.
+B: But they're small. That's the whole point of them. A few dollars here, a few dollars there.
+A: And where's there?
+B: Um. There are several theres.
+A: Picture a bucket under a few drips. No single drip is a problem. Come back in a year and you've got a very full bucket.
+B: And wet socks.
+A: So let's carry one example through. Imagine a student, we'll call them Robin, building a website chat like yours. All the prices we say today are invented.
+B: Invented, got it. Not what anything really costs.
+A: Right, real tools change their prices, so you'll look up your own. Robin, out loud, says, it costs me basically nothing.
+B: Famous last words.
+A: Three steps. List every tool and its monthly price. Mark which are fixed and which grow with use. Then add them up.
+B: Step one. List every tool. Easy. Robin uses an AI model and n8n. Done.
+A: Where does the website live?
+B: Hosting. Okay, three.
+A: What's the website's address?
+B: Oh, a domain name. But that's usually paid once a year, not monthly.
+A: Good catch. It still goes on the list. Take the yearly price and divide by twelve. Say it's twenty-four dollars a year in our made-up world.
+B: Two dollars a month.
+A: Exactly. Now keep hunting. Where are the leads saved?
+B: A sheet or a database. Might be free.
+A: Write it down anyway, with a zero. A free plan usually has a limit, and one day you might pass it.
+B: So zero is a number worth writing.
+A: A very useful one. What about an email address for the business, a design tool, something that sends notifications?
+B: Robin has a design tool they used one time in March.
+A: And are they still paying for it?
+B: Every single month. Robin would like to not discuss it.
+A: That's why we list. How do you find the ones you've forgotten?
+B: Look through the email for receipts?
+A: Yes, and the payment statements. Since that's an account and money, sit down with a parent and go through them together.
+B: Also free trials. Those turn into paid ones when nobody's looking.
+A: Put the date the trial ends right on your list, and ask a parent what to cancel. So here's Robin's list, pretend prices. AI model, about fifteen dollars. Automation tool, twenty. Hosting, ten.
+B: Domain, two. Database, zero. Design tool, twelve.
+A: That's the list. Step two. Mark which are fixed and which grow with use.
+B: Fixed means what?
+A: It costs the same whether you have no customers or a hundred. Within the plan's limits, anyway.
+B: Like a gym membership. Same price whether you go or not.
+A: Good one. And growing with use?
+B: Like a taxi meter. More miles, more money.
+A: So let's sort Robin's. The domain?
+B: Fixed. Nobody charges more for the address because a lot of people visited.
+A: Hosting?
+B: Fixed, for a small site. Though I guess a huge amount of traffic could push it up a plan.
+A: So note that. The design tool?
+B: Fixed. Fixed and annoying.
+A: The AI model?
+B: Grows. Every message costs a little.
+A: And the automation tool?
+B: Hmm. A monthly plan, so fixed?
+A: Maybe. Many tools give you a certain number of runs, then charge more or make you upgrade. So it's fixed until it isn't.
+B: Can I write both?
+A: You should. Write, fixed, with a limit of however many runs. Read the pricing page to find the number.
+B: Why do I care so much about which is which?
+A: Because of what happens when you grow. If Robin gets ten times the customers, the domain still costs two dollars. But the AI bill could be roughly ten times bigger.
+B: From fifteen to a hundred and fifty.
+A: If usage grows the same way, yes. That's a number you want to see coming, not discover.
+B: Step three. Add them up. Let me. Fifteen plus twenty is thirty-five. Plus ten is forty-five. Plus two is forty-seven. Plus zero, still forty-seven. Plus twelve is fifty-nine.
+A: Fifty-nine dollars a month. Now split it.
+B: Fixed is twenty, ten, two and twelve. That's forty-four. Growing is the AI at fifteen.
+A: Forty-four plus fifteen, fifty-nine. It checks out. Now do a year.
+B: Fifty-nine times twelve. That's seven hundred and eight dollars.
+A: From basically nothing.
+B: Robin needs to sit down.
+A: And look what happens if Robin cancels the design tool.
+B: Forty-seven a month. Saves twelve a month, which is a hundred and forty-four a year.
+A: For about a minute of work. Not every cost is bad. The question is, is this one doing something for me?
+B: What if it might be useful later?
+A: Then you can start it again later. Don't pay rent on a maybe. Just check with a parent before cancelling, in case something depends on it.
+B: Let's hear the common mistakes.
+A: First, forgetting the yearly ones, because they only bite once. Divide by twelve.
+B: Second?
+A: Writing the price you remember, not the price on the site or the receipt. Memory rounds down.
+B: Mine rounds way down. What else?
+A: Leaving out tools that are free right now. Put them at zero with their limit.
+B: And I bet, mixing up the currency or the plan. Like seeing the price per month if you pay for a whole year.
+A: Yes, read the small print under the big number. Sometimes the big number only applies to a yearly payment, and monthly costs more.
+B: What about taxes on top?
+A: Some bills add tax, so go by what was actually charged. And leave tax questions to you and a parent together.
+B: What about my own time? I spend hours on this.
+A: It's a real cost, and another course looks at it per customer. Today, just the money leaving each month.
+B: How often do I do this? Please say once.
+A: Once to build it, then a five minute check each month. Add anything new, remove anything gone, update the meter ones.
+B: Five minutes I can handle.
+A: And put a limit or an alert on anything that grows with use, if the tool offers it. A loop in an automation can run all night.
+B: And you wake up to a surprise.
+A: The worst kind of surprise. Set that limit with your parent, since it's the account and the card.
+B: Can we try Robin's list with customers? I want to see the meter move.
+A: Sure. Pretend fifteen dollars of AI is what it costs to serve one busy business. What happens with three of them?
+B: The AI line becomes forty-five. Fixed stays at forty-four. So eighty-nine a month.
+A: And with ten?
+B: A hundred and fifty plus forty-four. A hundred and ninety-four.
+A: So at one customer, most of the bill was fixed. At ten, most of it is the meter. The thing worth your attention changes as you grow.
+B: So at the start I hunt for unused subscriptions, and later I watch the usage.
+A: That's a good way to put it. Though keep an eye on both, because a forgotten tool is forgotten at any size.
+B: What if two tools do the same job?
+A: Robin finds that all the time, probably. Two places to store leads, two tools that send emails. Pick the one you actually use, move anything you need, then stop paying for the other.
+B: Move first, cancel second.
+A: Always in that order. Cancelling can delete what's inside, so check before you press anything.
+B: And where do I write down why I'm paying for each thing?
+A: Add a last column called, what it does. One short line. Hosting, keeps the page online. Automation tool, saves the leads.
+B: And if I can't fill in the line?
+A: Then you've found your next question. Either learn what it's for, or ask Justin, before you decide it can go.
+B: Robin's design tool line just says, vibes.
+A: Vibes is not a line item. Sorry, Robin. A tool can be fun to have and still not belong in the business. If you love it, fine, but know what you're paying for the fun, and let a parent see that number too. Then it's a choice you made, and not a charge that just keeps happening to you while you're thinking about other things.
+B: Check question time. What's a cost that grows with use? Take a second.
+A: (pause)
+B: AI messages, phone minutes and texts. The more people use them, the more you pay.
+A: If you said anything that works like a meter, you've got it. Runs in an automation tool count too, once you pass the limit.
+B: And the task?
+A: Make Kroverly's cost list, with real prices from each tool's site. Not Robin's pretend ones.
+B: Robin's are very made up.
+A: Totally. For each line, write the tool, the monthly price, and fixed or grows. Total at the bottom.
+B: How do I start in two minutes?
+A: Open a sheet. Make three columns. Tool, price, type. Then type the name of every tool you can think of, with no prices yet.
+B: Names first, hunting later.
+A: Then look up one price. Once there's one filled in, the rest goes quickly.
+B: Four points to remember. List everything, even the free and the yearly. Mark fixed or growing. Add it up, and check the year too. And cancel what isn't earning its place, with a parent.
+A: And look at your growing costs before they grow.
+B: Poor design tool.
+A: It had a good run. One run, in March. Go finish the course in the app, and go find your drips.

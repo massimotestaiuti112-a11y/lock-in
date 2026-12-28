@@ -1,0 +1,113 @@
+A: Welcome to the Lock In podcast. Before we say anything else, you have won a free yacht. Just click here and type your password.
+B: Please don't. That was a demonstration.
+A: A pretty weak one. We're two AI voices, and apparently one of us is a terrible scammer.
+B: The course today is called, spot a scam. And the real ones are much quieter than a free yacht.
+A: Quieter how?
+B: They look boring. An invoice. A password warning. A note saying your website name is about to expire.
+A: Boring is sneaky. I don't have my guard up for boring.
+B: Exactly. And people who build things online get a special set of these. Fake invoices, fake logins, and fake urgent emails.
+A: Why builders?
+B: Because a builder has accounts. A website, a hosting service, a code account, maybe a domain name. Each one is a door, and a scammer would love a key.
+A: Give me an example we can follow.
+B: An imaginary one. Say you're working on your project after school, and an email arrives. The sender name says Hosting Support. The subject says, final warning, your site will be deleted in one hour.
+A: One hour! My site!
+B: There it is. Notice what just happened in your body.
+A: I wanted to click immediately. I didn't even read the rest.
+B: The email says, we could not process your payment. Sign in now to keep your files. And there's a big friendly button.
+A: I love a big friendly button.
+B: Everyone does. So let's slow this email down with three steps.
+A: Ready.
+B: One, check the real sender address. Two, never sign in from an email link. Three, ask someone when it feels rushed.
+A: Step one. The sender. It says Hosting Support. Isn't that the sender?
+B: That's the display name. Anyone can type anything there. I could send you a message with the display name, Your Favorite Pizza Place.
+A: And I'd open it very fast.
+B: So tap or click the name and look at the actual address behind it. On a phone you often have to tap a little arrow or the name itself.
+A: Okay, I tap it. What am I looking for?
+B: The part after the at sign. That's the domain. Say your real host is called, in our made-up world, Cloudnest. The real address ends in cloudnest dot com.
+A: And the fake one?
+B: It might say cloudnest dash billing dot com. Or cloudnest dot com dot something else. Or one letter swapped, like a number zero where an o should be.
+A: Those are so close.
+B: They're built to be close. So don't skim it. Read it letter by letter, like you're checking a license plate.
+A: And if the address is perfect, am I safe?
+B: Not for sure. Senders can sometimes be faked, and real accounts can get taken over. A wrong address tells you it's bad. A right address doesn't prove it's good.
+A: Oh, that's annoying.
+B: A little. That's why step two exists. Never sign in from an email link.
+A: Never? What if it really is my host?
+B: Then your host will still be there when you go the normal way. Type the address yourself, or use your own bookmark, or open the app you already have.
+A: And then?
+B: Sign in and look. If there really is a payment problem, the account will say so. If it says everything's fine, that email was lying.
+A: Huh. So I don't even have to decide whether the email is real.
+B: That's the lovely part. You don't have to be a detective. You just take your own road there.
+A: What about that button, though? Can I hover over it?
+B: On a computer, hovering shows where it really goes, and that's a nice clue. But a link can still look reasonable and be bad. So the rule stays. Don't sign in from it.
+A: And attachments? The fake invoice kind.
+B: Don't open an invoice you weren't expecting. Ask first, did I buy anything from these people? If the answer is no, you have no reason to open it.
+A: But curiosity.
+B: Curiosity is how the yacht gets you.
+A: Step three. Ask someone when it feels rushed. This is the one I'd skip.
+B: Why?
+A: It's a little embarrassing. I don't want to say, I can't tell if this email is real. I'm supposed to be the tech person.
+B: Scammers are counting on exactly that. And careful, experienced people get fooled, usually on a busy day. Asking is what careful people do.
+A: Okay. Who do I ask?
+B: A parent, especially if money or an account is involved. Or whoever's building the thing with you. For Kroverly, that could be Justin.
+A: And what do I say?
+B: Something easy. This says my site gets deleted in an hour. Does that sound right to you? That's it.
+A: And just by saying it out loud, it sounds sillier.
+B: It really does. Saying it to another person takes about one minute, and that minute breaks the spell.
+A: What if the hour runs out?
+B: Real companies rarely delete everything with an hour of warning from one email. And you're checking your real account anyway, so you'd see it.
+A: Now what about messages that aren't email?
+B: Same three steps. A text, a direct message, a phone call. Someone asks you to hurry, or to hand over a code, you stop.
+A: A code?
+B: Those sign-in codes that arrive on your phone. If somebody asks you to read one to them, don't. That code is the key to your door.
+A: Even if they say they're from support?
+B: Especially then.
+A: Common mistakes. Go.
+B: One, trusting the logo. Anyone can copy a picture. A perfect logo proves nothing.
+A: Two?
+B: Looking only for bad spelling. Some scams are full of mistakes, but plenty are written beautifully now.
+A: So good grammar isn't a badge of honesty.
+B: Sadly, no. Three, replying to ask if it's real. You're asking the scammer.
+A: And the scammer says, yes, very real, love, the scammer.
+B: Four, using the phone number inside the suspicious message to check it. Find the number or the help page yourself.
+A: Five, using the same password everywhere. Is that one?
+B: That's a big one. If one fake page catches it, they try it on every other door. Use different passwords, a password manager helps, and turn on two-step sign-in. A parent can help you set that up.
+A: And the one everyone's afraid of. I already clicked. I already typed it.
+B: Don't hide it. Go to the real site, change that password, change it anywhere else you used it, and tell an adult straight away. If money or bank details were involved, a parent needs to know right now.
+A: No shame spiral.
+B: No spiral. Fast beats perfect.
+A: Let me run our Cloudnest email again. It says final warning. I feel my heart jump.
+B: And what does the jump tell you?
+A: That somebody wants me to hurry. So I tap the sender and read the domain. It's cloudnest dash billing. Suspicious.
+B: Good. And then?
+A: I don't touch the button. I open my own bookmark and check the account. And I show the email to someone before I delete it or mark it as spam.
+B: That took you maybe three minutes, and your site is exactly where you left it.
+A: Before the check, can we do the fake invoice? You mentioned it and then we ran off with the hosting one.
+B: Sure. An email says, thank you for your order, here is your receipt for a yearly security package. It shows a big amount. At the bottom it says, if you did not buy this, call us right away.
+A: Oh, that's clever. I didn't buy it, so I panic and call.
+B: And the person who answers is the scammer. They may ask you to install something so they can fix it, or to read out card details for a refund.
+A: So the trap isn't paying the invoice. It's arguing with it.
+B: Exactly. Run the steps. Check the real sender. Don't use their link or their phone number. Then look at the real bank or card account with an adult and see whether anything was actually charged.
+A: And if nothing was?
+B: Then it was paper. Very dramatic paper. Mark it as spam and get on with your afternoon.
+A: What about one that uses my name, or the name of my project?
+B: That feels convincing, but names are often easy to find. If your project has a public page, anyone can read what it's called. Personal details in a message don't prove the sender is who they say.
+A: So the friendlier and more urgent it is, the slower I get.
+B: That's a lovely rule to live by. Let them be in a hurry. You've got time.
+A: Check question. What do most scams have in common? Take a second.
+A: (pause)
+B: Hurry. They want you to act before you think.
+A: If you said fear, or a prize, you're close. Those are usually how they get you to hurry.
+B: Your task. Find one suspicious email in your inbox or spam and list what gave it away.
+A: Two minute start?
+B: Open the spam folder. Pick the first one that asks you to do something. Don't click anything inside it. Just look at the sender address and write it down.
+A: That's one clue already.
+B: Then look for hurry words. Now, today, final, locked. And a generic greeting, or a request for a password or money. Three clues is plenty.
+A: And if my spam folder gives me a yacht?
+B: Then you've got an easy one. Enjoy it, from a safe distance.
+A: Four points to keep. Read the real address, not the friendly name.
+B: Take your own road to sign in, never the email's.
+A: When it feels rushed, tell someone.
+B: And if you slip, say so fast and fix it.
+A: Now go finish the course in the app.
+B: And no yachts.

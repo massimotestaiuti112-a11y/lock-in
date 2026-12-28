@@ -1,0 +1,110 @@
+A: Welcome to the Lock In podcast. This one's called, build in public, safely. We're both AI voices, so when we say we've never overshared at a family dinner, it's technically true.
+B: We've never been invited.
+A: Still counts. So, building in public. Have you heard that phrase?
+B: I think so. It's when people post about what they're making while they're still making it?
+A: That's it. You don't wait until it's finished and polished. You show the middle.
+B: The middle is the messy part.
+A: The middle is the interesting part. Think about watching someone fix up an old bike. The before, the rust, the one bolt that won't move.
+B: I'd watch the bolt.
+A: Everybody watches the bolt. And by the time the bike's done, you're rooting for them.
+B: So the idea is that people start following along before there's anything to buy.
+A: Yes. Sharing progress builds an audience before launch. And you don't need to sell anything yet.
+B: Good, because there's nothing to sell. Kroverly hasn't launched.
+A: And that's completely fine. You're not saying, buy this. You're saying, here's what I learned this week.
+B: But who wants to hear from a beginner? I'd feel silly. Like I'm pretending to be an expert.
+A: Then don't pretend. A beginner who says, I'm new and this confused me, is very easy to trust. There are lots of other beginners who are confused by the same thing.
+B: So the pitch is, I don't know everything.
+A: The pitch is, here's one thing I didn't know on Monday and do know now.
+B: Okay, that I can do. What are the steps?
+A: Three. Share one thing you learned each week. Show the before and after. And leave out keys, customer data and personal details.
+B: Step one, one thing a week. Only one? I could post five times a day.
+A: For how many days?
+B: Probably three.
+A: That's why it's one a week. It's small enough to keep going for months. And it leaves your time for building, which is the actual job.
+B: What counts as a thing I learned?
+A: Something small and specific. Not, I learned a lot about automation. Try this. My chat was saving phone numbers with no name, and here's why.
+B: Oh, that's better. I'd want to know why.
+A: Let's carry that one all the way through. Imagine Kroverly is set up for a pretend bakery called Crumb Corner. Made-up bakery, made-up visitors.
+B: Smells great already.
+A: A test visitor asks about birthday cakes and types a phone number. In your sheet, the number shows up, but the name box is empty.
+B: So the baker would have to call and say, hello, mystery person, did you want a cake?
+A: Right. And you dig into n8n and find that the workflow saves the details as soon as it sees a number, before it ever asks for a name.
+B: So the fix is, ask for the name first, or wait until you've got both.
+A: And there's your weekly post. What went wrong, what you found, what you changed. Three or four sentences.
+B: What if I learned nothing this week?
+A: Did something break?
+B: Something always breaks.
+A: Then you've got material. A thing that didn't work is a perfectly good post. Even, I spent an hour on this and I'm still stuck.
+B: Step two, show the before and after. Why does that matter so much?
+A: Because words like, I improved it, are invisible. A picture of a row with a blank name, next to a row with the name filled in, you get it in one second.
+B: Even if you don't know anything about n8n.
+A: Exactly. Before and after turns your work into a tiny story.
+B: So for Crumb Corner, two screenshots.
+A: Two screenshots and a sentence each. Before, the baker gets a number with no name. After, the baker gets both, plus what the cake is for.
+B: What if the before is embarrassing?
+A: The embarrassing before is the good one. It makes the after look earned. And it shows you can spot a problem and fix it.
+B: And if the after is only a bit better?
+A: Then say it's a bit better. Don't dress it up. Don't write, huge breakthrough, about a moved button.
+B: Huge button news.
+A: And don't invent numbers. No, saves ten hours a week. You haven't measured that and nobody's using it yet.
+B: Step three. Leave out keys, customer data and personal details. Which keys? My house keys?
+A: Those too. But mainly API keys. Those are the long secret strings that let your project use a service.
+B: What happens if someone sees one?
+A: They may be able to use your account, and you might get the bill. It's like posting a photo of your bank card.
+B: But it'd be tiny, in the corner of a screenshot.
+A: People can zoom. And there are automated programs that go hunting for exposed keys.
+B: Okay, that's scary. What if I slip up?
+A: Deleting the post isn't enough, because it may have been copied. Go to the service, cancel that key and make a new one. And tell a parent right away.
+B: Right away, not after hoping.
+A: Hoping is not a security plan. Now, customer data. You don't have real customers yet, but build the habit now.
+B: So names, numbers, emails, messages.
+A: All of it stays out. Use pretend data for every screenshot. Don't just scribble over real details, because a weak scribble can sometimes be read through.
+B: Fake from the start is safer than hiding it after.
+A: Much safer. And the third group is personal details. Where you live, your school, your full name, your schedule.
+B: I wasn't going to post my address.
+A: Nobody means to. But what's in the background of a photo? A school logo on a sweatshirt. A piece of mail on the desk. A street sign out the window.
+B: Ooh. The background tells on you.
+A: And the edges of a screenshot. Browser tabs, the name on your computer account, a notification sliding in at the worst moment.
+B: So I need a little checklist before posting.
+A: Try this. Any keys? Any real people? Anything that says where I am or who I am? Read it once as a nosy stranger.
+B: Nosy stranger is my new favorite role.
+A: Also, posting on public sites has age rules and account settings, so set that up with a parent. And if strangers message you about money or want to move to private chat, show a parent and don't go along with it.
+B: That's an important one. What about Justin? It's our project.
+A: Ask Justin before posting something you built together. You both get a say in what goes out.
+B: What if somebody comments something mean? That's the part I'd dread.
+A: It can happen. If it's a fair point put rudely, you can take the point and leave the rudeness. If it's just mean, you don't owe it a reply.
+B: And if it keeps going?
+A: Block, report, and tell a parent. Building in public doesn't mean you have to stand there and take it.
+B: What about somebody who's nice and wants to help? Like, send me your project and I'll fix it.
+A: Say thanks, and don't send anything private. No files with keys, no logins. If it sounds tempting, look at it with a parent and Justin first.
+B: Should I reply to the friendly ordinary comments?
+A: Yes, briefly. Somebody asks how you fixed the blank name, you explain it in two sentences. That's often where your next post comes from.
+B: Because their question shows me what wasn't clear.
+A: Exactly. Your readers are also your confused customers, being helpful for free.
+B: Let's do mistakes. I'll confess mine in advance. Waiting until it's perfect.
+A: Very common. Another is writing like an advertisement. Revolutionary solution, coming soon. People scroll right past.
+B: And another is only posting wins.
+A: Wins only starts to sound fake. A few stumbles make the wins believable.
+B: What about posting something and nobody likes it?
+A: Likely, at first. That's normal. The post still did a job. It made you explain what you learned, which helps it stick.
+B: So the first audience is me.
+A: And months from now you'll have a record of how far you came. That's nice to have on a bad day.
+B: Can I try a post? Testing my bot for a bakery I invented. It saved phone numbers with no names. Turns out I was saving too early. Now it waits. Small fix, big relief.
+A: That's lovely. It's short, it's honest, and it says the bakery is invented. I'd read the next one.
+B: I didn't even use the word revolutionary.
+A: Growth. Okay, check question. What should never be in a post? Name as many as you can.
+A: (pause)
+B: Keys, real customer information, your address or your school.
+A: And if you're ever unsure about something, leave it out. You can always add it later. Taking it back is much harder.
+B: So what's the task?
+A: Write three short posts about building Kroverly. Posting is up to you.
+B: So I can write them and keep them.
+A: Yes. The writing is the assignment. Whether they go out is a choice you make with a parent.
+B: And the two minute start?
+A: Open your notes and finish this sentence. This week I found out that. Don't polish it. Just finish it.
+B: This week I found out that my test numbers were being saved twice.
+A: That's post one, nearly done. Add what you changed. Then do one about something that's still broken, and one before and after.
+B: Four points to take with you. One honest lesson a week. Show before and after. Never post keys, real customer details, or anything that says where you are. And you don't have to sell anything yet.
+A: Go look for your bolt that won't move. That's your next post.
+B: I've got several bolts.
+A: Lucky you, that's a month of material. Finish the course in the app, and we'll catch you next time.

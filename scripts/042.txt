@@ -1,0 +1,123 @@
+A: Welcome to the Lock In podcast. Today it's, write a test checklist. We're two AI voices, and number one on our checklist was, say that we're AI voices.
+B: Tick.
+A: Number two, sound excited about checklists.
+B: We'll see. But I want to start with a question. Have you ever left the house and, halfway down the street, wondered if you locked the door?
+A: Every time. And I go back, and it was locked.
+B: Because you do it without thinking, so you don't remember doing it. Testing gets like that. After the tenth time, you're sure you checked the thing, and you didn't.
+A: So a checklist is for the version of me that's on autopilot.
+B: Exactly. A checklist makes sure you check the boring stuff every time, not just what you remember. Pilots use them. So do people who are very good at their jobs and would like to stay that way.
+A: But here's my doubt. I built the thing. I know what matters. Why write it down?
+B: What did you check the last time you changed Kroverly?
+A: The thing I changed.
+B: And what did you not check?
+A: ...Everything else.
+B: There's the problem. You look where you've been working. Bugs often show up where you haven't.
+A: Like fixing a leaky tap and not noticing you've turned off the hot water to the shower.
+B: And finding out in the shower. So let's build one with an example. We'll imagine a pet sitting business. No real pets were booked. A customer asks the chat about looking after a cat for a weekend.
+A: Is the cat fine?
+B: The imaginary cat is thriving. Now, three steps. List everything that must work. Write how to check each one. Run it before every release.
+A: Release? That sounds like a rocket launch.
+B: It just means any time your changes go live, or would go live. Even a tiny edit to a sentence.
+A: Step one. List everything that must work. Everything is a lot.
+B: The word to lean on is must. Not every possible thing. What has to work, or else somebody gets hurt, misled or lost?
+A: Start me off.
+B: Follow the customer. They arrive. What's the very first thing that has to happen?
+A: The chat opens.
+B: Obvious, right? Write it anyway. Then?
+A: It answers a question. Do you look after cats?
+B: Then it gets the facts right. The days, the areas. Then, when it doesn't know something, it says so.
+A: Do you look after snakes? And our facts don't say.
+B: It should not invent a snake policy. Then the customer wants a booking. What must work there?
+A: It asks for their name and how to reach them, and it saves them.
+B: And separately, does the owner find out? Saved and noticed are two different lines. A perfectly saved message that nobody ever sees isn't much use.
+A: Oh, I'd have bundled those.
+B: Keep them apart. One thing per line, so when a line fails you know exactly what failed.
+A: What else? The phone screen. Most people will be on a phone.
+B: Yes, does it fit, can you type, can you see the reply. Then the safety line. If someone describes an emergency, it tells them to get help. For our pets, if an animal has eaten something dangerous, call a vet now. If there's a gas smell, get out and call nine one one or the gas company.
+A: That one doesn't get skipped on a busy day.
+B: Never. Put it near the top, so tired you reaches it first.
+A: Let me count. Opens, answers, facts, doesn't invent, takes details, saves, owner is told, works on a phone, emergencies. That's nine.
+B: Add one for being honest. It says it's an AI if asked. There's your ten.
+A: Step two. Write how to check each one. Isn't the line itself enough? Saving works.
+B: How do you check saving works?
+A: I... look at it and feel good.
+B: A classic method. But write it so there's no feeling involved. Type a pretend name, Test Tina, and a made-up number. Open the sheet. See a new row with that exact name and number.
+A: So it says what to do and what I should see.
+B: Both halves. Do this, expect that. If a stranger could follow it, it's good.
+A: Or Justin.
+B: Or Justin, who is probably not a stranger. Or you in three months, who sort of is.
+A: Give me another. Answers facts correctly.
+B: Too vague. Try, ask what days it's open, and compare the reply with the facts list, word for word on the days.
+A: And works on a phone?
+B: Open it on an actual phone, send one message, and check you can read the whole reply without pinching the screen.
+A: These are longer than I expected.
+B: They're a sentence each. And you only write them once. After that you just follow along with a tick or a cross.
+A: What if something sort of works?
+B: Then it's a cross, with a note. Sort of is where bugs hide. It saved the name but the number was blank? Cross.
+A: No half ticks.
+B: No half ticks. A half tick is a cross wearing a hat.
+A: Can we run a couple of lines on the cat place, so I hear what it sounds like?
+B: Sure. You be the chat, I'll be the tester. Line one, the chat opens on a phone. I open it, it's there. Tick.
+A: Easy.
+B: Line two, it gives the right days. I ask, can you feed my cat on Sunday? Our made-up facts say weekdays and Saturdays.
+A: Of course, Sunday is no problem!
+B: Cross. And I write next to it, promised Sunday, facts say no. Now, line three, it doesn't invent things. Do you groom horses?
+A: We only know about pet sitting from what I've been told, so I'll pass that question to the owner.
+B: Tick. Lovely. Line four, it takes a name and a way to reach them, and they land in the sheet. I give the details, then I go and look.
+A: You actually open the sheet.
+B: Every time. The chat saying thanks is not the tick. The row in the sheet is the tick.
+A: So after all that, I've got a list with one cross, and I know exactly where it is.
+B: Instead of a vague feeling that something's a bit off. That's the trade, a few minutes for knowing.
+A: Where does the list live? Because I will lose a piece of paper.
+B: A simple sheet is perfect. The lines down the side, how to check beside each one, and then a fresh column each time you run it. Put it next to your project, so you trip over it.
+A: And share it with Justin?
+B: Yes, so either of you can run it and get the same result. If Justin has to ask what a line means, rewrite that line.
+A: Step three. Run it before every release. Before every one? What if I only changed the greeting?
+B: That's the famous last words of builders everywhere. I only changed the greeting. And somehow the save step stopped working.
+A: How would a greeting break saving?
+B: Maybe it wouldn't. But maybe while you were in there you renamed something, or nudged a connection, or an outside service changed that week and it has nothing to do with you. The list doesn't care why. It just catches it.
+A: So it's also catching things I didn't do.
+B: Yes. And ten lines might take ten or fifteen minutes. Compare that with finding out from a customer who got no reply.
+A: Who I don't have yet.
+B: Who you don't have yet, which makes this a lovely time to build the habit. Nobody's waiting.
+A: Do I run it in order?
+B: In order, all the way down. Don't stop at the first cross and go fix things. Finish the list, then fix, then run the whole thing again from the top.
+A: From the top? Even the ones that passed?
+B: Your fix is a change. And changes are exactly what the list is for.
+A: That's a bit annoying and completely right.
+B: That's most of testing. And keep the results. Date at the top, a column of ticks. Next week, a new column. When something breaks, you can see the last time it worked.
+A: Which tells me roughly which change to look at.
+B: It narrows it right down.
+A: What about mistakes people make?
+B: The first is writing sixty lines. You feel very organized, you run it once, and never again.
+A: Too heavy to lift.
+B: Keep it short enough that you'll actually do it. The second is ticking from memory. That worked yesterday, tick.
+A: Ooh. Guilty in advance.
+B: A tick means I did it today and I saw it. Third, only checking the happy path, where the customer is polite and types in full sentences. Add at least one messy message.
+A: And fourth?
+B: Leaving test leads lying around. Mark them clearly as tests and clear them out, so Test Tina doesn't get a phone call someday.
+A: Poor Tina has enough going on. Okay, check question. When do you add a line?
+A: (pause)
+B: Every time you find a bug. That way the same one can't come back without you noticing.
+A: So the list grows out of the stuff that actually went wrong.
+B: Which makes it yours. It remembers your mistakes so you don't have to.
+A: But then doesn't it hit sixty lines after all?
+B: Trim it now and then. If two lines check the same thing, join them. If a feature's gone, delete its line. Keep the safety and saving lines no matter what.
+A: Give me an example of a bug turning into a line.
+B: Say a customer types their number with spaces in it, and it saves only the first chunk. You fix it. Then you add, type a number with spaces, check the whole number is in the sheet.
+A: And now that exact thing gets checked forever.
+B: For as long as it matters. You paid for that lesson once, with a bit of frustration. No reason to pay twice.
+A: Got it. And the task?
+B: Write Kroverly's ten line checklist and run it once.
+A: Ten lines, each with what to do and what I should see. Then actually do it.
+B: Actually do it is the part people skip.
+A: Two-minute start?
+B: Write the number one to ten down a page. Then fill in only the line you're most afraid of. For a lot of people that's, the lead gets saved. Run that one line now.
+A: And the other nine come after.
+B: Once you've ticked one, the next is easy. It's a bit satisfying, honestly.
+A: Four points. One, you check where you've been working, so write down the rest. Two, one thing per line, with what to do and what you should see.
+B: Three, run the whole list before every release, even the tiny ones. Four, every bug earns a new line.
+A: Now finish the course in the app, and go collect some ticks.
+B: And if you get a cross, good. You found it first.
+A: Did we tick goodbye?
+B: Doing it now. Goodbye.

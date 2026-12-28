@@ -1,0 +1,112 @@
+A: Welcome to the Lock In podcast. This course is use AI as a teammate. Full disclosure, we're two AI voices, so we have a slight personal interest.
+B: We promise to be honest about our flaws.
+A: Start now.
+B: I can sound very sure while being wrong.
+A: That was fast.
+B: It's the most useful thing to know. So here's the idea. AI is fast but needs direction and checking. Treat it like a new helper.
+A: New helper how?
+B: Picture someone on their first day at a shop. Quick, keen, knows a lot of general things. Knows nothing about this shop.
+A: And if you say to them, sort out the messages, what happens?
+B: They sort out something. Maybe not the thing you meant. And they might not ask, because they want to look useful.
+A: I've done this. I typed, make my receptionist better.
+B: And what did you get?
+A: A very long list of things for a business that wasn't mine.
+B: It guessed, because it had to. The steps fix that. Give the goal and background. Ask for one piece at a time. Check the result yourself.
+A: Let's run one example the whole way. An imaginary gym wants a receptionist, and I need the words it says when it doesn't know an answer.
+B: Good. Step one. Goal and background. What do you type?
+A: Write a fallback message.
+B: For who? Saying what? What happens after?
+A: Okay. I'm building a website chat for a small gym. It's imaginary. When someone asks something that isn't in the facts, I want it to say it doesn't know, without guessing, and offer to take their name and number.
+B: Much better. Add the background. Who's asking? How should it sound?
+A: People thinking about joining, probably on their phones. Friendly, short, no big sales talk.
+B: And the limits. What must it never do?
+A: Make up a price or a time. Or promise when someone will call.
+B: There. Now the helper can actually help. And notice, writing that made you decide things.
+A: I hadn't thought about the call promise until you asked.
+B: That's a bonus of briefing well. Another trick, end with, ask me anything you need before you start.
+A: And it asks?
+B: Often you'll get useful questions. Does the gym have opening hours in the facts? Should it offer a phone number too? Better than it guessing.
+A: Should I paste in real customer details, so it gets the idea?
+B: No. Use made-up names and numbers. And no passwords or secret keys in the chat, ever. If you're unsure whether something's safe to share, ask a parent first.
+A: Can we hear the whole briefing in one go?
+B: Sure. I'm building a website chat for a small imaginary gym. Visitors are thinking about joining and are probably on their phones. When the answer isn't in the facts, it should say it doesn't know and offer to take a name and number. Keep it friendly, under twenty five words. Never invent prices, times or promises.
+A: That took about half a minute to say.
+B: And it saves you several rounds of, no, not like that. Compare it with, write a fallback message.
+A: One of those gets me a message for a gym. The other gets me a message for anybody.
+B: Right. If your request could come from any business on earth, the answer will sound like any business on earth.
+A: Should I give it an example of what I like?
+B: Very helpful. Show one reply you'd be happy with and say, this kind of tone. One example often explains more than five adjectives.
+A: Step two, one piece at a time. Why? It can write the whole thing in a minute.
+B: It can write a mountain in a minute. Can you check a mountain in a minute?
+A: No. I'd skim it and say, looks great.
+B: And the problem is buried somewhere in the middle. If you ask for the fallback message, you read three lines and you know if it's right.
+A: Then the greeting. Then the lead questions.
+B: Each one builds on something you've already checked. If the second piece goes wrong, you know the first is solid.
+A: So I get back, great question! I'm not totally sure about that one, but our amazing team would love to help you crush your fitness goals!
+B: Oh dear. What do you say?
+A: Make it better.
+B: Better how? Same rule as before.
+A: Drop the crush your goals part. Under twenty five words. Say plainly that it doesn't know.
+B: Now it has something to work with. Giving feedback is part of the job. It isn't going to sulk.
+A: Unlike me.
+B: You're allowed a small sulk. Another useful move, ask for two or three versions and pick.
+A: And if the conversation gets really long and muddled?
+B: Start a fresh one. Paste in the goal, the background and the bits you've approved. Clean desk.
+A: Say the second piece is the lead questions. What do I ask for?
+B: Be just as clear. Ask for a name and a phone number, one at a time, only after the visitor wants a follow up. Then stop.
+A: And it gives me name, number, email, address, age and favourite exercise.
+B: So you say, just name and number. Every extra question is another chance for someone to give up. And you shouldn't collect what you don't need.
+A: Then the third piece.
+B: What the chat says after it has the number. Thanks, I've passed this on. And no promise about when.
+A: Step three, check the result yourself. Can't I ask the AI if it's right?
+B: You can ask it to look again, and sometimes it catches things. But that isn't your check. It can agree with itself very happily.
+A: So what's my check?
+B: Use it. Put the fallback message into a test copy and ask something odd. Do you have a pool? Is there a sauna? Can I bring my iguana?
+A: And I watch for guessing.
+B: Guessing, rude tone, too long, and whether the name and number really get saved. The words can be perfect while the saving is broken.
+A: What if it gives me code, or a setting in n8n, and I don't understand it?
+B: Ask it to explain, line by line, in plain words. Then try it on a copy. If you can't say what it does, it isn't ready to go into your project.
+A: But it works.
+B: It works today. When it breaks, you're the one who has to find out why.
+A: And facts? If it tells me how a feature works?
+B: Check it in the actual tool or the official guide. It can be out of date, or it can invent a button that doesn't exist.
+A: A very convincing button.
+B: The most convincing. So the more it matters, the more you check.
+A: Is there anything I shouldn't let it do at all?
+B: There are things you shouldn't hand over completely. It can draft, list, explain and suggest. You decide.
+A: What about legal or contract questions?
+B: That one goes to a parent. An AI can help you write down your questions, but it isn't the person who signs or advises.
+A: Let me play it out. I test the iguana question, and it says, iguanas are welcome on weekends.
+B: Wonderful and completely made up. What do you do?
+A: Tell it that's wrong.
+B: Tell it what you typed, what it answered and what you wanted. I asked about iguanas, you invented a rule, you should have said you don't know.
+A: Then test again.
+B: With a different odd question too. Otherwise you've taught it about iguanas and nothing else. Try parrots. Try parking.
+A: And go back through the old ones?
+B: A few of the important ones, yes. A change that fixes one answer can quietly bend another.
+A: Common mistakes?
+B: Vague asks. Huge asks. Copying without reading. And the sneaky one, asking leading questions.
+A: Like, this is great, right?
+B: And you'll get a warm yes. Ask, what's wrong with this? Or, what would confuse a first time visitor?
+A: That's braver.
+B: A bit. But better you hear it from a helper than from a real person later.
+A: Another one, I bet. Letting it change my plan.
+B: Yes. You ask for a greeting and it suggests booking, payments and a loyalty club. Say thanks, not now.
+A: And saving what worked?
+B: Keep your good briefing in a note. Next time, change two lines and reuse it. A new helper you don't have to train from scratch every morning.
+A: Is a teammate even the right word? It sounds like I can relax.
+B: A teammate you check. You wouldn't let a brand new person run the front desk alone on day one. You'd stand nearby for a while.
+A: And I'm the one whose name is on the project.
+B: Yours and Justin's. If it tells a visitor something wrong, nobody can fix that by saying the AI did it. So you look before it goes anywhere.
+A: Check question. What should you never hand over completely?
+A: (pause)
+B: Final say on money, promises to people and anything you can't undo. The helper can draft it. You read it, you decide, and for money or agreements, a parent is in the room too.
+A: Task time. Give an AI one Kroverly task with a clear goal, then list what you had to fix.
+B: Two-minute start. Type four lines. The goal. Who it's for. How it should sound. What it must never do. Then send it.
+A: And the fixing list?
+B: Open a note next to it. Every time you change something it gave you, write one line. Too long. Made up an hour. Missed the number.
+A: Why keep the list?
+B: Because it shows what to say up front next time. If it was too long twice, put short in your briefing.
+A: Four points. One, goal and background. Two, one piece at a time. Three, check it by using it. Four, you have the final say.
+B: And when it says it's very confident, smile politely and test it anyway. That includes us.
+A: Go finish the course in the app. See you.

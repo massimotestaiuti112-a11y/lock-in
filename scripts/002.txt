@@ -1,0 +1,117 @@
+A: Welcome to the Lock In podcast. This one is called, map a customer's day. We're two AI voices, which means neither of us has ever had a day. So we'll be borrowing one.
+B: Borrowing from who?
+A: From a plumber. A completely imaginary plumber, so nobody gets upset. Let's call him Ray.
+B: Hi, Ray. Sorry about what we're about to do to your schedule.
+A: Here's the idea in one line. You can't fix a day you don't understand.
+B: Okay, but I kind of understand a plumber's day already. He gets up, he fixes pipes, he goes home.
+A: And where does the phone come in?
+B: Somewhere in the middle?
+A: Somewhere in the middle is exactly the problem. If we're building something that helps with calls, the middle is the whole thing. We need to know which middle.
+B: So the map is the day, hour by hour, with the phone drawn on top of it.
+A: Yes. You walk through the owner's day and mark every moment a call gets in the way. That's the course.
+B: Why not just ask him, do you miss calls?
+A: He might say, sometimes. And what do you do with sometimes? You can't build for sometimes. But you can build for, two in the afternoon, lying under a sink, hands wet.
+B: That's very specific. I can see the sink.
+A: That's what a good map does. It makes you see the sink. And then you stop designing for a person sitting calmly at a desk, because Ray hasn't sat calmly since breakfast.
+B: Alright. Give me the three steps.
+A: One, write the owner's day hour by hour. Two, mark when the phone rings and what they're doing at that moment. Three, circle the moments nobody can answer.
+B: Write, mark, circle. I can remember that. It sounds like art class.
+A: Very serious art class. Let's do step one. It's a normal working day for Ray. When does it start?
+B: I'm going to say he wakes up at six.
+A: Good. Six, coffee and a look at the schedule. Seven?
+B: Loading the van. Finding the one tool that is never where he left it.
+A: Eight?
+B: Driving to the first job. A leaking water heater, let's say.
+A: Nine and ten?
+B: Working on the water heater. Down in a basement.
+A: Eleven?
+B: He thought he was done, but he needs a part. So he drives to the supply store.
+A: Lovely. That's a real detail. Noon?
+B: Lunch in the van, if he's lucky. Then one, two and three, a second job. A kitchen drain. Four, a third job. Five, driving home. Six, dinner. Seven, sending bills and returning calls. Ten, asleep.
+A: Look at that. You made a whole day, and it took a minute.
+B: But I made it up.
+A: You did, and that's fine for practice, as long as you write guess at the top of the page. A guess you label is a tool. A guess you forget is a guess is a trap.
+B: So later, if I ever hear from a real tradesperson, I correct the map.
+A: Exactly. And you'll be happy to be wrong, because the correction is the good stuff.
+B: How detailed do I go? Do I need every fifteen minutes?
+A: No. Hours are enough. You're looking for what kind of thing he's doing. Driving, working with both hands, talking to a customer, resting.
+B: Why those kinds?
+A: Because each one says something about the phone. Which brings us to step two. Mark when the phone rings and what he's doing.
+B: Does the phone ring at set times? Like a school bell?
+A: No. So we imagine a handful of rings at awkward moments and ones that aren't awkward, and we write down what's happening in each. Pick a time.
+B: Eight fifteen. He's driving.
+A: Can he answer?
+B: Maybe, hands free. But he can't write anything down.
+A: So write that. Half an answer. He can talk, but the address might vanish by the next red light.
+B: Nine thirty. He's in the basement with the water heater.
+A: What are his hands doing?
+B: Holding a wrench and probably something dripping.
+A: Then no. And notice something else. Basements can have bad signal. He might not even know it rang.
+B: Oh, that's sneaky. So it's a missed call he hasn't missed yet, in his own head.
+A: Right. Next ring.
+B: Twelve ten, lunch in the van. He can answer that one!
+A: Great, mark it as fine. The map isn't only bad news. If you pretend every moment is a disaster, the map is lying to you.
+B: Two o'clock. He's explaining a price to a customer in their kitchen.
+A: His hands are free. Can he answer?
+B: He could, but it'd be rude. The person in front of him is paying.
+A: That's the one people forget. Busy isn't only wet hands. Sometimes it's manners.
+B: And nine at night? A call comes in while he's in bed.
+A: What would you do?
+B: I'd let it ring and feel a bit guilty.
+A: So he's asleep, or trying to be. Mark it. And think about who's calling at nine at night. Maybe someone with water on the floor.
+B: So the worst time for Ray might be a really urgent time for the caller.
+A: Yes. You've got two people's days crossing. His tired one and their bad one.
+B: Quick question. If the caller smells gas, what then?
+A: Then nobody should be waiting on a map or a chat box. They leave the building and call nine one one or the gas company. Any tool you build has to say that plainly and say it first.
+B: Good. Safety beats the product.
+A: Every time. Okay, step three. Circle the moments nobody can answer.
+B: Not the awkward ones. The nobody ones.
+A: Right. Look at your marks. The drive was a maybe. Lunch was fine. Which get a circle?
+B: The basement. The customer's kitchen. And nine at night.
+A: Why nobody? Couldn't someone else pick up?
+B: Ray works alone in my version.
+A: Then nobody means nobody. But if he had a helper at home during the day, the basement might not need a circle. That's why you ask who else touches the phone.
+B: So one circled map for one kind of business. It isn't the same for everyone.
+A: Not at all. Picture an imaginary salon owner. She's standing behind a chair all day with color on her gloves.
+B: Her circles would be in the busy middle of the day. When the shop is full.
+A: And maybe there's a front desk on some days and not others. So her map changes by the day of the week.
+B: Huh. So the same website chat would be useful to her and Ray at different hours.
+A: And that's worth knowing when you decide what Kroverly should say. Speaking of which, why does a website chat help with a ringing phone at all?
+B: I was wondering. Kroverly doesn't answer calls. It answers on the website.
+A: So be honest about the link. A person who can't get through might go to the website. If the chat there can answer a simple question and save their name and number, Ray has something to come back to.
+B: Might go to the website.
+A: Might. That's a guess too. Put a small question mark next to it on your map. Some people will just call the next plumber.
+B: I like that we're allowed to have question marks.
+A: A map with no question marks usually means someone stopped looking. Now let's talk mistakes.
+B: I've got one already. Writing the day I wish he had.
+A: Tell me.
+B: Like, he's got tidy little gaps between jobs where he checks messages. Because then my product fits perfectly.
+A: Yes! Mistake one, drawing the day to suit your product. Real days have traffic, a job that runs long, and a part that's the wrong size.
+B: Mistake two?
+A: Stopping at five o'clock. The day doesn't end when the tools go back in the van. Evenings and weekends can be where the interesting circles are.
+B: Mistake three might be circling everything.
+A: It is. Twelve circles tell you nothing. That's why the task asks for the three worst.
+B: And how do I decide what's worst? My gut?
+A: Ask two things about each circle. How likely is a call then, and how much would it matter if it got lost. A sales call at lunch isn't a big loss. A burst pipe at night is.
+B: And mistake four, I'm guessing, is making one map and framing it.
+A: Don't frame it. It's a working drawing. Scribble on it.
+B: Okay, question time. Let me ask it. What are you looking for in the map? Listener, have a go before we do.
+A: (pause)
+B: The moments when a call matters but nobody is free. That's where Kroverly earns its place.
+A: And both halves count. If the call matters but he's free, he just answers. If he's busy but the call doesn't matter, who cares.
+B: So the sweet spot is matters and nobody.
+A: Matters and nobody. Say that and you've got the course.
+B: So what's the task?
+A: Do this map for one plumber or salon owner, imagined is fine, and circle the three worst moments.
+B: How do I start in two minutes, before I talk myself out of it?
+A: Grab one sheet of paper. Write the hours down the left side, from six in the morning to ten at night. Write guess at the top. That's the two minutes.
+B: Then fill in what they're doing, add the rings, and circle three.
+A: And under each circle, write one line about why it hurts. In basement, phone upstairs, caller has a leak.
+B: Can I use the blue box in the app for that?
+A: Perfect place for it. Type your three worst moments there.
+B: Let's squeeze it into four points. One, you can't fix a day you don't understand.
+A: Two, write the hours, then add the phone.
+B: Three, circle only where a call matters and nobody is free.
+A: Four, label your guesses, and be glad when something proves them wrong.
+B: Ray, you can have your day back now.
+A: He's off to find that tool again. You go make your map, then finish the course in the app. See you in the next one.

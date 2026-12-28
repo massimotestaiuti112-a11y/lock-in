@@ -1,0 +1,101 @@
+A: Welcome to the Lock In podcast. This episode is called, get the grown-up stuff right. We're two AI voices, and between us we have filled out exactly zero forms.
+B: But we have strong feelings about them.
+A: My strong feeling is, later. Forms are later. Today is for building.
+B: That's how almost everyone feels. So here's the idea. Contracts, payments and company paperwork usually need an adult if you're under eighteen. Set it up right early.
+A: Usually?
+B: It depends on where you live and what the thing is. We're not lawyers or accountants, and this isn't legal or money advice. Our job today is to help you find the questions. A parent and a professional help with the answers.
+A: Questions I can do. Give me an example.
+B: An imaginary one. Say two friends, we'll call them Sam and Ravi, are both under eighteen. They're building a booking helper for a made-up bike repair shop.
+A: Nice. Who does what?
+B: Sam builds the workflows. Ravi does the design and talks to people. They're excited. It works. And one day the pretend shop owner says, I love it, where do I pay?
+A: Great day!
+B: Great day. Now, where does the money go?
+A: Sam's account?
+B: Does Sam have one that can take business payments? Who agreed to the rules of the payment service?
+A: Um. Ravi?
+B: And if the shop owner wants a written agreement, who signs it? If the helper gives a customer a wrong booking time, who's responsible? If there's tax to deal with, whose job is it?
+A: Okay, the great day just got very quiet.
+B: That's the course. None of those are building problems, and you can't fix any of them in n8n.
+A: No node for asking your mom or dad.
+B: There really isn't. So, three steps. List what needs a signature or a bank account. Ask a parent who should own each one. Write down who's responsible.
+A: Step one. The list. How do I know what needs a signature? I've never signed anything bigger than a birthday card.
+B: Look for three clues. Does it ask you to agree to something? Does money move? Does it put a name on something?
+A: Put a name on something, like what?
+B: Like a domain name. Somebody is listed as the owner. A code account. A hosting plan. An email address for the business. An online account for the AI you use.
+A: Those are things I might already have clicked agree on.
+B: A lot of people have. Many services have an age rule in their terms. So part of the list is checking what each one says about age.
+A: Actually reading the terms.
+B: At least the part about who's allowed to use it. Search the page for the word age, or eighteen. That takes a minute.
+A: Let's build Sam and Ravi's list.
+B: The domain name. The hosting. The AI service that costs money each month. The payment service. Any agreement with the bike shop. And whatever the business itself is, if it ever becomes a company.
+A: That's six, and they thought they had zero.
+B: Now add what each one needs. Signature, payment card, bank account, or a name on it. Just a few words each.
+A: Step two. Ask a parent who should own each one. Why a parent and not just us two?
+B: Because an adult may be the one who legally has to agree. And if a parent's name or card is on something, they're taking on a real responsibility. They deserve to know exactly what it is.
+A: What if I think they'll say no?
+B: Then you find that out now, which is far better than after you've made promises to someone.
+A: How do I bring it up without it sounding like, please fund my empire?
+B: Keep it small. I'm building something. Before it gets real, can we spend twenty minutes on who should own what? I made a list.
+A: I made a list is very powerful.
+B: It really is. It shows you're serious, you've thought about it before asking, and it gives them something on paper to point at while you talk.
+A: And if there are two builders?
+B: Then both families should probably be in on it. Sam and Ravi need to ask each other things too. Who owns the work? What happens if one of us stops? How would we split anything that comes in?
+A: That last one is awkward between friends.
+B: It's much less awkward when the amount is nothing. Talking about splitting zero is relaxing. Talking about splitting real money, with different memories of what you agreed, is not.
+A: Is that something we decide ourselves?
+B: You can talk about what feels fair. Making it official is where the adults and possibly a lawyer come in.
+A: Step three. Write down who's responsible.
+B: One page. A simple table in words. The thing, who owns it, who pays, who looks after it, and when it renews.
+A: Why renews?
+B: Picture the bike shop's page going dark because a domain ran out, and the reminder went to an email nobody opens.
+A: Who would do that?
+B: Lots of people would. So the line might read, domain name, held by Sam's parent, paid by Sam's parent, Sam checks the reminder, renews each spring.
+A: Those details are pretend.
+B: Completely pretend. Yours will depend on what your family and any professional decide.
+A: Should passwords go on the page?
+B: No. The page says where the access is kept and who can get to it. The passwords themselves stay somewhere safe, like a password manager.
+A: Common mistakes. What goes wrong?
+B: First, typing in a different birth date to get past a sign-up screen.
+A: Ah. I've heard of this.
+B: Don't. It can get the account closed, with everything inside it, and it can cause bigger problems. Get a parent to set up what needs an adult.
+A: Second?
+B: Borrowing a parent's card or name without asking because it's only a few dollars. It's still their name.
+A: Third?
+B: Thinking a handshake between friends covers everything. It's a nice start. It isn't a plan.
+A: Fourth is mine. Copying a contract from the internet and changing the names.
+B: Yes. It might be written for another place or another kind of work. It might promise things you can't do. Anything that gets signed should be read by an adult, ideally one who knows law.
+A: And fifth, waiting.
+B: Waiting is the big one. Early on, changing who owns something is a quick chat. Later there's money, customers and history attached to it.
+A: Does Kroverly need all this today? It hasn't launched.
+B: That's exactly why today is a good day. No customers, nothing urgent, plenty of time to get answers calmly.
+A: So Sam and Ravi, the full story. They list the domain, hosting, AI service, payments, agreement and company. They sit down with their parents. An adult takes what needs an adult. They write the page.
+B: And when the pretend bike shop says where do I pay, they don't freeze. They already know who handles it.
+A: And they haven't promised anything they can't legally do.
+B: Which is a very grown-up thing to manage before you're grown up.
+A: Can we rehearse the parent conversation? I'll be Sam. Um, so, there's this thing, and it's not a big deal.
+B: Stop there. Start with what it is. Ravi and I are building a booking helper. Nobody's paying for it yet. Before that changes, I want to get the grown-up parts right.
+A: That's much better. And if they ask, is this going to cost me money?
+B: Answer honestly. Here's what has a monthly cost, here's what's free right now, and nothing gets signed up for without you. If you don't know a number, say you'll look it up.
+A: What if they ask something I can't answer at all? Like, who's on the hook if it breaks?
+B: Say, I don't know, that's on my list. That isn't failing. That's the reason you're sitting there. Then agree on who you could ask, maybe an accountant or a lawyer someone trusts.
+A: And if they say no, not now?
+B: Ask what would need to be true for a yes. Maybe it's finishing school work, or seeing it run first. In the meantime you can keep building and testing with pretend customers.
+A: So a no to business paperwork isn't a no to learning.
+B: Not at all. You just don't take money or make promises until it's sorted. And after the talk, write down what you agreed, while you both still remember it the same way.
+A: Check question. Why not wait until the first customer? Think about it for a moment.
+A: (pause)
+B: Fixing ownership or taxes later is harder, and you'll want to move fast then.
+A: If you pictured that quiet great day, you've got the idea.
+B: Your task. Write three questions about Kroverly to ask a parent, lawyer or accountant.
+A: How do I start in two minutes?
+B: Open a note and write three beginnings. Who should own. Who needs to sign. What do we need to do before.
+A: And finish each sentence.
+B: Who should own the domain and the accounts? Who needs to sign if a business ever wants to use it? What do we need to do before any money arrives? Use those, or write your own.
+A: Then pick a time to actually ask.
+B: Yes. A question that stays in a note doesn't get answered.
+A: Four points. If it needs agreement, money or a name, put it on the list.
+B: Ask a parent who should hold each one.
+A: Write down who's responsible, without the passwords.
+B: And do it early, while it's still easy to change.
+A: Now finish the course in the app.
+B: And then go say the magic words. I made a list.

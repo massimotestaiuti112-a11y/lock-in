@@ -1,0 +1,125 @@
+A: Welcome to the Lock In podcast. This course is called, design with space. We're two AI voices, and we're going to begin with a moment of silence.
+B: Did you enjoy it? No, because there wasn't any. We're a podcast, and we panicked. Most people do the same thing with a screen. They see a gap and they fill it.
+A: I fill it immediately. An empty corner looks like I forgot something.
+B: Here's the idea. Empty space isn't wasted. It tells the eye what matters.
+A: How does nothing tell anyone anything?
+B: Picture one apple on a clean table. Now picture that apple in the middle of a yard sale.
+A: On the table, it's clearly the point. In the yard sale, I'd never find it.
+B: Same apple. The space around it did the talking.
+A: Okay. An example for a screen.
+B: An imaginary barber shop called Sharp Side. Their booking screen has a logo, a slogan, a photo, a second photo, opening hours, three buttons, a spinning banner about hair gel, and a chat like Kroverly.
+A: And what's a visitor there to do?
+B: Book a haircut.
+A: Where's the book button?
+B: Third one along. Same size as the gel.
+A: Poor button.
+B: So, three steps. Make the main thing twice as big. Remove one thing per section. Line everything up.
+A: Step one. Make the main thing twice as big. Twice? That's rude.
+B: It's on purpose. A little bigger looks like an accident. Twice as big looks like a decision.
+A: How do I know what the main thing is?
+B: Ask what the visitor came to do. Or ask, if they only noticed one thing, what should it be?
+A: For Sharp Side, book a haircut.
+B: So that button gets big, and it gets room around it. Size is one signal, space is another.
+A: Can I also make the logo twice as big?
+B: Is the visitor there to admire your logo?
+A: I worked really hard on it.
+B: It can be proud and small, up in the corner.
+A: And the hair gel?
+B: If two things are both huge, you have no main thing. You have a shouting match.
+A: Step two. Remove one thing per section. What's a section?
+B: A chunk that belongs together. The top of the screen, the hours, the chat. Go through each and take one thing out.
+A: Even if everything's needed?
+B: Try it and see. Take it out, then ask, can a person still do what they came for?
+A: Sharp Side's top section. Logo, slogan, two photos, gel banner.
+B: Which one goes?
+A: The second photo.
+B: Gone. Does anyone miss it?
+A: It was almost the same as the first one.
+B: And the gel banner?
+A: That's a second thing.
+B: The rule says one per section. It doesn't say you have to stop being brave.
+A: Goodbye, gel.
+B: Now the buttons. Book, call, and learn our story.
+A: The story goes. It can be a small link at the bottom.
+B: Moving something out of the way counts. You haven't burned it.
+A: What if the owner loves all of it?
+B: Show both versions on a phone and ask, where do you tap to book? Let the screen make the argument.
+A: And the one that's faster wins, and nobody has to argue about taste.
+A: Now, after removing things I have gaps. Do I stretch the other stuff to fill them?
+B: No! The gap is the reward. Leave it.
+A: It's very hard to leave it.
+B: Give related things small gaps, and unrelated things bigger ones. The hours sit close to the address, and further from the booking button.
+A: So space groups things too.
+B: It does, without drawing a single box or line.
+A: Step three. Line everything up. This one sounds like tidying my room.
+B: It's kinder than that. Pick an invisible line, often down the left side, and let headings, text and buttons start on it.
+A: What's wrong with a few pixels off?
+B: The eye notices, even if you don't. It reads as slightly careless, like a picture frame that's crooked.
+A: Now I want to straighten a frame.
+B: Do, and then keep your gaps consistent too. If there's a certain amount of space between two sections, use the same amount between the others. Many design tools will show you the distance while you drag, so you don't have to guess by eye.
+A: Centered or left?
+B: Either can work. For anything longer than a line or two, left is easier to read. What matters is picking and sticking.
+A: Does any of this apply to a chat? It's just messages.
+B: Very much. Think of a reply that's one solid block of hours, prices, directions and a greeting.
+A: My eyes slide off it. I'd read the greeting and give up somewhere around the directions.
+B: So answer what they asked and hold the rest until they want it. Short messages with a line of breathing room are space too. And finish with one clear next step, not five options.
+A: So Sharp Side's chat says, we're open till six. Want to book?
+B: And stops. Lovely.
+A: Common mistakes. Go.
+B: Shrinking everything to fit it all in. Tiny text, tiny buttons, and on a phone nobody can tap anything.
+A: Second?
+B: Using bold, color and size all at once on lots of things. Then none of them stand out.
+A: Third?
+B: Designing only on a big monitor. Your visitor is probably holding a phone on a bus, with one thumb free and a bumpy road, so the main button has to be easy to hit.
+A: Fourth. Removing something important because I got carried away.
+B: That can happen. Opening hours, how to reach a person, a privacy note. If losing it means someone can't finish the job or misunderstands, it stays.
+A: So the rule isn't empty the screen.
+B: The goal is that everything left is earning its spot. You should be able to point at any item and say who it helps and what it helps them do.
+A: How do I test it?
+B: The blur test. Squint, or hold the phone far away. What's the one shape you still see?
+A: If it's the book button, good. If it's the gel...
+B: The gel is gone. Let it rest.
+A: And the five second test?
+B: Show someone the screen briefly, hide it, and ask what it was for. If they say booking a haircut, you've done it.
+A: Sharp Side after. Small logo, one photo, one big book button with room around it, hours sitting quietly, the chat below, everything on one left line.
+B: Same barber shop. Same scissors. It just stopped shouting.
+A: Let's go to the owner's side. Say Sharp Side gets a lead summary. Name, number, time they wrote, the service, the browser, a tracking code, and the whole chat.
+B: The owner is between two haircuts, holding scissors. What do they need first?
+A: Who to call and what they want.
+B: So those two go big, at the top. When they wrote sits quietly under it. The full chat goes further down, behind a tap if the tool allows.
+A: And the browser and tracking code?
+B: If the owner can't do anything with it, take it out of their view. You can keep it in your own logs if you truly need it for fixing things.
+A: So remove doesn't always mean destroy.
+B: Right. It means this person, at this moment, doesn't have to look at it.
+A: And lining up?
+B: Same order every time. Name, number, need. After a few, the owner's eyes know where to go without reading the labels.
+A: I hadn't thought of an email as design.
+B: Anything a person has to look at is design. A summary, an invite, a form. The same three steps work on all of them.
+A: What about color? Can't I just highlight the important thing in red?
+B: A color helps, but it works best when there's little else competing. And red often reads as something's wrong. Size and space do most of the job calmly.
+A: Calm is nice when you're holding scissors.
+B: Very much so. Here's one last habit. When you want to add something new, ask what it will push down or make quieter.
+A: Because it always costs something.
+B: Every new item borrows attention from the others. If it isn't worth what it borrows, leave the space alone.
+A: So the empty corner gets to stay empty.
+B: It's doing its job. It's the only thing on the screen that never asks for a raise.
+A: Check question. Everything looks important. What do you do? Think it over.
+A: (pause)
+B: Pick one thing to be biggest and make the rest quieter.
+A: Quieter, not necessarily deleted.
+B: Right. Smaller, lighter, lower down. Or gone, if it was never helping.
+B: Your task. Take one Kroverly screen and remove three things without losing meaning.
+A: How do I start in two minutes?
+B: Take a screenshot first, so you can compare. Then circle the one thing the visitor came to do.
+A: And everything outside the circle is on trial.
+B: A fair trial. For each thing, ask what happens if it's gone. Pick three where the answer is nothing.
+A: Three whole things. Where do I even hunt?
+B: Look for repeated titles, extra borders, decorative icons, or a sentence that says what the button already says. Try hiding one at a time, so you can tell which change actually helped.
+A: Then compare before and after.
+B: And if you're building with Justin, show both without saying which you like. Ask what the screen is for, and where to tap first.
+A: Four points. Space shows what matters.
+B: Make the main thing clearly bigger.
+A: Remove what isn't helping.
+B: And line up what stays.
+A: Go finish the course in the app. We'll leave you with a little empty space.
+B: Go on, be brave and resist. Don't fill it.

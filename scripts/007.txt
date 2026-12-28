@@ -1,0 +1,124 @@
+A: Welcome to the Lock In podcast. This course is know who decides. We're two AI voices, and we're starting with a riddle.
+B: I love a riddle.
+A: One person uses a thing. A different person pays for it. A third person gets annoyed by it. What is it?
+B: A drum kit.
+A: That's honestly perfect. The kid plays, the parent paid, the neighbor suffers.
+B: But we're not building drum kits.
+A: No. But Kroverly has the same shape. The person who uses it, the person who pays and the person who gets annoyed by it can be three different people.
+B: Kroverly's the website chat that answers questions and saves details for the business owner.
+A: Right. Now picture an imaginary salon. Who's involved when someone uses that chat?
+B: The customer types. That's the user.
+A: Are they the only user?
+B: Hm. The person at the salon reads the saved details. Say there's a front desk person who checks them each morning.
+A: So they use it too. Already it's getting interesting. And who'd pay?
+B: The owner.
+A: And who could be annoyed?
+B: Someone who came to the website to call and found a chat bouncing at them.
+A: So here are the three steps. One, name the user, the payer and the caller. Two, write what each one wants. Three, write what each one fears.
+B: Caller? It's a chat. Nobody's calling.
+A: Good catch. Caller here means the person who'd normally ring the salon and ends up talking to Kroverly instead. The customer on the other end.
+B: Got it. So step one, name them. Can I just write user, payer, caller?
+A: Make them people. An imaginary front desk worker called Jo. An owner called Priya. A customer called Lee.
+B: Jo, Priya and Lee. They sound like a band.
+A: With a drum kit. Jo uses what the chat saves. Priya pays. Lee is the one typing at the other end.
+B: What if the salon is one person? Priya does everything.
+A: Then Priya wears two hats. She still wants different things depending on the hat. As payer, she's watching the cost. As user, she's watching whether it makes her morning easier.
+B: Step two. What does each one want? I'll start with Priya. She wants the best AI.
+A: Does she wake up wanting AI?
+B: No. She wants... a full appointment book.
+A: Much better. Write it like she'd say it. I want to stop losing bookings while my hands are busy.
+B: Jo?
+A: You try.
+B: Jo wants a clear list in the morning. Name, number, what they need. No detective work.
+A: Lovely. No detective work is a great phrase. And Lee?
+B: Lee wants an answer. Do you do this kind of haircut, are you open Saturday, can I come in.
+A: And wants it fast, without filling in a long form first.
+B: Do these wants ever clash?
+A: All the time. Priya might want every detail collected so nothing's missed. Lee wants to type one question and leave.
+B: So if the chat asks Lee for name, phone, email, hair length and life story before answering...
+A: Lee closes the tab. Priya's want got served so hard that nobody gets anything.
+B: What's the fix?
+A: Answer Lee's question first. Then ask for the few details Jo really needs to follow up.
+B: That's a design choice falling out of a little table.
+A: That's why we make the table. Step three, what each one fears.
+B: Fear sounds dramatic for a salon.
+A: Small fears count. What keeps someone from saying yes. Start with Priya.
+B: That it costs money and does nothing.
+A: And?
+B: That it says something wrong. Tells a customer a price that isn't true, and they turn up expecting it.
+A: That's a big one. So what would you do about it?
+B: Only let it answer from facts the owner gave, and when it doesn't know, say so and take a message.
+A: Good. Now Jo.
+B: Jo fears extra work. Another thing to check. Half finished messages with no phone number.
+A: And maybe Jo wonders whether this thing is meant to replace them.
+B: Oh. I didn't think of that at all.
+A: It's a very human fear. If Jo feels threatened, Jo might not bother with the list. So be honest about what it does. It catches questions when Jo can't.
+B: And Lee?
+A: What would you fear, typing into a box on a website?
+B: That I'm shouting into nowhere. That no human will ever see it.
+A: So the chat tells Lee what happens next. Your details are saved for the salon to see. And don't promise a time you can't keep.
+B: Another fear, being stuck. I want a person and it keeps chirping at me.
+A: So there's always a plain way to reach a human, like the phone number. And it never pretends to be a person.
+B: If Lee asks, are you real?
+A: It says it's an automated assistant. Straight away, no dodging.
+B: And fear of giving your number to a random box.
+A: Fair fear. Only ask for what's needed. If you ever handle real people's details, that's a point to go over with a parent, because there can be rules about it.
+B: Same for the money side, I'm guessing. Priya paying.
+A: Yes. Payments, contracts and accounts are things you involve a parent in. Today is only about understanding who's who.
+B: Let's read the table back. Three rows, two columns. Priya, wants bookings, fears paying for nothing or wrong answers.
+A: Jo, wants a clean list, fears more work or being replaced.
+B: Lee, wants a quick answer, fears being ignored or trapped.
+A: Six boxes, and you already know more about your product than a feature list would tell you.
+B: But these are all made up fears. For made up people.
+A: Right, so they're guesses. Mark them. Later, when you hear from a real person, you'll know which box to change.
+B: Can we watch all three in one little story? So I can see them bump into each other.
+A: Sure. It's eight in the evening. Lee is on the salon's website, wondering if they can get a color appointment before Friday.
+B: Lee types the question.
+A: The chat answers what it knows. The salon does color, and here are the opening hours. It can't see the appointment book in our story, so it says so.
+B: And then it asks for a name and number.
+A: Just those, and what they're after. It says the salon will see the message, without promising a time.
+B: Next morning, Jo opens the list.
+A: And it says Lee, the number, color before Friday. Jo knows what to check before dialing.
+B: And Priya?
+A: Priya sees a booking that might have gone elsewhere. Might. And Priya didn't have to do anything at eight in the evening.
+B: So one short chat served all three wants.
+A: Now break it. What if the chat had guessed there was a free slot on Thursday?
+B: Lee turns up, Jo has to apologize, and Priya switches it off.
+A: One wrong guess, and all three fears come true at once. That's why the fear column earns its place.
+B: Common mistakes. I'd guess the first is designing only for whoever pays.
+A: It's a very tempting one. Priya says yes, so Priya's happiness is all that matters.
+B: And the opposite, designing only for the person typing.
+A: Then you get a charming chat that saves nothing useful. Jo opens the list and finds, someone would like a thing.
+B: Very helpful. Which thing?
+A: Nobody knows. Another mistake is giving everyone the same want. Writing, wants convenience, three times.
+B: I was about to do that.
+A: Convenience means something different to each. If two rows look identical, you haven't looked closely enough.
+B: And mistake three?
+A: Forgetting the fear column because it's uncomfortable. It's nicer to list wants. But the fears are usually where the no comes from.
+B: What about people who aren't in the three? Like Priya's friend who says, don't bother with robots.
+A: Worth a note. Lots of people can nudge a decision. But start with the three, or you'll be making a table of the whole town.
+B: One more. What about Lee smelling gas at home and typing into a heating company's chat?
+A: Then Lee's want and fear don't come into it. The chat tells them to leave and call nine one one or the gas company right now. No collecting details first.
+B: That goes in no matter who's paying.
+A: No matter what. Okay, check question. Why care about the caller if they don't pay? Think about it for a second.
+A: (pause)
+B: Because if callers hate it, the owner cancels.
+A: Lee never sends a single dollar, and can still decide whether Kroverly survives at that salon.
+B: Because Priya hears, your website thing was so irritating.
+A: Or worse, hears nothing, and Lee just goes elsewhere.
+B: So the caller has a vote without a wallet.
+A: That's a nice way to hold it. Here's the task. Fill in that table for one salon. Three rows, two columns.
+B: Columns being wants and fears, rows being user, payer and caller.
+A: Yes. Use an imagined salon. No need to contact anybody.
+B: And to start in two minutes?
+A: Draw two lines down and two across. Write the three names down the side. Fill in the easiest box first, probably what the customer wants.
+B: Then keep going until all six have something.
+A: One sentence each, in that person's voice. I want, and I'm worried that. It makes you think like them.
+B: I want my list to make sense. I'm worried I'll have to chase people.
+A: Jo, you're a natural. When you're done, circle the one fear that could sink the whole thing, and write it in the blue box with what you'd do about it.
+B: Four points. One, user, payer and caller can be different people.
+A: Two, give each a name, a want and a fear.
+B: Three, when wants clash, don't let one person win so hard that another leaves.
+A: Four, the caller doesn't pay, but still has a say.
+B: And spare a thought for the drum kit neighbor.
+A: Every day. Go fill your table, then finish the course in the app. Talk soon.

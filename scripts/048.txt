@@ -1,0 +1,119 @@
+A: Welcome to the Lock In podcast. The course today is, watch it while it runs. We're a pair of AI voices, and we'd like to talk about smoke alarms.
+B: Smoke alarms? I came here about my app.
+A: Same idea. You don't stand in the kitchen all night sniffing. You put something up that shouts when there's a problem.
+B: Ah. So the point is, don't make me watch.
+A: Exactly. Here's the line from the course. If a customer finds the problem first, you're already late. Let your system tell you.
+B: But if it's working today, why would it stop?
+A: Lots of quiet reasons. A password changes. A free plan hits its limit. A service you connect to has a bad afternoon. Somebody renames a column in a sheet.
+B: Somebody meaning me.
+A: Possibly meaning you. And the sneaky part is, nothing looks different. The chat still says hello. It just stops saving anything.
+B: That's horrible. It smiles and drops everything.
+A: So let's use one example. An imaginary bike repair shop, with a chat on its website like Kroverly. A rider types, my chain snapped, can you fix it this week? The chat answers and saves their number for the owner.
+B: And if the saving breaks, the rider waits for a call that never comes.
+A: And the owner thinks it's a slow week. Nobody knows.
+B: Okay. I'm worried now. What do I do?
+A: Three steps. Pick three things that must always work. Check them on a schedule. Send yourself one clear alert.
+B: Step one. Why only three? I've got way more than three things.
+A: Because if everything is important, you'll watch none of it well. Think of a nurse. They don't measure everything about you every minute. They check the vital signs.
+B: Pulse, breathing, that kind of thing.
+A: Right. So what are the vital signs of the bike shop chat?
+B: Let me guess. The page loads?
+A: That could count, but go further. What does the rider need?
+B: The chat has to open and answer.
+A: Good, that's one.
+B: Their number has to get saved.
+A: That's two. The most important one, probably.
+B: And the owner has to hear about it?
+A: That's three. Answer, save, tell the owner. If those three work, the shop isn't losing riders, even if a button is the wrong color.
+B: What about the colors, though?
+A: Fix them some day. Don't get woken up for them. Ask yourself, if this broke for a whole day, who gets hurt? If the answer is nobody, it isn't a vital sign.
+B: Step two. Check them on a schedule. Do I have to check by hand?
+A: You can at the very start, but people forget. Better to have n8n do it. You make a small separate workflow that runs on a timer.
+B: And what does it do?
+A: It acts like a pretend customer. It sends a test question to the chat, something like, are you open Saturday? Then it looks, did an answer come back?
+B: Like a secret shopper that's a robot.
+A: A very boring secret shopper. Then it does the same for saving. Send a test lead marked clearly as a test, and check that a new row showed up.
+B: Wait. Won't the shop owner get a message about a test lead every time?
+A: Great catch. That's why you mark it. Name it something like, health check. And set things up so anything with that mark doesn't bother the owner, but still goes down the same path as far as possible.
+B: And clean the test rows up.
+A: Yes, or keep them in their own place. You don't want a hundred fake riders mixed with real ones.
+B: How often should it check? Every second?
+A: Please don't. That can cost money or run into limits, and you don't need it. Think about how long you could be broken before it really matters.
+B: For a bike shop? A few hours, maybe.
+A: So every hour might be plenty. You can change it later. And look at your plan's limits, with a parent if there's any cost involved.
+B: Step three. One clear alert.
+A: When a check fails, you get one message, somewhere you'll really see it. A text, an email, a chat app. Pick the one you look at.
+B: I look at everything except email.
+A: Then not email. Now, what does the message say? This matters more than people think.
+B: Error. Something went wrong.
+A: That's the worst one. Wrong where? Since when? What do I do?
+B: Okay, you write it.
+A: Bike shop chat. Leads are not saving. First failed at three fifteen in the afternoon. Check the sheet connection in n8n.
+B: Oh, that's nice. I'd know what to do before I even opened the laptop.
+A: What broke, when, and where to look. Three parts.
+B: What happens if the thing that sends alerts is the thing that broke?
+A: Now you're thinking like a builder. If your n8n goes down, your checker goes down with it. Silence looks exactly like good news.
+B: So what do I do?
+A: One easy trick. Have it send you a short, all good, once a day. If that doesn't arrive, something's wrong. Later you can find an outside service that pings your system.
+B: And test the alert itself?
+A: Always. Break something on purpose, in a test copy. Point the save step at the wrong sheet and wait. If your phone stays quiet, your alarm has no battery.
+B: Can we walk the bike shop through a bad day? I want to hear it go off.
+A: Sure. It's a Tuesday. Somebody renames the phone column in the owner's sheet, to make it look tidier.
+B: That's such an innocent thing to do.
+A: Totally innocent. The chat still answers. The rider with the broken chain leaves a number.
+B: And the save fails.
+A: The save fails. Without a check, when would anyone find out?
+B: When the rider shows up angry. Or never.
+A: Now with the check. On the hour, the pretend customer sends a test lead. Then it looks for the new row.
+B: No row.
+A: No row. So your phone buzzes. Read it to me.
+B: Bike shop chat. Leads are not saving. First failed at three in the afternoon. Check the sheet connection.
+A: What do you do?
+B: Open the sheet, spot the new column name, change it back, and send another test.
+A: And then?
+B: Look for any real leads that got lost in between.
+A: Yes! That's the step people forget. The run history in n8n may still hold the rider's message, so you can pass it to the owner.
+B: So the rider still gets a call. They never even know.
+A: That's the win. And you only know where to look because the alert told you when it started.
+B: What if it fails once and then works? Some things just hiccup.
+A: Good doubt. You can have it try again after a few minutes, and only shout if it fails twice. That cuts out a lot of false alarms.
+B: And does it keep shouting every hour while it's broken?
+A: Better not. One message when it breaks, and one when it's working again. You don't need reminding while you're fixing it.
+B: The second one's nice. All clear.
+A: It also tells you whether your fix worked, without you guessing.
+B: What if I'm in class when it buzzes?
+A: Then the plan includes that. Maybe the alert also goes to Justin, and you agree who picks it up. Otherwise you both see it and both assume.
+B: I'd absolutely assume.
+A: And think about the answer check too. An answer coming back isn't enough if the answer is an error sentence. Look for something you expect, like the opening hours.
+B: So, did it answer, and did it answer properly.
+A: That's it. A smiling robot saying, something went wrong, shouldn't pass.
+B: Common mistakes.
+A: One. Watching too many things, so you get buried in messages.
+B: Two?
+A: Alerts for things you can't or won't do anything about. Someone typed a short message. So what?
+B: Three?
+A: Only checking that the page is up. The page can look lovely while every lead disappears.
+B: That's our smiling robot.
+A: Four. Setting it up and never testing it. And five, sending alerts to a place nobody reads.
+B: Can I admit something? I'd probably just open it every morning and look.
+A: That's better than nothing. But you'll skip a morning, and that'll be the morning. Let the machine do the remembering.
+B: Okay. Check question, please.
+A: What's wrong with fifty alerts a day?
+A: (pause)
+B: You stop reading them. And then the one that matters is sitting in the pile with all the others.
+A: Exactly. So only alert on things you'd act on. If you'd shrug, don't send it.
+B: It's like a car alarm that goes off every night. Nobody even looks out of the window.
+A: Perfect example. Now your task. Choose Kroverly's three vital signs, and write what the alert would say.
+B: Just write? No building?
+A: Writing first. You'll build it much faster once you know what you're building. And Kroverly hasn't launched, so you've got calm time to get it right.
+B: How do I start in two minutes?
+A: Open a note and finish this sentence three times. Kroverly is useless if it can't, and then the thing. Answer. Save. Tell the owner. Or whatever you find.
+B: And then an alert under each one.
+A: With the three parts. What broke, when, and where to look. Show Justin and ask, if you got this on your phone, would you know what to do?
+B: If Justin says, huh?
+A: Then rewrite it. A confusing alert at a bad moment is almost as bad as none.
+B: Four points?
+A: One, don't wait for a customer to report it. Two, pick three vital signs. Three, check them on a timer, and test that the alarm works. Four, one clear alert that you'll act on.
+B: I'm going to go put batteries in my smoke alarm too.
+A: Honestly, a good idea. Get someone at home to help. Then write your three signs, and finish the course in the app.
+B: Beep. That was my health check.

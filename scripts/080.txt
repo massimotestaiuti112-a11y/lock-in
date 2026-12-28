@@ -1,0 +1,123 @@
+A: Welcome to the Lock In podcast. Today's course is make a simple forecast. We're a pair of AI voices, and I predict this episode will be slightly longer than you expect.
+B: I predict it'll be slightly shorter.
+A: Great. We've each made a forecast, and at the end we can check who was wrong. That's the whole course, really.
+B: Wait, that's it? Guess, then check?
+A: Guess carefully, write it down, then check. A forecast is a careful guess you can check later. Being wrong is how it gets better.
+B: I don't love being wrong.
+A: Nobody does. But think about a weather forecast. It says rain, you get sun. Nobody throws the whole idea away. People compare, adjust, and guess again.
+B: Okay, but weather people have giant computers. I have a notebook and a feeling.
+A: The notebook's enough. The feeling we're going to break into pieces. Let's use an example. Picture an imaginary kid called Robin who wants to sell homemade dog biscuits at a weekend market.
+B: Are we doing dogs again?
+A: Dogs are good customers. So Robin, who we made up, needs to guess how many bags will sell.
+B: Robin says, lots.
+A: And how do you check lots?
+B: You can't. If Robin sells four, that might be lots. Depends on Robin's mood.
+A: Exactly. So step one. Write your guesses first. Actual numbers, before anything happens.
+B: Why before? I could just write it down after and see what happened.
+A: That's a diary, not a forecast. The point is to catch your own thinking. If you wait, your brain quietly changes the story. You'll say, I knew it'd be about six.
+B: I do say that. I always knew.
+A: Everybody always knew. Writing it first stops that. So Robin writes, first market day, ten bags.
+B: Where does ten come from? Did Robin just pull it out of the air?
+A: Good question, and here's the trick. Don't guess the big number. Guess the small pieces. How many people might walk past the table? Say two hundred.
+B: How many stop?
+A: Maybe twenty. And how many of those buy? Maybe half. There's your ten.
+B: So now if it goes wrong, Robin can see which piece was wrong.
+A: That's the good stuff. Maybe lots of people stopped, but nobody bought. That's a different problem from nobody stopping.
+B: One means fix the biscuits or the price. The other means fix the sign.
+A: Or move the table. Also write one line next to each guess saying why. Twenty stop, because dog owners like free sniffs.
+B: Free sniffs. A powerful business strategy.
+A: Step two. Do low, middle and high versions.
+B: Three guesses? That feels like cheating. One of them has to be right.
+A: Ha. It's not about winning. It's about being ready. Low is, things go slowly. Middle is, what you honestly expect. High is, things go really well but still believably.
+B: So high isn't, a famous person buys everything.
+A: No movie endings. For Robin, low is three bags, middle is ten, high is twenty.
+B: And what do you do with them?
+A: You ask a question of each one. If it's low, can Robin live with it? How many biscuits are wasted? If it's high, does Robin run out before lunch?
+B: Oh. So you plan for both. Don't bake five hundred, don't bake six.
+A: Right. And if the low version would be a disaster, change the plan now, while it's free to change.
+B: What about costs? Do those go in?
+A: They have to. Flour, bags, maybe a table fee. Those get paid before a single biscuit sells.
+B: So on day one, Robin's money goes down first.
+A: Yes. Sales aren't the same as money kept. Take the costs away and see what's left.
+B: And Robin's under age, probably.
+A: Then a parent's involved in anything with fees, sign-ups or taxes. That's their call, not a podcast's.
+A: Step three. Compare with real numbers each month.
+B: Or each market day, for Robin.
+A: Whatever rhythm fits. You put the guess and the real number side by side. Guess ten, real six.
+B: And then I feel bad for a while.
+A: For about four seconds. Then you ask why. Did fewer people walk past? Did they stop and leave?
+B: Say it rained.
+A: Then write rain. Don't delete the old guess. Keep it, add the real number next to it, and make a fresh guess for next time.
+B: Why keep the old one? It's embarrassing.
+A: Because after a few months you can see your habits. Maybe you always guess too high by about half. That's useful to know about yourself.
+B: So the mistakes are kind of data.
+A: They're the best data you'll get.
+B: What if the real number is higher than my guess? Then I did great and I can stop thinking.
+A: Still ask why. A lucky surprise you don't understand might not happen again.
+B: Fine. No celebrating without paperwork.
+A: A little celebrating. Then paperwork.
+B: Alright, bring it to me. Kroverly. Six months. How many customers?
+A: Here's where honesty comes in. Kroverly, the AI receptionist website chat you're building, hasn't launched. There are no customers. So the forecast starts at zero.
+B: Month one, zero. That's a sad little spreadsheet.
+A: It's a true spreadsheet. Month two might be zero too, because you and Justin are still building and testing.
+B: Can't I put one customer in month two, to cheer myself up?
+A: Only if you can explain how. What happens before anybody could possibly say yes?
+B: The chat has to work. It has to save people's details properly. We'd need to test it a lot. And a parent needs to be in on any accounts or agreements.
+A: So those are your early months. Instead of customers, forecast things you control. Test chats run. Bugs found and fixed. People who gave you feedback.
+B: Those can be low, middle and high too?
+A: Sure. Month one, low is five test chats, middle is twenty, high is fifty.
+B: And costs?
+A: Put a line for every tool that might cost money. Look up the current price yourself, don't trust your memory, and check with a parent before paying for anything.
+B: So for a few months, money in is zero and money out is something.
+A: Yes. That's normal for building. Seeing it early means no surprise later.
+B: And the later months?
+A: You can write a guess, clearly marked as a guess. In the low version, still zero. In the middle, maybe still zero, or one business willing to try it. High, maybe a couple. Those are imagined, not promises.
+B: Low version, still zero after six months. Ouch.
+A: But can you live with it? If the costs are tiny, you've spent little and learned a lot. That's a plan you can survive.
+B: That actually calms me down.
+A: Good. A forecast shouldn't be a wish. It should be a map with a few honest question marks on it.
+B: Can we practice one monthly check? Pretend it's the end of month one.
+A: Sure. Your middle guess was twenty test chats. What happened?
+B: Let's say I did eight. Invented eight.
+A: Invented eight is fine for practice. What's your next move?
+B: Feel terrible, then change the guess to eight so I look right.
+A: Put the eraser down. Write eight next to the twenty. Then one line about why.
+B: School got busy, and the chat broke for a week.
+A: Those are two different reasons. Busy time might keep happening, so month two's guess should be lower. A broken week might be a one-off, or it might not.
+B: So I ask which things will come back.
+A: Yes. That's how the next guess gets smarter instead of only gloomier. Maybe middle for month two is twelve.
+B: And if I smash it in month two and do thirty?
+A: Then twelve was too careful. Adjust up a bit, but don't leap to a hundred. Look at two or three months before you believe it's a trend.
+B: What about hours? Can I forecast my own time?
+A: That's one of the most useful ones. Guess how many hours a week you'll really have. Then look back.
+B: I'd guess fifteen.
+A: And with homework, sleep, and being a human?
+B: Five. Fine, five.
+A: Low, middle, high. Three, five, eight, for example. Build the plan on the middle and make sure the low one doesn't wreck it.
+B: Because the forecast for customers depends on the work getting done.
+A: Right, it's all connected. If hours come in low, testing slips, and the month where someone might try it slips too.
+B: So when one number moves, I check the ones after it.
+A: That's the whole skill. And it takes a few minutes a month.
+B: Where do I keep it so I actually look?
+A: Somewhere you already open. And pick a date, like the last Sunday of the month. Guess, compare, write why, guess again.
+B: What do people get wrong?
+A: Only making the high version, so anything less feels like failure. Or drawing a line that shoots upward because it looks nice. Zero, one, five, forty. Ask what would actually cause the jump.
+B: Let me guess another. Making it once and never opening it again, after spending a whole weekend and twelve colors on it.
+A: Exactly that. The checking is where the learning is, and three columns is plenty.
+A: Check question time. Why include months of zero? Think it over.
+A: (pause)
+B: Because it's honest. We're still building, so costs come before money. Hiding the zeros would just fool me.
+A: Exactly. And if you showed that forecast to someone, say a parent, the zeros tell them you understand where you really are.
+B: Which is more impressive than a rocket line.
+A: Much. So here's your task. Make a six-month Kroverly forecast that starts with zero customers.
+B: Two-minute start?
+A: Grab paper or open a blank sheet. Write months one to six down the side. Across the top, low, middle and high.
+B: Then put zeros in month one.
+A: All three of them. Easiest numbers you'll ever write. Then fill in customers, then test chats, then costs.
+B: And a why next to each.
+A: A short one. And set a reminder for the end of the month to write in what really happened.
+B: Four things to keep. Write guesses before. Make low, middle and high. Check against real numbers every month. And zeros are allowed.
+A: Zeros are welcome. By the way, our own forecast. How long did this run?
+B: I'm writing rain next to mine.
+A: Very professional. Now head into the app and finish the course, then start that sheet.
+B: Go make a careful guess.

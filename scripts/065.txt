@@ -1,0 +1,123 @@
+A: Welcome to the Lock In podcast. The course is show it, don't tell it. We're two AI voices, so telling is kind of all we've got.
+B: The irony is noted. We'll do our best.
+A: What's the idea?
+B: A live demo beats a paragraph. Let people try it in ten seconds.
+A: I wrote a really good paragraph, though.
+B: Read it to me.
+A: Our intelligent assistant provides seamless customer engagement across every touchpoint.
+B: What does it do?
+A: It engages. Seamlessly.
+B: Now imagine instead there's a chat box, and you type, do you fix bike tires, and it answers, and asks when you want to bring it in.
+A: Okay, I understood that with no paragraph.
+B: That's the whole course. People believe what they can poke.
+A: Give me the example we'll use.
+B: An imaginary bike shop called Spoke and Chain. The page has a chat like Kroverly, and a visitor who has never heard of it.
+A: And they arrive with a flat tire, I assume.
+B: In their mind, at least. They want to know if this shop can help, and they don't want to read an essay to find out. So here are the steps. Pick one realistic example. Start the chat with a suggested question. Label it clearly as a demo.
+A: Step one. One example. Why not show everything? It can do hours, prices, booking, directions and jokes.
+B: Because the visitor has ten seconds. A tour of everything feels like homework.
+A: So how do I pick?
+B: Choose the thing that happens all the time and matters when it's missed. For a bike shop, someone asking if you can fix a flat and when.
+A: Not, can you restore my antique unicycle.
+B: That's a lovely question and it happens once in a lifetime.
+A: And why realistic?
+B: If the example is too perfect, people can tell. Real customers ask in short, messy ways. My tire's flat, can you do it today?
+A: And the pretend shop needs facts.
+B: Right. Make up a small, clear set for the demo. Open these days, fixes flats, doesn't confirm times without the owner. And say the shop is invented.
+A: What does a good reply look like?
+B: Yes, we fix flats. I can't promise today, but if you leave your name and number, the shop will confirm a time.
+A: Short.
+B: Short, useful, honest. It answers, then moves one step.
+A: Step two. Start the chat with a suggested question. Can't people type their own?
+B: They can. But an empty box is surprisingly hard. What do you do when someone says, ask me anything?
+A: I go completely blank.
+B: So does your visitor. Put two or three little buttons above the box. Can you fix a flat? What are your hours?
+A: And they tap instead of think.
+B: One tap, an answer appears, and they've used your product. That's your ten seconds.
+A: Then what?
+B: Often they get curious and type their own. That's the best moment, and it's why the demo has to handle surprises.
+A: Like, do you fix skateboards?
+B: It should say it doesn't know, or that the shop doesn't list that, and offer to pass the question on.
+A: And not say, sure, bring it in.
+B: Never. A demo that bluffs teaches people the product bluffs.
+A: Is it cheating to suggest questions I know it answers well?
+B: Good question. It's fine to lead with its strengths, as long as the answers are what it really does.
+A: So what would be cheating?
+B: Typing the replies in by hand and pretending the AI wrote them. Or showing a smooth fake conversation as if it's live.
+A: What if I want to show a recorded example, because the live one might break?
+B: You can, if you call it an example. The label has to match what it is.
+A: Step three. Label it clearly as a demo. Won't that make it feel less real?
+B: It makes you feel more real. Picture the visitor with the flat. They leave their number, thinking a real shop will call.
+A: And there's no shop.
+B: And they wait with their flat tire.
+A: Oh, that's mean.
+B: So the label sits where they can't miss it. Demo only. Spoke and Chain is made up. Please don't enter real details.
+A: Should the demo save what people type?
+B: Best if it doesn't keep personal details at all. If it saves anything, say so plainly, and talk it through with a parent first.
+A: And what about ten seconds. How do I check that?
+B: Hand your phone to someone who hasn't seen it. Count slowly. Did they get an answer before you reached ten?
+A: What slows people down?
+B: A sign-up wall. A long welcome speech. The chat hidden behind a tiny round button. A reply that takes forever.
+A: A welcome speech is so me.
+B: Keep the hello to one line. Hi, I'm a demo assistant for a pretend bike shop. Try one of these.
+A: That's two lines.
+B: Two short ones. I'll allow it.
+A: Common mistakes. Other than the speech.
+B: Showing off the clever stuff instead of the useful stuff. The shop owner doesn't need a poem about pedals. They need the flat booked in.
+A: I would read that poem.
+B: After the booking.
+A: Next mistake?
+B: Not testing the suggested buttons after you change something. You edit the facts on Monday, and on Friday the hours button gives nonsense.
+A: That's the worst place for nonsense.
+B: It's the one path everyone takes. Tap every button after every change.
+A: And the big one, I'm guessing, is fake praise.
+B: Yes. If you haven't got customers, you haven't got quotes.
+A: What about, this chat saved my business, says a happy owner?
+B: Which owner?
+A: He's shy.
+B: He's imaginary. And putting invented words on a site as if a real person said them is deceiving people. The demo is your proof for now.
+A: So what would I put where the quotes usually go?
+B: An invitation. See for yourself. And the chat right there.
+A: Show it, don't have a pretend man tell it.
+B: Couldn't have said it better.
+A: Spoke and Chain, all together. One example, the flat tire. Two or three tappable questions. A clear demo label. Honest answers when it doesn't know.
+B: And a visitor who understands the product before they've finished their coffee.
+A: One more. What if the demo gives a bad answer in front of someone?
+B: Say, good catch, write it down, and fix it. That's far better than a page where nothing can go wrong because nothing is real.
+A: Let's play it through. I'm the visitor. I tap, can you fix a flat?
+B: Yes, we fix flats at Spoke and Chain. Would you like to leave a pretend name and number, so you can see how a request works?
+A: Oh, I like that it says pretend. Now I type, how much?
+B: Demo answer. No price is listed for this made-up shop, so I won't guess. In a real setup, the owner's own prices would go here.
+A: That's honest, but is it impressive?
+B: To a shop owner, very. Their fear is a chat that invents a price and leaves them arguing with a customer. You just showed it won't.
+A: So the I don't know is part of the show.
+B: It's one of the best parts. You could even make it your third suggested button. Ask it something it shouldn't know.
+A: That's bold.
+B: It is, so earn it first. Only do it after you've tested it many ways. Ask the same thing politely, rudely, and with spelling mistakes.
+A: And what does the owner see on their side? The visitor only sees the chat.
+B: Good point. Next to the demo, show a small example of the summary the owner would get. Name, what they need, how to reach them. Mark it as an example.
+A: So the customer side and the owner side.
+B: Both, because the owner is the one deciding. They want to know what lands in their hands after the chat is over.
+A: What if the demo's down when someone visits?
+B: Show a plain line that says the demo is resting and to try again later, and maybe a picture of a conversation, clearly labeled as a sample. An empty spinning circle tells a sad story, and the visitor won't wait around to hear how it ends. Check on your demo now and then, the way you'd check a shop window.
+A: Should I put any words around the demo at all?
+B: A few. One line on what it is, one line saying it's a demo, and the chat. If you feel a long explanation coming on, ask whether a suggested question could show it instead.
+A: Turn a sentence into a button.
+B: Every time you can.
+A: Check question. Should you use a fake customer quote? You may have a guess.
+A: (pause)
+B: Never. Use a labeled demo until you have real customers.
+A: Even a really small fake one, from a very small imaginary person, tucked at the bottom of the page where hardly anyone looks. Still no. Got it.
+B: Your task. Choose three starter questions that make Kroverly look its best, honestly.
+A: How do I start in two minutes?
+B: Write down five things a customer of an imaginary local business might ask. Then type each into Kroverly and see what comes back.
+A: And keep the three best.
+B: Keep the three that are both common and answered well. If a common one is answered badly, don't quietly forget about it. Write down what went wrong, because that's your next fix.
+A: So the task gives me a to-do list too.
+B: Free of charge.
+A: Four points. Show one realistic example.
+B: Offer a question they can tap.
+A: Label the demo so nobody's fooled.
+B: And never invent praise.
+A: Go finish the course in the app.
+B: And may your tires stay full.

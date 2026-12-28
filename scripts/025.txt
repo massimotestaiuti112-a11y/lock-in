@@ -1,0 +1,118 @@
+A: Welcome to the Lock In podcast. We're a pair of AI voices, and today's course is, use branches well. If you pictured a tree, you're only slightly wrong.
+B: I pictured a squirrel.
+A: The squirrel can stay. Here's the idea. A branch is a fork in your automation. If this is true, go left. If it's not, go right.
+B: So like, if it's raining, take the umbrella, otherwise don't.
+A: Exactly that. And your automation does it on its own, over and over, for every message that comes in.
+B: That sounds great. So I should add lots of them, right? Make it really smart.
+A: That's the trap. One fork is clear. Three is fine. Fifteen forks inside each other, and nobody can follow it, including you.
+B: I'd follow it. I made it.
+A: You'd follow it today. Come back in a month and you'd be tracing lines with your finger, muttering.
+B: Fair. Give me an example I can hold on to.
+A: Let's imagine a dog grooming shop. It's made up. A customer uses the chat on its website and asks for a bath for their dog. Somewhere in the workflow, there's a fork.
+B: What's the fork about?
+A: Whether this is a booking request the owner should see soon, or just a general question.
+B: And in n8n, that's the If box?
+A: The If box handles a two way split. There's also a Switch box when you need several roads. Same idea either way.
+B: Okay. So what are the three steps?
+A: Write the question the fork answers. Handle yes and no. Always add an anything else path.
+B: Step one sounds too easy. Write a question? I already know what I mean.
+A: Then it should take ten seconds. But try it. What's the question for our dog shop?
+B: Um. Is it important?
+A: Important to who? Important how? Could two people look at the same message and disagree?
+B: Probably. Somebody asks what your hours are. Is that important? They seemed to think so.
+A: Right. So make it sharper. A good question for a fork has an answer you can check.
+B: Does this person want to book an appointment?
+A: Much better. And how would the workflow know?
+B: Maybe the chat fills in a field, like, wants booking, yes or no.
+A: Nice. Now the fork just reads that field. And you write the question as the name of the box. Wants a booking, question mark.
+B: So later I can see what it's asking without opening it.
+A: Yes. The picture starts reading like a sentence. Message arrives, wants a booking, yes, save it and tell the owner.
+B: Step two, handle yes and no. Surely I'd never forget one of those. There are only two.
+A: People forget the no all the time. They're excited about the yes. Booking comes in, save it, send the alert, celebrate. And the no path just stops.
+B: Stops and does what?
+A: Nothing. The customer asked whether you groom cats, and the workflow shrugged and wandered off.
+B: Oh, that's cold.
+A: So for every fork, say both out loud. If yes, we save the request and tell the owner. If no, we answer the question, and offer to take a message.
+B: What if for no I really do want nothing to happen?
+A: That's allowed, as long as you choose it. Put a note there saying, nothing to do, on purpose. Then future you doesn't wonder if it's broken.
+B: A sign on an empty shelf.
+A: Exactly. Step three is my favorite. Always add an anything else path.
+B: But yes and no covers everything. That's what they are!
+A: In a tidy world. Real data is messy. What if that wants booking field is empty?
+B: Why would it be empty?
+A: The customer closed the chat halfway. Or the AI wasn't sure. Or it wrote maybe. Or it wrote yes with a capital letter and your fork was looking for a small one.
+B: That last one is so sneaky.
+A: It really is. And here's the problem. Depending on how you set the fork up, all those odd cases can slide into no, or simply go nowhere.
+B: So our dog owner who half finished a booking gets treated like they asked about cats.
+A: Or vanishes. And nobody finds out, because nothing turned red. There's no error. It just quietly didn't happen.
+B: Okay, so what goes on the anything else path?
+A: Something safe and loud. Save the message somewhere and flag it for a person to look at. Don't guess.
+B: How do I build that with an If box? It only has two exits.
+A: Make the question very strict. Is the value exactly yes? Then check, is it exactly no? Whatever's left over is your anything else. Or use a Switch box with a fallback route.
+B: So yes, no, and huh.
+A: Yes, no, and huh. Label it that way if it makes you smile.
+B: Let me try the whole dog shop. Question, does this person want a booking? Yes, save it, alert the owner. No, answer and offer a message. Huh, save it and flag it.
+A: Perfect. And you can draw that on a napkin. If it doesn't fit on a napkin, that's a clue.
+B: A clue of what?
+A: That you've got too many forks in one place. Which brings us to mistakes.
+B: Let me guess the first. A forest of forks.
+A: Forks inside forks inside forks. If you're three deep, pause. Can you ask one better question at the start and use a Switch with a few clear roads?
+B: Like, is this a booking, a question, or a complaint?
+A: That's it. One box, three labeled roads, plus the leftover. So much easier to read.
+B: What else goes wrong?
+A: Doing the same thing on both sides. You copy the alert onto the yes path and the no path. Later you change one and forget the other.
+B: So bring the roads back together and do it once.
+A: Where it makes sense, yes. Another one, only testing the happy road. You send a perfect booking, it works, you close the laptop.
+B: Guilty. Hypothetically.
+A: Test every road. Send a yes, send a no, and send nonsense. Three test messages, maybe five minutes.
+B: What kind of nonsense?
+A: Leave the field empty. Type banana. Type yes please. And use fake customers, so no pretend dog ends up mixed with anything real later.
+B: Banana the poodle. I'm attached already.
+A: One more mistake. Using a fork to handle emergencies as an afterthought. If somebody says something about danger or someone being hurt, that check goes first, before any booking question.
+B: Because safety beats saving the lead.
+A: Every time.
+B: Can we go back to that messy data for a minute? I want to see more of it, so I know what I'm up against.
+A: Gladly. Our dog shop again. The field says wants booking. What could show up in there?
+B: Yes. No.
+A: Yes with a space after it. Capital Y. The word sure. A blank. Or the field isn't there at all.
+B: Is blank different from not there?
+A: It can be. One is an empty box on the form. The other is a form with no box. Your workflow may treat them differently, so try both.
+B: How do I stop the capital letter thing?
+A: Tidy before the fork. Trim the spaces, make it all small letters, then ask your question.
+B: Clean your paws before you come in.
+A: Very on theme. And better still, have the step before the fork only allow a few answers. Tell the AI, reply with yes, no or unsure.
+B: Then it'll never say anything else.
+A: It usually will obey. Usually isn't always. That's why the leftover road stays, even when you're confident.
+B: So unsure has a home too.
+A: Yes. If the AI is unsure, that's useful information. The chat can simply ask, would you like to book a visit?
+B: Oh, so the odd road doesn't have to end with a human. It can ask again.
+A: It can ask once. Don't make somebody go round and round. If it's still unclear after that, save it and flag it.
+B: What's in the flag?
+A: The message itself, the time, and why it landed there. Something like, could not tell if this is a booking.
+B: So whoever reads it doesn't need to play detective.
+A: And if the same kind of message keeps landing there, that's a clue your question needs work.
+B: Like if ten people ask about nail trims and the fork has no idea.
+A: Then nail trims might deserve their own road. You add it because real messages asked for it, not because it seemed clever.
+B: Does the order of forks matter? Say a message is a complaint and a booking.
+A: It matters a lot. Imagine someone writes, last bath left my dog itchy, can I book a check. If the booking fork comes first, the worry gets filed as an ordinary appointment.
+B: And the owner doesn't find out until the dog's on the table.
+A: So put the most serious question first. Danger, then complaints, then bookings, then everything else.
+B: Like a triage line.
+A: A very small, very fluffy one. Alright, check question. Why add an anything else path? Have a think.
+A: (pause)
+B: Because real data is messy. Without that path, the odd cases vanish quietly.
+A: Quietly is the important word. A loud failure annoys you today. A quiet one can go on for weeks.
+B: What's the task?
+A: Find a branch in Kroverly and check what happens when the value is empty.
+B: And the two minute start?
+A: Open a workflow and find one If or Switch box. Click it and read what it checks. Then ask yourself, out loud, what if that's blank?
+B: And if I'm not sure what happens?
+A: Then you test it. Work in a copy of the workflow, feed it an empty value, and watch which road lights up.
+B: And if it goes somewhere weird?
+A: Then you found a real bug before any customer exists to find it. That's a great day. Add the leftover path and run it again.
+B: What if there's no branch at all?
+A: Then ask if there should be one. But don't add one just to have something to fix.
+B: Recap time. One, a branch is a fork, so write its question in plain words. Two, say what happens on yes and on no.
+A: Three, give the odd cases their own road, and make it tell a person. Four, keep the forks few, so it still fits on a napkin.
+B: With a squirrel drawn in the corner.
+A: Obviously. Massi, go send your workflow an empty value, then finish the course in the app. Talk soon.

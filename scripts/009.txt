@@ -1,0 +1,122 @@
+A: Welcome to the Lock In podcast. Today's course is write a customer profile. We're both AI voices, and we're about to invent a human being.
+B: That's a big day for us. Usually we just talk about them.
+A: It is. But first, who is Kroverly for?
+B: Easy. Anyone with a business.
+A: A florist?
+B: Sure.
+A: A dentist with a team of thirty? A man who fixes fences on weekends? A bowling alley?
+B: Yes, yes and, I guess, yes?
+A: And what should the chat say first?
+B: Hello, how can we help with your... flowers, teeth, fences or bowling.
+A: That's what building for anyone sounds like.
+B: It's a bit mushy.
+A: A one page profile stops that. You pick one person, and every choice gets checked against them.
+B: But won't I be ignoring everybody else? That feels like leaving doors shut on purpose, and I'm a beginner who'd like all the doors.
+A: For now you're aiming. Other people can still find it useful. A bike shop could use something built for a repair person. But if you try to please everyone at once, you can't say no to anything, and you never finish. Saying who it's for is how you decide what to build first.
+B: Alright. What goes on the page?
+A: Three steps. One, give them a job, a business size and a town. Two, write their goal, their worry and a typical day. Three, write what would make them say no.
+B: Step one. Can I pick a bowling alley?
+A: You can, but let's pick something where a missed message could matter. How about a heating repair business?
+B: Fine. Job, owner and technician.
+A: Good, both. They fix things and run the place. Size?
+B: Two people. Them and a helper.
+A: Town?
+B: I know a nice one.
+A: Invent it. Nothing from real life that could point to anyone, including you. Let's say a small town called Maple Fork.
+B: Maple Fork has one traffic light and very cold winters.
+A: See, that already matters. Cold winters mean some messages are urgent. Give our owner a name.
+B: Frank.
+A: Frank of Maple Fork. He's entirely made up, and he goes at the top of the page labeled as a guess.
+B: Why bother with a name? Couldn't he be customer type A?
+A: Would you feel bad wasting customer type A's evening?
+B: Not really.
+A: Would you feel bad wasting Frank's?
+B: A bit. Sorry, Frank.
+A: That's why. A name makes you picture someone standing there, with cold hands and a short temper, and then you write for him differently. You stop saying please complete the following fields, and start saying what's wrong with your heat. Step two, his goal, worry and typical day.
+B: Goal, grow the business and embrace digital transformation.
+A: Has Frank ever said those words?
+B: Frank would leave the room.
+A: Try again, in Frank's words.
+B: I want enough work through the winter and I want to be home for dinner.
+A: That's a person. Now his worry.
+B: That someone with no heat tries to reach him, gets nothing, and calls another company.
+A: Good. Any second worry?
+B: That he looks unprofessional, because he replies so late.
+A: Now the typical day. Keep it short.
+B: Coffee at six. Two or three jobs. Hands busy most of the day. Lunch in the truck. Messages after dinner, when he's tired.
+A: Five lines, and I can already see where a website chat might help and where it can't.
+B: Where can't it?
+A: It can't fix a furnace. It can't pick up his phone. It can answer a visitor's simple questions and save their details for him to see. So picture the evening. Someone visits his site at seven, asks whether he works on their kind of heater, gets an honest answer and leaves a number. Frank sees it after dinner.
+B: So the profile even keeps my promises honest.
+A: It helps. Step three, what would make him say no.
+B: This one feels like planning to lose.
+A: It's planning not to be surprised. What makes Frank close the door?
+B: If it takes a whole evening to set up.
+A: Yes. His evenings are dinner and messages. What else?
+B: If it makes up an answer. Tells someone he services their kind of boiler when he doesn't. Then he drives across town in the snow, looks at it and has to say, sorry, I can't touch this one.
+A: Huge. Then he has to apologize for something a computer said.
+B: If he has to learn a complicated screen.
+A: And?
+B: If the cost doesn't feel worth it for a two person shop.
+A: Good. And if money ever really comes into it, that's a conversation with a parent in the room. For the profile, just note that cost can be a no.
+B: There's one more. If it's pushy with his customers. Asking ten questions before helping.
+A: Great one. He cares how people in Maple Fork see him. It's a small town, he'll hear about it.
+B: Let me read the whole page back.
+A: Please.
+B: Frank. Heating repair owner and technician. Two people. Maple Fork. Goal, steady winter work and home for dinner. Worry, losing a cold customer to someone else. Day, on jobs with busy hands, messages at night. Says no to long setup, made up answers, confusing screens, poor value or pestering customers.
+A: That's lovely, and it's well under a hundred and fifty words. Which is the limit for your task.
+B: Why a limit? I could write Frank's whole childhood.
+A: Would his childhood change what you build?
+B: Only if he was once trapped by a chatbot.
+A: If a detail doesn't change a decision, it's decoration. Short means you'll actually reread it.
+B: Speaking of which, how do I use it? It sits in a folder looking nice.
+A: Before adding a feature, ask, would Frank care? If not, skip it.
+B: Test me.
+A: A feature where the chat tells jokes.
+B: Frank wouldn't care. His customer's cold.
+A: Skip. A feature that marks a message as urgent, no heat tonight.
+B: Frank cares a lot. That's the worry on the page. A cold house shouldn't be sitting in the same pile as someone asking about a spring checkup. Though I'd have to test that it spots them, including when people type in a panic with spelling all over the place.
+A: Keep. A dashboard with colorful charts of visitor moods.
+B: But I really want to build that.
+A: Would Frank care?
+B: Frank is asleep.
+A: Skip it. That's the profile doing its job, saying no so you don't have to feel like the bad guy.
+B: And a gas smell warning?
+A: That one you don't put to a vote. If someone mentions smelling gas, the chat says leave and call nine one one or the gas company. Safety goes in whether Frank thought of it or not.
+B: Good, some things aren't Frank's decision.
+A: Now mistakes. We've met the first one, which is mushy words. Busy professional who values efficiency.
+B: That's everyone on earth.
+A: Right. If it fits a dentist, a fence fixer and a bowling alley equally, rewrite it.
+B: Second mistake?
+A: Inventing a perfect fan. Frank loves technology, has lots of free time and can't wait to try new tools.
+B: That Frank would buy anything.
+A: And teach you nothing. A useful Frank is a bit skeptical and quite tired.
+B: Third?
+A: Treating the guess as truth. After a while, you forget you made him up, and you say, Frank hates email, as if you heard it.
+B: So I label guesses.
+A: And change them when you learn something. Maybe one day someone who does this work says, we don't check messages at night, we have a partner who does. Then the page changes.
+B: Fourth mistake, can I guess? Writing five profiles at once.
+A: Yes. Five profiles brings you right back to anyone.
+B: But what if I later want salons?
+A: Then make a second page later, on purpose, and notice how different it is. Just don't blend them into one person who does hair and repairs boilers.
+B: I'd watch that show.
+A: So would I. I wouldn't build for it. Check question. You've written the profile. How do you use it? Take a moment.
+A: (pause)
+B: Before adding a feature, ask if this person would care. If not, skip it.
+A: And it works for words too. Reading your welcome message, would Frank's customer understand it, standing in a cold kitchen with a phone in one hand? Would Frank be happy to have it on his site, where his neighbors can see it? If the message says something like, how may we assist with your inquiry today, Frank winces.
+B: So it's a filter, not a poster.
+A: Well said. Your task is this. Write the profile of your first perfect customer in under a hundred and fifty words.
+B: Perfect meaning flawless?
+A: Meaning the best fit. The person Kroverly could help most. They can still be grumpy.
+B: Two minute start?
+A: Write four lines. A made up name, a job, a business size and a made up town. You've done step one before the kettle boils.
+B: Then goal, worry, day, and the reasons for no.
+A: Show Justin, too. Ask, which line would you argue with? That's where you'll learn something.
+B: And no phoning a real Frank.
+A: No contacting anyone for this. Kroverly isn't launched, and the page is for your own decisions. Paste it in the blue box when you're done.
+B: Four points. One, building for anyone means building mush.
+A: Two, job, size, town, goal, worry, day and the no.
+B: Three, use their words, not business words.
+A: Four, ask if this person would care before you build it.
+B: Goodbye, Frank. Get home for dinner.
+A: He'll try. Write your one page, read it once out loud to check it sounds like a person, then finish the course in the app. See you next time.

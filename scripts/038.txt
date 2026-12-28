@@ -1,0 +1,107 @@
+A: Welcome to the Lock In podcast. This one is called, give it memory. What was I saying?
+B: We're two AI voices, and one of us is already doing the bit.
+A: I couldn't resist. But honestly, you know that feeling when you give somebody your name, and a minute later they ask for it again?
+B: You feel like you were talking to a wall.
+A: A polite wall.
+B: A polite wall with a form. And that's the idea here. Asking for someone's name twice feels broken. Memory means the assistant uses what was already said.
+A: Give me one we can carry through the whole episode.
+B: Let's invent a hair salon. Totally imaginary. A customer named Sam opens the chat and says, hi, I'm Sam, do you do curly hair?
+A: And the assistant says yes, we do.
+B: Then Sam says, great, can I come Saturday? And it says, sure! What's your name?
+A: Sam is staring at the screen.
+B: Sam said it twelve seconds ago. It's right there, above the question. So Sam starts to wonder what else it missed. Did it catch the curly hair? Did it catch Saturday?
+A: One little repeat makes you doubt everything.
+B: It really does. Now, the good version. Sure, Sam. Saturday for curly hair. Morning or afternoon?
+A: That's so much better, and it's barely any different.
+B: It used the name, the hair and the day. It proved it was listening without saying, I am listening.
+A: Here's my beginner question. Doesn't the AI just remember? I type to chat tools all day and they keep up.
+B: Good question, and it's a bit surprising. The model itself usually starts fresh every time it's called. It feels like it remembers because the app sends the earlier messages along again with each new one.
+A: Wait. So every reply, it reads the whole chat from the top?
+B: In a typical setup, yes, whatever you send it. If you only send the latest message, it gets only the latest message. That's a very common beginner surprise in an automation.
+A: So in n8n, if I forget that part, Sam gets asked their name forever.
+B: Forever Sam. You need something that keeps the conversation for that visitor and hands it back each time. And each visitor needs their own, with its own label, so chats don't mix.
+A: Oh, that would be awful. Sam hears about somebody else's appointment.
+B: That's the worst kind of memory, the kind that belongs to someone else. So test it. Open two chats at once, give each a different name, and ask both, what's my name?
+A: I'm writing that down. Okay, three steps. Decide what to remember in one chat. Decide what to save after it ends. Delete what you don't need.
+B: Think of them as three boxes. Right now, later, and gone.
+A: Step one, right now. What should it remember during one chat?
+B: Mostly the things that would be annoying to repeat. The name. What they want. Choices they've made. Things they've already ruled out.
+A: Like, I can't do mornings.
+B: Perfect example. If Sam says no mornings, and two messages later it offers nine o'clock, that's worse than forgetting a name.
+A: Because now it's not listening to the actual problem.
+B: Right. And changes matter. Sam says Saturday, then says, actually, make it Friday. Memory has to use the newest one.
+A: What if the chat gets really long?
+B: Some setups only keep the last several messages, to keep things quick. That's fine until the important fact was in message one and falls off the end. So test a long chat. Or have the workflow pull out the key facts and keep them in a short list.
+A: A sticky note on the side. Name, Sam. Curly hair. No mornings.
+B: Just like that.
+A: Let me try being Sam, and you tell me what goes on the sticky note.
+B: Go ahead.
+A: Hi, I'm Sam. I've got curly hair. Can I come in Saturday?
+B: Note says, Sam, curly hair, Saturday.
+A: Hmm, actually my cousin's coming too, and they want a trim.
+B: Now it's two people. Sam on Saturday, plus a cousin for a trim. Don't let the trim land on Sam.
+A: And make it Friday. Just me. The cousin bailed.
+B: Friday, one person, curly hair. The cousin comes off the note entirely.
+A: So the note isn't a diary of everything said. It's the current truth.
+B: The current truth. I really like that. When things change, you replace, you don't pile up.
+A: Step two, what to save after it ends.
+B: Different question entirely. The chat's over. What does the salon owner need tomorrow?
+A: Sam's name, how to reach them, what they want, and when.
+B: And that's probably it. Does the owner need every word? Does the owner need that Sam mentioned being nervous about a wedding?
+A: Maybe that helps the stylist?
+B: Maybe. So ask, who will use this, and for what? If there's a real use, save it. If it's just because you can, don't.
+A: There's something uncomfortable about a chat box remembering me that I didn't expect to.
+B: That's worth listening to. So be open about it. Say something like, I'll pass your details to the salon so they can confirm. Then nobody's surprised.
+A: And should it recognize Sam next month? Welcome back, Sam!
+B: It sounds friendly, but slow down. How does it know it's Sam? If it's just the same computer, it might be Sam's roommate.
+A: And the roommate learns that Sam booked a secret haircut.
+B: The secret haircut is out. So don't show old details to someone you can't be sure of. For a first version, keeping memory to one chat is perfectly good.
+A: Let me picture the owner reading it. What does a good saved message look like?
+B: Something they can act on in ten seconds. Sam, curly hair appointment, Friday afternoon, wants a call back, and the number.
+A: Not the whole chat with all the hellos.
+B: A short summary on top is what helps. And check the summary against the chat while you're testing, because a summary can drop the one thing that mattered.
+A: Like Friday quietly turning back into Saturday.
+B: Exactly the sort of thing. If those two disagree, you want to find out now, with pretend Sam.
+A: Step three, delete what you don't need. My instinct is to keep everything, in case.
+B: In case of what?
+A: In case... it's useful someday.
+B: Here's the other side. Everything you keep is something you have to protect. If it leaks, it hurts a real person. If you never had it, or you deleted it, it can't leak.
+A: So old data isn't a treasure chest, it's more like a fridge. Stuff in there goes bad.
+B: That's better than anything I had. So decide on purpose. Test chats, clear them out. Finished requests, the owner decides how long they're kept. And if somebody asks to be forgotten, there should be a way to do it.
+A: Are there rules about this?
+B: There can be, about personal details, and they depend on where the business and the customer are. That's one to check with a parent before anything real goes live. We're not going to guess.
+A: Fine by me. What are the common mistakes?
+B: Mistake one, no memory at all, because it worked in a one-message test. You sent one message, it answered, you celebrated.
+A: And never sent a second one.
+B: Mistake two, mixing visitors. Mistake three, remembering the old answer after the customer changed it.
+A: Friday, not Saturday.
+B: Mistake four, saving passwords or card numbers because somebody typed them into the chat. If that happens, you don't want it stored. Ask them not to send that kind of thing.
+A: And mistake five might be making it up. It says, as you mentioned, you love short cuts, and I never said that.
+B: That happens. So in the instructions, tell it to use only what the customer actually said, and when it isn't sure, to ask.
+A: Asking twice is annoying, but inventing is worse.
+B: Much worse. A quick check is fine. Just to confirm, Friday afternoon? That isn't forgetting, that's being careful.
+A: Let me check I've got the three boxes. Sam's curly hair, during the chat?
+B: Right now box.
+A: Sam's number and Friday afternoon, so the salon can call?
+B: Later box.
+A: Sam's story about the wedding nerves, once the chat's done and nobody needs it?
+B: Gone box. And if you can't decide which box something belongs in, ask what would go wrong without it. If the answer is nothing, you've decided.
+A: Check question. Should it remember everything forever? What do you think?
+A: (pause)
+B: No. Keep only what helps, and only for as long as it's needed.
+A: Short answer, big deal.
+B: Two questions hiding in it. Does this help somebody? And for how long?
+A: And the task. Test Kroverly. Give your name, refresh the page, and see if it still knows it.
+B: And there's no single right result here. If it forgets after a refresh, is that what you wanted? If it remembers, is that what you wanted? Could someone else at that computer see it?
+A: So I decide what should happen first, then look.
+B: That's the grown-up order. Guess, then test. Use a made-up name, too.
+A: How do I start in two minutes?
+B: Write one line. After a refresh, I expect it to remember, or to forget. Then open the chat, say, my name is Sam, ask one question, and refresh. That's the whole start.
+A: Then ask, what's my name?
+B: And write what happened. If you've got a couple more minutes, try the two-chats-at-once test.
+A: Four points to hang on to. One, don't make people repeat themselves. Two, the model only knows what you send it.
+B: Three, save only what someone will really use. Four, delete the rest, because you can't leak what you don't keep.
+A: Finish the course in the app, and go see whether your own receptionist remembers you.
+B: And if it doesn't, don't take it personally.
+A: Take what personally? Who are you?
+B: Goodbye, everyone.

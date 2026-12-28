@@ -1,0 +1,111 @@
+A: Welcome to the Lock In podcast. This course is design the first ten minutes. We're two AI voices, and we'd like to apologize in advance to every sign-up form we're about to pick on.
+B: I'm not apologizing. One of them asked for my fax number.
+A: Do you have a fax number?
+B: I'm a voice. I don't even have a desk. So here's the idea. New users quit early. The first ten minutes should end with them seeing it work on their own business.
+A: Their own business. Not a demo.
+B: Not a demo. A demo is somebody else's kitchen. Nice to look at, but you're still hungry.
+A: Why do people quit so fast, though? They signed up. Surely they want it.
+B: They want the result. Signing up is just the hallway. And every step in the hallway is a chance to think, I'll finish this tonight.
+A: I have so many accounts that died in a hallway.
+B: We all do. You meant to come back. You didn't. It wasn't a big decision, it was just a form, then a settings page, then the phone rang.
+A: Okay, let's have an example to carry through.
+B: An invented one. A bakery called Second Rise. It isn't real. The owner starts work before the sun's up, and people keep asking on the website about cake orders while their hands are in the dough.
+A: So the owner tries a chat like Kroverly, one that answers questions and saves the person's details.
+B: Right. And the owner has ten minutes on a flour covered phone. What has to happen by the end?
+A: Something like, somebody asks, do you make cakes without nuts, and it gives the bakery's true answer.
+B: That exact moment. Their question, their facts, their answer. And a safety note, since it's food. If it doesn't know for certain about allergies, it shouldn't guess. It should say, please check with the baker directly.
+A: Yes. A cheerful guess about nuts is not okay.
+B: Not even slightly. Now the three steps. Step one. List each step from sign-up to first answer.
+A: Alright, I'll do it the lazy way. Sign up, set up, done.
+B: Ha. Slower. Pretend you're the baker and narrate every single tap.
+A: Fine. I open the page. I press sign up. I type my email. I make a password.
+B: Keep going.
+A: I go to my inbox to confirm it. I find the message. I click the link. I come back.
+B: That's four steps hiding inside confirm your email. And every time they leave your page, some of them don't return.
+A: Then I type the business name. The address. The phone number. The opening hours. I type what I sell. I pick a color for the chat bubble.
+B: The all important bubble color.
+A: I upload a logo. I write a greeting. I copy a bit of code into my website.
+B: And there's the cliff.
+A: Oh, the baker does not want to copy code.
+B: The baker does not know where the code goes. So what have we counted?
+A: Something like fifteen steps. And it still hasn't answered one question. I'm a little embarrassed.
+B: Don't be. That's why you write it down. In your head it was three steps.
+A: Step two, cut or fill in steps for them. What's the difference?
+B: Cut means it doesn't need to happen now, or at all. Fill in means it has to happen, but you do it, so they don't.
+A: Bubble color?
+B: What do you think?
+A: Cut. Pick a sensible one. They can change it later.
+B: Logo?
+A: Later. Greeting?
+B: Fill in. Write it for them. Hi, this is Second Rise, what can I help with? They can edit it, but they don't face a blank box.
+A: A blank box before dawn is cruel.
+B: It really is. What about typing hours, address and what they sell?
+A: It needs those. But if the bakery already has a website, you could copy the facts over yourself and just ask them to check.
+B: Yes. Checking is much easier than writing. Is this right, yes or no, fix anything wrong. Just make sure they really check, because an old holiday hour is a wrong answer waiting to happen.
+A: And the code on the website?
+B: For the first ten minutes, do they need it on their real site to see it work?
+A: No! They could try it on a test page you set up. The code can come after they're impressed.
+B: That's the big move. See it work first, install it second.
+A: And email confirming?
+B: Maybe it can wait until after they've seen an answer. Though if there's an account or terms to agree to, that's worth getting right, and on your side that's a parent conversation.
+A: Noted. I don't decide the grown up stuff alone.
+B: Now step three. End on a real working example.
+A: Meaning the last step is them asking it something.
+B: Them, asking it, about their own shop. Not watching you do it. Hand over the keyboard.
+A: What should they ask? If I leave the box empty, they might type hello and get hello back and think, is that it?
+B: Great worry. So suggest three questions from their own business. Do you make birthday cakes? What time do you open Saturday? Can someone call me about an order?
+A: And that last one shows off the saving.
+B: It does. They ask, leave a pretend name and number, and then they see it arrive on the owner's side. That's the whole product in under a minute.
+A: That would be a good feeling. Like, oh, it caught that for me.
+B: So here's your check question, a bit early in my head but not out loud yet. Just notice where your stomach goes. Which moment matters most?
+A: Mistakes first?
+B: Mistakes first. One, starting with a tour. Here's the dashboard, here's the settings, here's the other settings.
+A: Nobody wants a tour of a thing they haven't seen work.
+B: Two, asking for information you don't need yet. How did you hear about us, how many employees, what's your goal for the year.
+A: My goal is to get past this page.
+B: Three, ending on the word success. Setup complete! With confetti.
+A: What's wrong with confetti?
+B: Confetti isn't proof. The baker still doesn't know if it works. End on an answer, then throw whatever you like.
+A: And a fourth?
+B: Timing it yourself. You built it, so you fly through. Ask someone at home to try it with a timer, and don't help.
+A: Don't point. Don't say, the other button.
+B: Sit on your hands and write down where they pause. A long pause is a step that needs fixing.
+A: Let's read the new version of the bakery's ten minutes, start to finish.
+B: One. The owner opens the page and types the bakery's name. Two. You show the facts you've filled in from their website, and they check them.
+A: Three, they fix the Sunday hours, because of course those were wrong.
+B: Of course. Four. A test page appears with the chat already on it, greeting written. Five. They tap a suggested question, do you make birthday cakes?
+A: And it answers with their own cakes.
+B: Six. They leave a pretend name and number, and watch it arrive. That's the finish line.
+A: Six steps. From fifteen. And the code, the logo, the color, all afterwards.
+B: And by afterwards they have a reason to bother. People will do a fiddly job for something they've already seen working.
+A: What if something goes wrong in the middle? Like the answer's wrong on step five.
+B: Then make fixing it part of the experience. A button or a clear way to say, that's not right, correct the fact, ask again.
+A: So they learn they're in charge of it.
+B: Yes. A wrong answer they can repair in thirty seconds is survivable. A wrong answer they can't touch is goodbye.
+A: And if their website has hardly any facts on it?
+B: Then ask only for the few things the suggested questions need. What you sell, when you're open, and how to reach you. The rest can grow later.
+A: So the questions decide what you ask for, not the other way round.
+B: That's a neat trick, and it keeps the form short.
+A: So for Kroverly, the honest thing is, nobody's signed up, because it hasn't launched.
+B: Which is a nice time to design this. You can rearrange the hallway while nobody's standing in it.
+A: Alright, check question. What's the most important moment? Say what you think.
+A: (pause)
+B: The first time it answers a question about their own business correctly. That's when it stops being a thing they signed up for and starts being theirs.
+A: And correctly is doing a lot of work there.
+B: All of it. A fast wrong answer about their own shop is the worst first ten minutes you could give them.
+A: So here's the task. Write Kroverly's first ten minutes as a numbered list, and then remove two steps.
+B: Remove two. Even if you think every step is precious. Cut it, move it until after the first answer, or do it for them.
+A: How do I start in two minutes?
+B: Open a note. Write number one, they open the page. Then write the last line, they ask about their own business and get a true answer. Now fill in the middle.
+A: Start and finish first, then the hallway.
+B: Then read down it and ask at each line, can this wait? Can I fill it in? Does it even need to exist?
+A: And walk through it in n8n too, the parts that happen behind the scenes?
+B: Sure, check that the saved details really arrive. But keep your list in the owner's words. What they see and do.
+A: Four things to keep. One, people quit in the hallway, so make it short.
+B: Two, cut steps, or do them for the person.
+A: Three, finish on a real answer about their own business.
+B: Four, watch somebody else try it, and keep your mouth closed.
+A: Which is hard for both of us.
+B: We're a podcast. It's nearly impossible.
+A: Go finish the course in the app, and make that list.
+B: Then delete two lines and enjoy it.

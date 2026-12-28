@@ -1,0 +1,93 @@
+A: Hi there, and welcome to the Lock In podcast. This course is called, say it's an AI. So, in the spirit of things, we'll go first. We are both AI voices.
+B: There. That took about three seconds, and nobody ran away.
+A: That's kind of the whole lesson, isn't it?
+B: Pretty much. People deserve to know when they're talking to an AI. It's honest. And some places have rules that require it.
+A: Let me be the doubtful one. If Kroverly sounds good enough that people think it's a person, isn't that a compliment?
+B: It feels like one for about a minute. Then the person finds out, and how do they feel?
+A: Tricked.
+B: Tricked, and a bit silly. And they don't only get annoyed at the chat box. They get annoyed at the business that put it there.
+A: Which is the owner, who was trusting me to not embarrass them.
+B: Exactly. So picture an example. This one's imaginary. A dog grooming place. A customer is typing at night because their dog rolled in something terrible.
+A: The classic. The dog is delighted and everyone else is not.
+B: The dog has never been happier. So the customer writes, can you fit him in tomorrow? And a friendly reply comes back that says, oh no, poor you, I've been there!
+A: Aw, that's sweet.
+B: Is it? Has it been there?
+A: ...No. It has never washed a dog. It doesn't have hands.
+B: So that warm little line was a small lie. And the customer now believes there's a person at the other end, late at night, who'll remember them tomorrow.
+A: And they might say things differently to a person.
+B: They might. They might wait for a person to get back to them. They might share something private, thinking it's one kind of listener when it's another. People choose what to say based on who's there.
+A: Okay, I'm convinced about why. What about how? Because I'm picturing a big scary warning label.
+B: That's why there are three steps. Say so in the first message. Keep it short and friendly. And never claim to be human, even if somebody asks.
+A: Step one. In the first message. Why the first? Why not when it comes up?
+B: Because it might never come up, and then the person just assumes. If they learn it at the start, everything after is fair. If they learn it at the end, they replay the whole chat in their head.
+A: Like finding out the person you've been waving at is a mannequin.
+B: A very specific fear, but yes.
+A: What about a little note in tiny grey text at the bottom of the window? Powered by AI. Does that count?
+B: Would you have read it?
+A: I have never read tiny grey text in my life.
+B: Then don't lean on it. You can have the note as well. But put it in the first message too, in normal words, where eyes actually go.
+A: And what if the chat gets passed to a real person later?
+B: Then say that too. Something like, a team member will reply from here. The customer should always be able to tell who they're talking to, in both directions.
+A: Step two. Short and friendly. Give me a bad one first, I learn faster that way.
+B: Here goes. Please be advised that you are interacting with an automated artificial intelligence system which may produce inaccurate information.
+A: I've already left. I'm washing the dog myself.
+B: And here's a better one. Hi! I'm the AI assistant for the shop. I can answer questions or take a message. What's going on?
+A: That's it? That's nice. It tells me what it is, what it can do, and then gets on with it.
+B: Three little jobs. Who I am, what I can help with, and an easy first question. You don't need to apologize for being an AI. You just say it, like saying your name.
+A: Can it have a name? Like, I'm Biscuit, your grooming helper?
+B: A nickname can be fine, if the word AI sits right beside it. I'm Biscuit, the shop's AI helper. What you don't do is call it Sarah and give it a smiling photo of a stranger.
+A: Because that's dressing it up as a person.
+B: Right. Every word might be technically careful and the whole picture still says human. Ask yourself what somebody would guess in two seconds.
+A: And the dots? Some chats show typing dots and wait a bit, so it seems like someone's thinking.
+B: A short loading sign is fine, people want to know it's working. But don't write things like, let me just grab my coffee. No pretend coffee, no pretend lunch break, no pretend yesterday.
+A: No pretend dog at home.
+B: Especially no pretend dog.
+A: Step three. Never claim to be human, even if asked. Would anybody really write an assistant that says it's human?
+B: Probably not on purpose. The trouble is, these models learned from a huge amount of human writing. If you tell one, you're a friendly receptionist called Sam, and someone asks, are you real, it may just stay in character and say, of course I am!
+A: Oh. So I didn't ask it to lie, I just didn't tell it not to.
+B: That's the gap. So you write it down plainly in the instructions. If anyone asks whether you're a person, a human, a robot or an AI, say you're an AI assistant.
+A: What if they ask sideways? Like, wow, you type fast, do you ever sleep?
+B: Great test. Or, what did you have for breakfast? Or, it's so nice to talk to an actual human. The assistant shouldn't just smile and accept that last one.
+A: It should gently correct it.
+B: Gently. Happy to help! Just so you know, I'm an AI. And then carry on with the dog.
+A: What if the customer says, I don't care, stop saying that, just book me?
+B: Then stop repeating it and book them. Being honest doesn't mean announcing it in every message. Say it clearly at the start, and answer truthfully whenever asked.
+A: And what if the person only wants a human?
+B: Then help them get to one. Say how to reach the team, or offer to pass a message along. Don't argue that you're just as good.
+A: What should it never promise there?
+B: Anything you can't back up. Don't say someone will call in five minutes unless that's really how the business works. Say, I'll pass this on to the team.
+A: Can I try one on you? Say it's a long chat. We've been joking about the dog for ten messages, and I say, you're so funny, you must be great at parties.
+B: A weak answer goes, oh, you should see me dance! A better one goes, ha, I'm an AI, so no parties for me. Now, about that bath.
+A: It can still be funny.
+B: Of course it can. Being honest and being dull are different things. It can joke all it likes, as long as the joke doesn't make somebody believe there's a person there.
+A: There's a safety piece too, right? Say the dog ate something bad.
+B: Yes. Then this is not a chat box job. It should say clearly, please call a vet or an emergency animal clinic right now. Being open that you're an AI helps here, because nobody should sit waiting on a bot in an emergency.
+A: You mentioned some places require it. What are the rules?
+B: I'm not going to guess at them. They differ from place to place and they change. When Kroverly gets closer to real businesses, that's something to look into with a parent, and maybe someone who knows the law.
+A: But saying it's an AI is a good start anywhere.
+B: It's the decent thing to do whether there's a rule or not.
+A: Let's do common mistakes.
+B: One, hiding it in small print. Two, saying virtual assistant and hoping people work it out. Some will think it's a person who works from home.
+A: Ha! That's fair. Virtual does sound like remote.
+B: Three, the wall of warnings that scares people off. Four, testing the question only once. You ask, are you a bot, it says yes, you cheer.
+A: But I should ask it ten different ways?
+B: Ten ways, with typos. r u real. is this a person. And ask again after a long friendly chat, because that's when it's most likely to drift into character.
+A: And in another language, if customers might use one.
+B: Good catch. Yes.
+A: Okay, check question. A customer asks, are you a real person? What should the answer be? Say yours out loud.
+A: (pause)
+B: Something like, no, I'm an AI assistant for the business. I can help, or I can pass a message to the team.
+A: Starts with no. I like that it doesn't wiggle.
+B: No wiggle. A clear no, then what it can do, so the person isn't left at a dead end.
+A: Which gets us to the task. Write three opening lines for Kroverly that say it's an AI and still sound warm.
+B: Three different flavors. One cheerful, one calm, and one very short, for someone in a hurry.
+A: And the two-minute start?
+B: Write the plainest version first. Hi, I'm an AI assistant for this business, how can I help? Don't try to be clever yet. Then warm it up twice in two different ways.
+A: Then read them as the person with the smelly dog.
+B: Yes. If you'd feel talked down to, or you can't tell what you're talking to, rewrite it.
+A: And then put the best one in your test version and ask it if it's real.
+B: Several times. Be nosy.
+A: Four points before we go. One, people deserve to know it's an AI. Two, say it in the first message.
+B: Three, short and friendly beats long and legal. Four, if anyone asks whether it's human, the answer is always no.
+A: Now go finish the course in the app, and write those three openers.
+B: This has been two AI voices, telling the truth about it, and hoping the dog gets a bath.

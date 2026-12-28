@@ -1,0 +1,104 @@
+A: Welcome to the Lock In podcast. Today's course is break down big work. We're two AI voices, and we've broken this episode into small pieces, which is only fair.
+B: Piece one, say hello. Done. I feel amazing.
+A: See, it works already. So here's where I get stuck. I write on my to-do list, launch Kroverly. And then I look at it.
+B: And what happens?
+A: Nothing. I look at it, it looks at me, and I go get a snack.
+B: That's because you can't do it. Not today. There's no button called launch. Launch Kroverly is dozens of jobs wearing one big coat.
+A: A coat of jobs.
+B: Compare it with, write the welcome message. Could you do that today?
+A: Sure. I could do that now. Hi, thanks for stopping by, what can I help with?
+B: You did it by accident. That's the difference. One is a wish and the other is a job. This course is about turning the first into a pile of the second.
+A: And the steps?
+B: Write the big goal. Split it into pieces under an hour. Then order them by what blocks the rest.
+A: Let's carry one example the whole way. An imaginary car wash wants a receptionist on its website. We invented it. It's very shiny.
+B: Lovely. Step one, write the big goal. And don't just write, car wash. Say what done looks like.
+A: A visitor can ask the car wash a question, get a correct answer, and leave their number, and the owner sees it.
+B: That's good. It has people in it and things happening. You can tell whether it's true.
+A: Why bother writing it? I know what I want.
+B: Because when you split it, you'll think of twenty tempting extras. The sentence is the bouncer. Does this piece help the visitor ask, get an answer, or leave a number? If not, it waits outside.
+A: So a little animation of a car getting soapy.
+B: Turned away at the door.
+A: Shame. Step two, split it into pieces under an hour. Why an hour?
+B: An hour is about one sitting. You can start it, finish it, and see that it's finished. If a piece takes three days, you go three days without that little win, and you can't tell if you're on track.
+A: Okay, so the car wash. Pieces. Get the facts. Build the chat. Save leads. Test.
+B: A decent first cut. Now take each one and ask, could I finish this in under an hour?
+A: Build the chat. No. That's the whole weekend.
+B: So it's another coat. Open it up. What's inside build the chat?
+A: Put a chat box on a test page. Make it receive a message. Send back a reply. Give it the facts. Tell it what to do when it doesn't know.
+B: Now those I believe. And get the facts?
+A: That sounds quick.
+B: Is it? Where do the facts come from, for a pretend car wash?
+A: I make them up. Hours, three kinds of wash, what's included, where it is, what to do if it rains.
+B: So write the fact sheet, under an hour. Good. And save leads?
+A: Make a sheet with columns. Connect the workflow to the sheet. Send one test number through. Tell the owner a new one came in.
+B: Lovely. Notice each one starts with a doing word. Make, connect, send, tell.
+A: What about pieces where I don't know how? I've never connected a thing to a thing.
+B: Then the first piece is finding out, with a timer on it. Something like, spend thirty minutes reading how n8n adds a row to a sheet, and write down the steps.
+A: So learning counts as a piece.
+B: It counts, as long as it ends with something you can look at. A note, a tiny working example, a question to ask.
+A: And if after thirty minutes I still don't get it?
+B: Then you've learned the piece was bigger than you thought. Split again, or ask Justin. That's information, not failure.
+A: Can I go too far? Open laptop. Sit down. Move finger.
+B: You can. If the list takes longer than the work, you've gone too far. But when you're really stuck, going tiny is fine. Open the file is a perfectly good first step.
+A: How do I spot a sneaky big one?
+B: Look for the word and. Write the welcome message and set up the sheet and test it. That's three. Also watch for foggy words like sort out, handle, or deal with.
+A: Sort out the replies.
+B: Sort out what? Too long, too slow, wrong? Each of those is its own job.
+A: Can we take one piece and really stare at it? Tell it what to do when it doesn't know.
+B: Good pick. Is that under an hour?
+A: It's one line of instructions.
+B: Writing the line, maybe. But what should it say? And how will you know it worked?
+A: Okay. So, first, write the sentence. Something like, I'm not sure about that, can I take your number so someone can tell you?
+B: Then?
+A: Add it to the instructions. Then ask five things that aren't on the fact sheet. Do you wash boats? Do you sell coffee? Can my dog stay in the car?
+B: And check it admits it doesn't know each time. That's three small pieces, and every one has an ending. Write, add, ask.
+A: I was going to call it done after the first one.
+B: Most of us would. Writing a thing and checking a thing are separate pieces. Put the check on the list, or it quietly never happens.
+A: How long should the whole splitting take? I could see myself enjoying it too much.
+B: Ten or fifteen minutes for a chunk this size. It's a map, not the trip. When you know the next three moves, go and make the first one.
+A: And where does the list live?
+B: Somewhere you'll actually open. A notes app, paper on the wall, whatever. The fanciest planning tool in the world is no use if you never look at it.
+A: Step three. Order them by what blocks the rest. What does blocks mean here?
+B: Piece A blocks piece B if you can't do B until A is done. You can't paint a wall that isn't built.
+A: So for the car wash, I can't test answers until there are facts.
+B: Right. And you can't send a test number to the sheet until the sheet exists.
+A: And the owner message comes after a lead can be saved.
+B: You're ordering it already. A way to do it is to put each piece on its own scrap of paper. Then ask of each one, what has to exist before this?
+A: So fact sheet first, then the chat box, then receive and reply, then plug in the facts.
+B: Then the sheet, the connection, the test number, the message to the owner. Then a full run as a pretend customer.
+A: And the colours of the chat box?
+B: Do they block anything?
+A: No. They just call to me.
+B: They're very loud for something that blocks nothing. They go near the end.
+A: What if two things don't block each other?
+B: Then either order works. Pick the one you're least sure about first. If there's a nasty surprise hiding, you want to meet it early, while there's time.
+A: So the connection to the sheet, because I've never done it.
+B: Yes. Better to find out on day one than the night you thought you were finished.
+A: What else do people get wrong?
+B: Writing the list once and treating it like law. You'll discover pieces you didn't see. The sheet saves the number but drops the name. Add a piece. That's the list doing its job.
+A: But then it gets longer while I'm working. That feels terrible.
+B: The work was always that long. Now you can see it. I'd take a long list I can see over a short one that's lying.
+A: Another mistake?
+B: Trying to plan the whole launch in perfect detail on day one. Break down the next chunk finely. Leave the far-off parts rough.
+A: And launching has grown-up stuff in it, right? Accounts, maybe payments one day.
+B: It does. Make those their own pieces that say, talk with a parent. And don't plan them as if you'll handle them alone.
+A: Also, Kroverly isn't launched, and nobody's waiting on it.
+B: So no selling pieces on this list today. Just building and testing.
+A: And one I definitely do. I finish a piece and I don't cross it off, I just sort of drift to the next.
+B: Cross it off! Make a big line. You earned it. It's also how you know where to start tomorrow.
+A: What do I do on a day when I've only got twenty minutes?
+B: That's when the list earns its keep. Look for a piece that fits. Add the hours to the fact sheet. Done. With the big coat, twenty minutes gets you nothing but a worried look.
+A: And on a good day, I grab two or three.
+B: In order, so you're not building on top of a gap. And before you close the laptop, put a mark by the next one. Tomorrow's you walks in and already knows where to go.
+A: Tomorrow's me will be very grateful and a little surprised.
+B: Pleasantly surprised. That's the best kind.
+A: Okay, check question. How do you know a step is small enough? Give it a go.
+A: (pause)
+B: You know exactly what to do first, without thinking. If you read the step and your hands already know where to go, it's small enough. If you have to stop and wonder, split it.
+A: Your task. Split one big Kroverly job into ten small steps.
+B: Two-minute start. Write the big job at the top of a page. Under it, write the first thing your hands would do. Don't worry about order yet. Just number one.
+A: And then nine friends for it.
+B: Then ask what blocks what, and put arrows or new numbers. Circle the one you'll do next.
+A: Four points. One, you can't do a wish, you can do a job. Two, under an hour. Three, do what unblocks the others first. Four, the list is allowed to grow.
+B: And if you're stuck staring at it, the piece is still too big. It isn't you.
+A: Now go finish the course in the app, and drop your ten steps in there. See you.

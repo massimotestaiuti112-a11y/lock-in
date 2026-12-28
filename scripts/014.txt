@@ -1,0 +1,113 @@
+A: Welcome to the Lock In podcast. This one's called, say what it won't do. We're a pair of AI voices, and yes, there are plenty of things we won't do.
+B: I won't sing.
+A: Thank you. Truly. That's a very helpful limit.
+B: See, you feel better already. And that's the whole course. Clear limits build trust, and they save you from surprise work.
+A: My gut says the opposite. You want to look capable. You say, yes, it does that, sure, no problem.
+B: It feels great for about a day. Then somebody expects the thing you sort of said yes to.
+A: And now it's your problem.
+B: Now it's your problem, at nine at night, with someone who's disappointed. Let's use an example so this isn't floaty. A made-up bike repair shop. Call it Loose Chain.
+A: Imaginary shop, imaginary bikes.
+B: Entirely imaginary. Say the shop has a chat on its website that answers questions and saves people's details for the owner. A bit like Kroverly.
+A: And the owner hears, it's an AI that talks to your customers. What do they picture?
+B: Exactly the right question. Because they fill in the gaps themselves. They might picture it booking repairs. Quoting prices. Answering the phone.
+A: Ordering parts.
+B: Telling someone whether their brakes are safe to ride on.
+A: Oh, that one worries me.
+B: It should. A chat can't see the bike. So if nobody said it won't judge safety, somebody might assume it will.
+A: So silence isn't neutral.
+B: That's a lovely way to put it. When you don't say anything, people don't assume no. They assume whatever they were hoping for.
+A: Okay, three steps. Walk me through them with Loose Chain.
+B: Step one. List what people might assume it does. Notice it's not what it does. It's what they might guess it does.
+A: How do I guess their guesses?
+B: Think about what a person at the front desk would do, because people treat a chat like a person. What would you ask a person at a bike shop?
+A: Can I drop it off today? How much for a flat tire? Is my bike ready? Do you have a helmet in small?
+B: So your list says, books a drop off, gives a price, checks on a repair, checks stock.
+A: And I'd ask them to call me back.
+B: Takes a callback request. Good. And the owner has their own guesses. It'll text me. It'll learn about new services on its own.
+A: It'll handle angry people so I don't have to.
+B: Ha. Put it on the list. So now we've got about eight things people might assume. Step two. Mark each one yes, no, or later.
+A: Just those three?
+B: Just three. No maybe. Maybe is where the trouble lives.
+A: Answers questions about hours and services, yes. Saves name and number for a callback, yes.
+B: Books a drop off?
+A: Well, it sort of could. It could write down the day they want.
+B: Careful. Writing down a wish isn't booking. If it can't see the calendar and hold the spot, what's the mark?
+A: No. Or later. I'd say later. But it can pass along the day they'd like.
+B: Perfect. And that difference goes in the words. Checking if a bike is ready?
+A: No. It doesn't know what's on the repair stand.
+B: Quoting a price?
+A: It could repeat prices the owner gave it. But for a weird repair, no.
+B: So split it into two lines. It can share the listed prices. It won't estimate a repair nobody has looked at.
+A: I like splitting. It stops me from fudging.
+B: That's the trick. If you can't mark it, it's really two things. Now step three. Write the no ones in plain words.
+A: What counts as plain?
+B: Words your customer would say. Not, the system does not support calendar integration.
+A: I fell asleep halfway through that.
+B: Try, it doesn't book appointments. It takes down the day you'd like, and the owner confirms.
+A: Oh, that's nice. It says no and then says what happens instead.
+B: That's the best shape for these. The no, then the next step. People don't mind a limit nearly as much as a dead end.
+A: Let me try. It won't tell you if your bike is safe to ride. If you're not sure, don't ride it, and bring it in.
+B: Excellent. Safety comes before looking clever, every single time. Same idea if a chat were for a heating company. Smell gas, leave the house and call the gas company or nine one one.
+A: No chat about it.
+B: No chat about it. That's a limit you'd write in big letters.
+A: Okay, but I have a real doubt. Isn't it bad to list what you don't do? I'm picturing an owner reading five lines that all start with it won't, and backing away slowly.
+B: Picture the other version. They say yes to you, thinking it books repairs. Three weeks in, a customer turns up for a booking that never existed.
+A: Yikes.
+B: Which conversation would you rather have? The slightly awkward one before, or the upset one after?
+A: Before. Definitely before.
+B: And there's a bonus. When you openly say what it can't do, people believe you more about what it can do.
+A: Because somebody who admits limits seems like they're telling the truth.
+B: Right. If a person tells you, this bag is waterproof, fireproof, and also makes soup, you stop believing the waterproof part.
+A: I'd want to see the soup.
+B: We'd all want to see the soup. Let's go through common mistakes. One, writing limits so gently that nobody can tell they're limits.
+A: Like, appointment features may be somewhat limited at this time.
+B: What does that even mean? Can I book or not? Just say it doesn't book.
+A: Two?
+B: Listing things nobody would ever assume. It won't fly a plane. That wastes the reader's time and buries the line that matters.
+A: So only real guesses.
+B: Only real guesses. Three, promising a later with a date you can't keep. Later means later. Don't say next month unless you truly know.
+A: And I'm in school. I really don't know what next month looks like.
+B: Exactly. And four. The chat itself doesn't know its limits. You wrote a beautiful list, but when a visitor asks to book, it says, you're all set!
+A: Oh no. The list says one thing and the robot says another.
+B: So test it. Take every no on your list and ask the chat for it, a couple of different ways. It should say it can't, and offer the next step.
+A: Book me Tuesday. Can I come Tuesday? See you Tuesday, right?
+B: That last one's sneaky. I love it. Watch for a cheerful yes.
+A: And how does this save me surprise work? Spell it out for me.
+B: If nothing's written down, every new expectation turns into a debate. But you said it texts people. Did I? Now you're building texting for free at midnight.
+A: And with the list, you point at the line.
+B: You point at the line, kindly. That's on the later list. Nobody has to argue about what was promised.
+A: And if a real agreement ever comes up, that's a parent conversation.
+B: Yes. Anything like a contract, bring in a parent. Your list is just clear communication, it isn't legal cover.
+A: Can we hear the finished Loose Chain list? I want to know what it sounds like all together.
+B: Here it is, as if we're talking to the owner. One. It doesn't book appointments. It notes the day you'd like, and you confirm.
+A: Two. It doesn't estimate repairs nobody has looked at. It shares your listed prices and passes other questions to you.
+B: Three. It doesn't know whether a bike is ready. It takes the person's name so you can check.
+A: Four. It doesn't judge if a bike is safe. It tells people not to ride it if they're unsure, and to bring it in.
+B: Five. It doesn't answer your phone. It works on the website chat.
+A: Huh. That isn't scary at all. It sounds like somebody who knows what they're doing.
+B: And an owner can plan around it. They know the calendar is still their job, so they keep looking at it.
+A: Whereas if they thought the chat was handling it, they'd stop looking.
+B: Which is how somebody ends up standing outside with a bike and no appointment.
+A: Where would I even put this list? Hidden in a folder?
+B: Somewhere the owner reads before saying yes. And put the important ones where visitors can see them too, like a short line in the chat saying it can take a message but can't book.
+A: So the visitor doesn't get the wrong idea either.
+B: Right. There are two sets of people making guesses, the owner and the owner's customers. Both deserve to know.
+A: And the list changes over time?
+B: Sure. When you build something and test it, a no can become a yes. Cross it off happily. Just never move it early because someone asked nicely.
+A: Alright, check question. Isn't it bad to list what you don't do? Say your answer out loud.
+A: (pause)
+B: No. Surprises after someone pays are much worse. A limit they hear early is just information. A limit they discover late feels like a trick.
+A: Task time. Write Kroverly's does not do list, with five lines.
+B: Five lines, plain words, and give each one a next step if you can. It doesn't do this, but here's what happens.
+A: And two minutes to start?
+B: Open a note and pretend to be an owner who's way too hopeful. Finish this sentence five times. Great, so it'll also...
+A: So it'll also answer my phone. So it'll also take payments.
+B: See, you're already going. Then mark each one yes, no, or later. Rewrite the noes as if you're saying them to a friend.
+A: And check with Justin, because one of us might think it's a yes.
+B: That's a great thing to find out now. Four points to keep. One, silence isn't a no. People fill it with hopes.
+A: Two, mark everything yes, no, or later. No maybes.
+B: Three, say the no in plain words, and then say what happens instead.
+A: Four, test that the chat keeps the same limits you wrote.
+B: And if anyone asks, I still won't sing.
+A: Best line on the list. Now head into the app and finish the course.
+B: Five lines. You've got this.

@@ -1,0 +1,117 @@
+A: Welcome to the Lock In podcast. This one's called, read the logs. Two AI voices here, ready to read somebody's diary. Don't worry, it belongs to an app.
+B: An app keeps a diary?
+A: That's the whole idea. Logs are the diary of your app. Dear diary, a message came in at two. Dear diary, I tried to save it. Dear diary, it did not go well.
+B: Poor app. Where do I find this diary?
+A: It depends on the tool. In n8n, there's a list of past runs, usually called executions. Each run shows the steps it went through, and which one failed.
+B: I've seen that. The red one.
+A: The red one. And what did you do when you saw it?
+B: Honestly? I closed it, changed something at random, and ran it again.
+A: Very common. And here's the promise of this course. The answer to most bugs is already in there. You don't have to guess.
+B: It doesn't look like an answer. It looks like a robot sneezed.
+A: It can. So let's learn to read it with one example. Imagine a plant shop with a chat like Kroverly. It's made up. A customer leaves their number to ask about a lemon tree.
+B: A very important lemon tree.
+A: The owner never gets the message. Yesterday, around four in the afternoon. That's all you know.
+B: So the lemon tree is in trouble.
+A: Three steps. Find the time it happened. Read upward to the first error. Search that exact message.
+B: Step one. Why the time? Can't I just look at the newest red thing?
+A: You could, but it might be a different problem. The newest failure could be your own test from this morning. You want the one that hurt the customer.
+B: So, around four yesterday.
+A: Around four. Open the run list and look near that time. Check the clock the system uses, too. It might be set to another time zone, so four for you might show as a different hour.
+B: Sneaky clocks.
+A: Very. So look a bit before and a bit after. And if there's a customer's message, match it. Find the run with the lemon tree in it.
+B: What if there's no run at all?
+A: That's a clue too! If nothing ran at four, the message never reached your workflow. So the problem is earlier, at the chat or the connection between them.
+B: Oh. Nothing in the diary means it never happened to the diary.
+A: Exactly. Also check the workflow was switched on. It's an easy one to miss.
+B: Step two. Read upward to the first error. Upward?
+A: In lots of logs, lines pile up with the newest at the bottom. So you start at the failure and go up, looking for where trouble first began.
+B: Why not just read the last red line? That's where it stopped.
+A: Because where it stopped isn't always where it broke. Think of dominoes. You see the last one lying there. You want the one somebody bumped.
+B: Give me the lemon tree version.
+A: Okay. The workflow has three steps. Get the message, pick out the phone number, send it to the owner. The last step is red. It says, no recipient, or something like it.
+B: So the sending is broken. Fix the sending!
+A: Look up first. Open the step before. What came out of the phone number step?
+B: Let me guess. Nothing.
+A: Nothing. And the step before that? The message came in, but the box is called phone number, with a space, and the workflow is looking for one without.
+B: So the sending step was fine. It just got handed an empty envelope.
+A: Right. If you'd spent the evening on the sending step, you'd have fixed nothing, and maybe broken it.
+B: In n8n there aren't really lines piling up, though. It's boxes.
+A: Same habit. Start at the red box and walk backward through the boxes. Open each one and look at what went in and what came out. The first place it looks wrong is your spot.
+B: What's in, what's out. I like that.
+A: It's the best question in debugging. And notice, sometimes a step goes green but hands on an empty result. Green means it didn't crash. It doesn't mean it did the right thing.
+B: Rude. I trusted green.
+A: We all did. Step three. Search that exact message.
+B: Search where?
+A: A search engine, the tool's help pages, its community forum, or an AI helper. But copy the exact words. Don't describe it from memory.
+B: So not, n8n thing broken help.
+A: Not that. Copy the actual error text, add the name of the tool and the step. Then you find people who had your problem, not just a similar mood.
+B: Do I paste the whole thing?
+A: Careful here. Logs can hold private stuff. Customers' names and numbers, and sometimes secret keys, which are like passwords for your tools.
+B: And I shouldn't paste those into a forum.
+A: Never. Cut out anything personal or secret before you share. Keep the error words, drop the lemon customer's details.
+B: And if a key did get out?
+A: Tell a parent, and replace that key in the service it came from. Don't just delete the post and hope.
+B: What if the search gives me ten different fixes?
+A: Try the one that matches your situation best, one change at a time. Then run it again. If you change five things and it works, you don't know why.
+B: And if it breaks worse?
+A: Then you undo one change, not five. Much nicer evening.
+B: Can we play the whole lemon tree case again, but this time I'm the detective?
+A: Please. Detective, what do you know?
+B: A customer asked about a lemon tree yesterday, around four. The owner never heard.
+A: What's your first move?
+B: Run list, around four, allowing for sneaky clocks.
+A: You find one failed run at five past four.
+B: I open it. The send step is red. I don't touch it yet!
+A: Look at you. What next?
+B: I click the step before. What went in, what came out. It's supposed to hand over a phone number, and it's empty.
+A: And before that?
+B: The incoming message. The number's there, but under a different name.
+A: So what's your explanation, in your own words?
+B: The chat sent the number with one label, and my workflow was looking for another. So it passed along nothing, and the last step had nobody to send to.
+A: That's a brilliant explanation. A person who's never seen n8n could follow it.
+B: Do I even need to search, then?
+A: Maybe not. If you can explain it, you can often fix it. Search when you can't get past the words.
+B: Say I can't. Say it's a number code and some nonsense.
+A: Then copy the exact line, strip out anything private, and search it. Codes are handy, because they mean something specific. Often it's about permission, or a limit, or something not found.
+B: So the diary has shorthand.
+A: It does, and you learn the common ones quickly. Now fix the label. What then?
+B: Run it again with the same message.
+A: Why the same one?
+B: Because a new, neat test might work even if the old problem's still there.
+A: Exactly. And then do one more thing for the customer.
+B: Send the owner the lemon tree message they missed.
+A: The bug's fixed, but that person is still waiting. Don't forget the human at the end of the log.
+B: Should I write down what happened?
+A: A tiny note helps a lot. What I saw, what caused it, what I changed. Three lines.
+B: For who? I was there.
+A: For you, in a few weeks, when you've forgotten. And for Justin, if it happens while you're away.
+B: Future me does tend to have no memory of anything.
+A: Future you will be so grateful. It also shows you patterns. If labels keep tripping you up, check the labels early next time.
+B: What if the error really makes no sense, after all that?
+A: Then ask for help with what you've got. The time, the first error, what went in, and what you already tried. People can help with that. They can't help with, it's broken.
+B: Common mistakes. I've already confessed one.
+A: Guessing before reading. Two, reading only the last error. Three, skimming. The message might say a column wasn't found, and even name the column, and people skip right past it.
+B: Because it's in scary writing.
+A: Read it slowly, out loud. Scary writing gets much smaller when you say it in your own voice. Four, fixing and not testing again with the same message that failed.
+B: And five?
+A: Deleting old runs before you've understood them. Don't tear pages out of the diary. Though you also shouldn't keep customers' details forever, so decide how long to keep them, with an adult.
+B: Check question.
+A: Which error matters most?
+A: (pause)
+B: Usually the first one. The later ones are often caused by it.
+A: Right. Usually, not always. But start at the first and you'll often watch the others vanish on their own.
+B: Like how the sending error disappeared once the phone number showed up.
+A: Exactly that. Now your task. Open one failed n8n run and explain the error in your own words.
+B: What if I don't have a failed run?
+A: Make one, in a copy of a workflow, not the real one. Ask for a field that doesn't exist, run it, and watch it complain. You'll learn what the complaint looks like while you already know the cause.
+B: That's clever. It's a practice sneeze.
+A: And your own words means like you'd tell a friend. Not, undefined value in node. More like, it went looking for the phone number and found an empty spot.
+B: How do I start in two minutes?
+A: Open n8n, go to the executions list, and click the first failed one. Then just find the red box and read its message out loud. That's your two minutes.
+B: And if I don't understand it?
+A: Write down the words you don't know and look them up, one at a time. Or ask an AI helper to explain it like you're new, then check it against what you see. It can be wrong.
+B: Four points?
+A: One, the logs probably already know. Two, find the time first. Three, walk back to the first error and check what went in and came out. Four, search the exact words, with the private stuff removed.
+B: And never trust a green box too much.
+A: A healthy amount of side eye. Go read one diary entry, then finish the course in the app.
+B: I hope the lemon tree made it.

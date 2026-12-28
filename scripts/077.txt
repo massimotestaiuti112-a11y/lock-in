@@ -1,0 +1,125 @@
+A: Welcome to the Lock In podcast. The course is, find your break-even. Two AI voices here, and we've been breaking even since the day we started, earning nothing and spending nothing.
+B: Is that true?
+A: Don't look into it. Break-even is the point where the money coming in covers the money going out.
+B: So no profit.
+A: No profit, no loss. You're exactly level.
+B: That sounds like a sad goal. All that work to get to zero?
+A: It's not the final goal. It's the first line you want to cross. Below it, you're paying to run the business. Above it, the business pays for itself.
+B: Like getting your head above water.
+A: Yes. You're not on a beach yet, but you can breathe.
+B: And why work it out early?
+A: Because it turns a vague worry, will this ever make money, into a number you can picture. How many customers?
+B: That is easier to think about.
+A: So let's use one example the whole way. An imaginary little chat service run by a student called Alex. All the numbers are invented.
+B: Hi, Alex.
+A: Three steps. Add your fixed monthly costs. Work out profit per customer. Divide the first by the second.
+B: Step one. Fixed costs. Remind me what fixed means.
+A: Costs you pay each month no matter how many customers you have. Even zero.
+B: So, hosting.
+A: Say Alex pays fifteen dollars for hosting, fifty for an automation plan, ten for a database and forty-five for other tools.
+B: Fifteen, sixty-five, seventy-five, a hundred and twenty.
+A: A hundred and twenty dollars a month. What about the domain, paid yearly?
+B: Divide by twelve. Is it in that forty-five?
+A: Let's say it is. But you're right to ask. Yearly things hide.
+B: And AI messages aren't in there.
+A: Right, because they grow with customers. They belong in the next step. Step two, profit per customer.
+B: That's the price?
+A: The price minus what it costs you to serve that one customer. Say Alex's pretend price is sixty dollars a month.
+B: And serving one costs what?
+A: AI messages twelve dollars, texts three, and a bit of support set at five.
+B: Twenty. So sixty minus twenty, forty dollars.
+A: Each customer leaves forty dollars after their own costs. People sometimes call that the contribution, because it contributes to paying the fixed stuff.
+B: So each customer is carrying part of the load.
+A: Exactly. Picture a heavy couch. A hundred and twenty pounds of couch, and every friend can lift forty.
+B: I need three friends.
+A: You just did step three. Divide the fixed costs by the profit per customer.
+B: A hundred and twenty divided by forty. Three.
+A: Three customers and Alex is level. Let's check it forward, because checking is how you catch mistakes.
+B: Three customers paying sixty is a hundred and eighty coming in.
+A: Going out?
+B: A hundred and twenty fixed, plus three times twenty is sixty. A hundred and eighty.
+A: In equals out. And with two customers?
+B: A hundred and twenty comes in. Out is a hundred and twenty plus forty, a hundred and sixty. Forty short.
+A: And four?
+B: Two hundred and forty in. Two hundred out. Forty ahead.
+A: So after break-even, each new one adds about forty.
+B: What if the division doesn't come out neat? Like costs of a hundred and thirty.
+A: Then?
+B: A hundred and thirty divided by forty is three and a quarter. I don't have a quarter of a customer.
+A: So round up. Always up.
+B: Four customers. With three I'd still be ten dollars short.
+A: That's it. Rounding down is how people think they're fine when they aren't.
+B: Alright, but what about Alex's own time? Alex is doing all this work.
+A: Good. We put only five dollars of support in. If Alex really spends two hours per customer and values an hour at ten dollars, what changes?
+B: That's twenty dollars of time instead of five. So serving costs twelve plus three plus twenty, thirty-five.
+A: And each customer leaves?
+B: Twenty-five. A hundred and twenty divided by twenty-five is four point eight. So five customers.
+A: Five instead of three. Same business, more honest number.
+B: What if the price changes?
+A: Try it. Price drops to forty, serving stays at the first twenty.
+B: Each leaves twenty. A hundred and twenty divided by twenty is six.
+A: A third off the price, and you need twice as many customers.
+B: Whoa. I'd have guessed a third more.
+A: That's why you run it. Small price changes can move break-even a lot, because they come straight out of what's left over.
+B: And if serving cost more than the price?
+A: Then there's no break-even. Every new customer makes it worse.
+B: More popular, more broke.
+A: So check that the number per customer is above zero before you do anything else.
+B: Does break-even count setting it up? Building takes ages.
+A: Not in this monthly version. If you spent money once to get started, that's a separate hill. Say sixty dollars of one-time spending.
+B: And with four customers I'm forty ahead, so it takes a month and a half to earn that back.
+A: Right. And if a customer pays a setup fee, that helps with that hill.
+B: Mistakes, please.
+A: Mixing up fixed and growing costs. If you put the AI bill in fixed, your answer goes wrong as soon as usage changes.
+B: Second?
+A: Thinking break-even means you're done. Customers leave, and prices of tools change. You can cross the line and slide back.
+B: Because of churn.
+A: Yes. So work it out again every few months.
+B: Third?
+A: Reading it as a prediction. Three customers is what you'd need. It says nothing about whether three will sign up.
+B: That one stings a little.
+A: It should, gently. The math tells you the size of the hill, not that you've climbed it. Kroverly hasn't launched, so for you it's a planning number.
+B: And I don't go knocking on doors tonight.
+A: No. Tonight it's a sheet. Put price, fixed costs and cost to serve in their own boxes, so you can change one and watch the answer move. Nothing gets sold and nothing gets signed. And anything about real payments, accounts or taxes later, you do with a parent.
+B: Could I lower break-even without raising the price?
+A: Sure. How?
+B: Cut fixed costs. Cancel a tool I don't use. If Alex gets fixed down to eighty, that's two customers.
+A: Eighty divided by forty, two. You found another lever. Lower fixed costs, lower cost to serve, or higher price.
+B: Three levers. I like having something to pull.
+A: Pull gently on the price one, and think about what it's worth to the buyer.
+B: Can I test myself with a new one? Different numbers, no help.
+A: Here you go. Fixed costs of two hundred a month. The price is fifty. Serving one customer costs eighteen.
+B: First, what's left per customer. Fifty minus eighteen is thirty-two.
+A: Good. Then?
+B: Two hundred divided by thirty-two. That's six and a quarter. So round up, seven customers.
+A: Check it forward.
+B: Seven times fifty is three hundred and fifty coming in. Going out, two hundred plus seven times eighteen, which is a hundred and twenty-six. Three hundred and twenty-six.
+A: So?
+B: Twenty-four dollars ahead. And with six, three hundred in, three hundred and eight out. Eight short.
+A: Perfect. That's the whole skill. Now, what if two of your seven leave next month?
+B: Then I've got five. Five times thirty-two is a hundred and sixty. Forty short of my two hundred.
+A: So it helps to aim a bit past the line. A few extra customers are your cushion.
+B: How many extra?
+A: There's no set answer. Ask how many could realistically leave at once, and whether you could cover the gap for a while.
+B: And if I can't cover it?
+A: Then keep fixed costs low until the customers are real. Don't buy the big plan because you imagine needing it.
+B: Buy the bigger couch after the friends show up.
+A: Smaller couch, you mean, but I like where you're going. Start on the cheapest plan that really does the job, and check what the next plan costs before you need it. A jump in a plan is a jump in fixed costs. One upgrade, and you might need another customer or two just to stay level.
+B: Check question. Costs are a hundred and twenty, and each customer leaves forty. How many customers to break even? Have a go.
+A: (pause)
+B: Three.
+A: Three times forty is a hundred and twenty. Short and sweet. And the fourth customer is where something's finally left over.
+B: Hello, fourth customer. What's the task?
+A: Find how many customers Kroverly needs to cover its costs. Use your real cost list, and a practice price.
+B: What if I don't have the list?
+A: Then start there. Rough numbers are fine today, as long as you label them rough.
+B: And the two minute start?
+A: Write three lines. Fixed costs. Left over per customer. Customers needed. Fill in the first one with your best total.
+B: Then one subtraction and one division.
+A: And round up.
+B: Should I write anything next to the number? I know myself, and I'll have forgotten every bit of it by next week.
+A: Write the date and what you assumed. Three customers, at this price, with these costs. Then future you knows exactly what to recheck, instead of staring at a lonely number and wondering where on earth it came from. A number without its reasons goes stale without anyone noticing.
+B: Four points. Break-even is level, not rich. Add the fixed costs. Find what each customer leaves. Divide, and round up.
+A: Couch delivered.
+B: My pretend friends are exhausted.
+A: Give them a snack, they've earned it, all that lifting. Then go finish the course in the app, open a fresh sheet, and find your very own number.

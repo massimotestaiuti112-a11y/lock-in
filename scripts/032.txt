@@ -1,0 +1,111 @@
+A: Welcome to the Lock In podcast. Today it's a course called, ground it in facts. We're two AI voices, which makes us a good warning, because a voice can sound very sure and still be wrong.
+B: I'm sure about everything.
+A: That's what worries me. Here's the idea. An AI is great at producing a sentence that sounds right. Sounding right and being right are not the same thing.
+B: Give me an example, or I'll just nod.
+A: Let's make up a business. An imaginary garden care service. Entirely pretend. A visitor on the website asks the chat, do you remove tree stumps?
+B: And the AI says?
+A: If it's been given nothing, it might say, yes, we'd be happy to remove your stump.
+B: That's friendly.
+A: It's friendly and it's invented. Maybe this business only mows lawns. Now somebody's expecting a stump to vanish.
+B: Why would it make things up? Is it lying?
+A: It isn't trying to trick anyone. It's built to continue a conversation in a likely way. Most garden services might do stumps, so yes sounds likely.
+B: Likely for some garden service. Not for this one.
+A: That's it exactly. So the fix is, give it this business's real facts, and tell it to use only those.
+B: Like giving a new receptionist a binder on their first day.
+A: A perfect way to picture it. Without the binder, a nervous new receptionist guesses. With it, they look it up.
+B: What goes in the binder?
+A: That's step one. Collect hours, services, prices and areas. Step two, put them where the AI can read them. Step three, tell it to say I don't know if it isn't there.
+B: Hours, services, prices, areas. Why those four?
+A: They're what people ask most naturally. Are you open? Do you do this? What does it cost? Do you come to me?
+B: Let's fill them in for our stumps.
+A: Made up, all of it. Open Monday to Friday, eight to five. Mowing, hedge trimming and leaf clearing. No stump removal. Serves two imaginary towns, Elmford and Oakby.
+B: And prices?
+A: Say the pretend owner doesn't give a fixed price for hedges, because every hedge is different. Then the fact sheet says exactly that. A price needs a visit.
+B: So writing we don't quote hedges is a fact too.
+A: A very useful one. Also write the things you don't do. No stumps. No tree climbing. It's much easier for the AI to say no when the no is written down.
+B: What about holidays?
+A: Include them, or say you don't know them. The gaps are where the guessing happens.
+B: And where do real facts come from, once there's a real business?
+A: From the owner. Not from your memory, not from what you think garden people charge. Ask them, write it down, and have them check it.
+B: And for now, pretend ones, because nothing's launched.
+A: Right. Step two, put them where the AI can read them.
+B: Is that not obvious? I wrote them down.
+A: A note on your desk isn't in the AI's head. The facts have to reach it. For a small business, you can put them straight into the instructions the AI gets.
+B: And if there's loads of information?
+A: Then people store it in documents the system searches, and hands the relevant bits to the AI. That's a bigger setup. A one page sheet is a fine place to start.
+B: How do I write it? Like a brochure?
+A: Please don't. Short plain lines. Hours, colon, then the hours. Services we offer. Services we don't offer. Areas we cover.
+B: So our family has been lovingly tending gardens is out.
+A: Lovely, but it won't tell anyone if you're open Saturday. And never let two lines disagree. If one says closed Saturday and another says Saturdays by request, which wins?
+B: Whichever it feels like.
+A: Pretty much. Keep one sheet, one truth, and a date on it so you know when it was last checked.
+B: Step three, say I don't know.
+A: You have to give it permission, and words to use. Something like, only answer from the facts below. If the answer isn't there, say you're not sure and offer to take a message.
+B: Isn't I don't know a bad answer? People want help.
+A: A bare I don't know is a bit of a dead end. So give it the second half. I'm not sure about that. Can I take your number so someone can tell you?
+B: That's actually helpful. You still leave with something.
+A: And the owner gets a lead, instead of an angry call about a promised stump.
+B: Now let me play the sneaky customer. You're closed Sunday, but surely you could pop round, right?
+A: A grounded assistant says, our listed hours are Monday to Friday. I can pass your request to the owner, who'll let you know. It doesn't promise.
+B: And, last guy told me it was free.
+A: It doesn't agree just to be nice. It says it can't confirm that, and offers to have someone check.
+B: Does telling it to use only the facts work every single time?
+A: No, and that's important. It helps a lot, but it isn't a guarantee. So you test.
+B: How?
+A: Ask questions you know are covered, and compare with the sheet. Then ask ones that aren't covered. Do you clean pools? Can you do Tuesday at midnight?
+B: And watch for it getting creative.
+A: Watch for little extras especially. It gets the hours right, then adds, and we're usually available for emergencies. Nobody wrote that.
+B: A bonus fact, free of charge.
+B: Can we read the whole pretend sheet out loud, start to finish?
+A: Let's. Business, an imaginary garden care service. Hours, Monday to Friday, eight to five. Closed weekends.
+B: Services we offer.
+A: Mowing, hedge trimming, leaf clearing. Services we don't offer, stump removal, tree climbing.
+B: Areas.
+A: Elmford and Oakby. Prices, the owner gives a price after a visit. No prices are quoted in the chat.
+B: That's it? It's tiny.
+A: And it answers a surprising amount. Do you cut hedges? Yes. Are you open Sunday? No. Do you come to Oakby? Yes.
+B: What about, can you come to Oakby on Sunday?
+A: Two facts. Yes to Oakby, no to Sunday. A good answer says both, and offers to take a message about a weekday.
+B: And, how long does a hedge take?
+A: Not on the sheet. So it isn't sure, and it asks for details to pass on.
+B: Even though it could make a decent guess.
+A: Especially then. A decent sounding guess is the dangerous kind, because nobody spots it. The visitor plans their afternoon around it.
+B: What about a town that's right next door to Oakby?
+A: The sheet doesn't list it. So the answer isn't yes, and it isn't a flat no either. I'd have it say that town isn't on our list, but I can ask the owner.
+B: And the owner might say sure.
+A: And then you've found a gap. Add it to the sheet, if the owner says it's covered.
+B: So the sheet grows from the questions people ask.
+A: That's a lovely way to run it. Every time it says it isn't sure, note the question. Now and then, go through the list with the owner.
+B: The I don't knows are a to do list.
+A: Exactly. Something to be glad about, because each one is a place where it didn't make something up.
+B: One doubt. If I tell it to say I don't know, won't it say that to everything?
+A: It can get too cautious. Someone asks, can you trim my bushes, and it isn't sure because the sheet says hedges.
+B: That's a bit much.
+A: So test friendly wordings too. Add the other words people use, like bushes. Then check it still refuses the things that really aren't there.
+B: Helpful, but not imaginative.
+A: That's the balance you're after. Common mistakes. One, writing the sheet once and forgetting it. Hours change, and then your AI is confidently out of date.
+B: Two?
+A: Putting private things in there. If the AI can read it, assume a visitor might get it to repeat it. No personal numbers, no passwords, no private notes.
+B: Three?
+A: Blaming the AI before checking the sheet. Sometimes it repeated exactly what you wrote, and what you wrote was wrong.
+B: Humbling. Four?
+A: Treating safety like any other question. If someone smells gas near the mower shed, the answer isn't, I'm not sure. It's leave now and call nine one one or the gas company.
+B: That rule doesn't wait to be on the fact sheet.
+A: Put it in clearly, ahead of everything else. Alright, check question. What should it do with a question that isn't covered?
+A: (pause)
+B: Say it isn't sure and offer to take a message. Never guess.
+A: Never guess is the heart of it. A wrong confident answer costs trust, and trust is slow to get back.
+B: What's the task?
+A: Write a fact sheet for a made up business and ask Kroverly five questions from it.
+B: How do I start in two minutes?
+A: Pick any pretend business. A bakery, a dog walker. Type four headings, hours, services, prices, areas, and put one line under each.
+B: Then five questions.
+A: I'd make four answerable and one that's not on the sheet. The fifth is the most interesting one.
+B: Because that's where it might invent.
+A: Yes. If it does, tighten the instruction or add the missing fact, then ask again. And save your five questions to rerun after any change.
+B: Four points?
+A: One, sounding sure isn't the same as being right. Two, collect hours, services, prices and areas, including what you don't do.
+B: Three, put them where the AI can read them, and keep them current. Four, if it's not there, say so and take a message.
+A: And test the questions you didn't prepare for.
+B: Like stumps.
+A: Always stumps. Massi, write your sheet, then finish the course in the app. See you next time.

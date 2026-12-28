@@ -1,0 +1,114 @@
+A: Welcome to the Lock In podcast. Today's course, build a simple package. You're hearing two AI voices, and we're keeping the choices to a minimum, starting with just two hosts.
+B: We considered seven hosts. Listeners couldn't pick a favorite and went to lunch.
+A: Which is pretty much the lesson.
+B: It is. Three choices at most. Too many options make people put off deciding.
+A: Do they, though? I'd think more options means everyone finds their perfect fit.
+B: Think about the last time you opened a menu that went on for pages.
+A: I panicked and ordered the same thing as the person next to me.
+B: Right. Or you say, give me a minute, and the minute keeps going. Now imagine there's no waiter waiting. It's a business owner reading your page on a break. If it's confusing, they just close it and think, I'll look later.
+A: And later never comes.
+B: Later is a very quiet no.
+A: Okay, so what's a package, in plain words?
+B: It's your offer, bundled up so someone can say yes or no to it. What's included, what costs extra, and who it's for.
+A: Let's get an example going.
+B: Imaginary business time. A lawn care company that I've just invented, called Short Grass Club.
+A: Membership requirements, have grass.
+B: That's all. The owner's out mowing all day. People visit the website asking, do you do hedges, do you come to my area, can someone call me.
+A: And we've got something like Kroverly that answers those and saves their details.
+B: Yes. So how do we package it for the Short Grass Club? Step one. Start with one main plan.
+A: Just one? To begin with?
+B: One. The plan you'd recommend to a friend who asked, what should I get. Ask yourself, what does a normal small business need for this to be useful?
+A: The chat on the website. Answers from their own facts. Saves the visitor's details and lets the owner know.
+B: Good start. What happens when their facts change? New service, new hours.
+A: Somebody has to update it. So updates go in the plan.
+B: And say how. For instance, the owner sends changes and you put them in. Write down roughly how often you can truly do that.
+A: Because I have homework.
+B: You have homework. Don't promise same hour changes if you're in class for that hour.
+A: What goes under extra?
+B: Things that take real work and not everyone needs. A second language. Connecting to some other tool they use. A big rewrite of all their facts.
+A: And the price?
+B: For now, leave a blank. You haven't launched and you don't have customers. And when real money does come up, that's a conversation with a parent, before anything is offered to anyone.
+A: Blank box, parent later. Got it. Step two.
+B: Add a smaller one only if needed. And the important words there are, only if needed.
+A: When would it be needed?
+B: When there's a real kind of customer the main plan doesn't suit. Say there's a one person business that gets a few questions a week. The full plan might be more than they want.
+A: So a smaller plan could be answers and saved details, with fewer updates.
+B: Something like that. But notice you're guessing. You haven't met that person. So you're allowed to write, maybe a small plan, not yet.
+A: I was ready to invent three tiers with metal names.
+B: Bronze, silver, gold.
+A: Platinum. Diamond. Space diamond.
+B: And the owner of Short Grass Club is standing there holding a rake, wondering what space diamond means.
+A: He just wants to know if it'll answer about hedges.
+B: That's it. Every extra plan is something you have to explain, build, test and remember. You pay for it, not just the reader.
+A: That's a good point. Three plans is three things to keep working.
+B: So one is great, two is fine when there's a reason, three is the ceiling. Step three. Write who each plan is for.
+A: Like a label.
+B: A label in human terms. Not, tier one. More like, for a busy owner who keeps missing questions while out on jobs.
+A: Oh, I'd read that and think, that's me.
+B: That's the goal. The reader shouldn't have to compare rows of checkmarks. They should spot themselves.
+A: And the small one would be, for someone working alone with only a few questions a week.
+B: Good. And here's a test. If you can't say who a plan is for in one sentence, the plan probably shouldn't exist.
+A: That kills space diamond.
+B: Space diamond was never for anyone. Rest in peace.
+A: Alright, here's my doubt. Why not offer full custom work? Tell me what you want and I'll build it. That sounds so friendly.
+B: It does sound friendly. Play it out. Short Grass Club wants a chat that talks about mowing and also tracks their mower repairs.
+A: Sure, I'll figure it out.
+B: Then a florist wants one that designs bouquets. A gym wants one that counts members. What have you got now?
+A: Three completely different things.
+B: Three different things, each with its own bugs. When one breaks, what you learned fixing another doesn't help much.
+A: And if I change something in n8n to fix the florist, I haven't fixed anybody else.
+B: Whereas with one package, you fix a problem once, and you know how to fix it for the next business too. You get better at the same thing again and again.
+A: So it isn't laziness. The repeating is how it gets good.
+B: Yes. Think of a sandwich shop that makes eight sandwiches really well, compared with one that'll cook whatever you describe.
+A: I'm not ordering the described food. That's a gamble.
+B: And you can still be friendly inside a package. Their name, their hours, their services, their tone. That's filling in the package, not building a new product.
+A: So the shape stays the same and the facts change.
+B: That's a great way to say it. Now, mistakes people make. First one, hiding what's extra.
+A: Because it feels awkward to say?
+B: Very awkward. So they leave it vague, and the owner assumes it's all included. Write the extras right under what's included.
+A: Second?
+B: Calling something included without knowing you can do it. If you've never made it work, it doesn't go in the box yet.
+A: That stings a little. I might have been about to include texting.
+B: Has it worked?
+A: It has not been attempted.
+B: Then it lives somewhere else for now. Third mistake, making the small plan so weak that it doesn't do the job. If it can't answer and save, it isn't a plan, it's a teaser.
+A: And the fourth?
+B: Writing the package in builder words. Workflow executions, nodes, triggers. The owner doesn't care. Say, answers questions on your website and sends you the person's details.
+A: Can I ask a real life one? What if someone says, I love it, but I also need this one special thing?
+B: Then you have three honest replies. It's an extra, it's on the later list, or it's not something we do.
+A: And not, sure, no problem.
+B: Not until you've thought about it and talked to Justin. You can say, let me think and get back to you. That's a perfectly grown up sentence.
+A: Let's read the finished sketch for Short Grass Club, so I can hear how it sounds.
+B: Main plan. For a busy owner who misses questions while out on jobs.
+A: That's the who. Then what's included.
+B: A chat on your website that answers from your own facts. It saves the visitor's name and number and lets you know. If it isn't sure, it says so and passes it to you. We update the facts when you send changes.
+A: And extras.
+B: A second language. Connecting to another tool. A large rewrite. Each one talked over first.
+A: That fits on a sticky note. A big sticky note.
+B: And the mowing person can answer yes or no to it. They don't have to build their own plan out of parts.
+A: Oh, that's another trap, isn't it? Pick your own features, tick the boxes.
+B: It looks generous, but you've handed your homework to the customer. They don't know which boxes matter. You do, or you're learning to.
+A: So my job is to make the choice for them, and explain it.
+B: Recommend it. They can still say no. And every combination of boxes would be one more version for you and Justin to test.
+A: How do I know if the sketch is any good?
+B: Read it to someone at home and ask, what do you get, what costs more, and who's it for? If they can answer all three without squinting, you're close.
+A: And if they ask, wait, is updating included?
+B: Then that line wasn't clear. Rewrite the line, don't explain it out loud.
+A: Check question. Why not offer full custom work? Give it a go before we answer.
+A: (pause)
+B: Every custom job is a new product to build and fix. With the same package, you keep the same quality, and you get better at it each time.
+A: Here's your task. Sketch one main Kroverly plan. What's included, what's extra, and who it's for.
+B: Sketch is the word. No fancy design. Three short headings and a few lines under each.
+A: What do I do in the first two minutes?
+B: Write the three headings, then fill in the last one first. Who it's for. One sentence about one kind of owner.
+A: Why that one first?
+B: Because it decides the rest. Once you can see the person with the rake, you know what they need inside, and what's just decoration.
+A: Then included is whatever he can't do without, and extra is whatever he might ask for.
+B: And a blank spot where a price would go, with a note that says, talk to a parent.
+A: Four things to remember. One, three choices at most.
+B: Two, begin with one plan and add a smaller one only when there's a real reason.
+A: Three, say who each plan is for, in words they'd use.
+B: Four, the same package done again and again is how you get good.
+A: And no space diamond.
+B: No space diamond. Go finish the course in the app, and sketch that plan.
+A: Three headings. That's all. See you in the next one.

@@ -1,0 +1,124 @@
+A: Welcome to the Lock In podcast. This course is review your week. We're two AI voices, so our week was mostly this.
+B: A strong week. No notes.
+A: You can't say no notes in the review episode.
+B: Fine. One note. Fewer jokes about ourselves. We'll try next week.
+A: We won't. So, Massi, quick question. What did you do on your project last Tuesday?
+B: Hmm. Something with the workflow?
+A: Which something?
+B: The... fixing kind.
+A: That's about what most of us can manage. The week blurs. And if it blurs, you can't learn from it.
+B: So you hit the same wall again. You stay up late fiddling, or you skip testing and something breaks, and it feels brand new every time.
+A: Surprise, it's the same wall.
+B: That's the course. Twenty minutes of looking back stops you from repeating the same mistakes.
+A: Twenty minutes feels long for remembering.
+B: It's shorter than redoing an evening's work because you didn't save a copy. Again.
+A: Point taken. What's in the twenty minutes?
+B: Three questions. What went well. What didn't, and why. What changes next week.
+A: Let's carry an example through. I'll invent a week. I was building a receptionist for an imaginary bakery.
+B: Great. Tell me your week, messy.
+A: Monday I got the chat answering. Wednesday I changed a bunch of things at once and it stopped saving names. Thursday I looked for the problem till late. Friday I didn't open the laptop.
+B: A very believable week. Step one, what went well?
+A: Nothing, it broke.
+B: Read your own list again. Monday.
+A: Oh. The chat answered. It didn't before.
+B: That's a real win and you walked straight past it. What else?
+A: I did find the problem on Thursday. Eventually.
+B: Two wins. And why did Monday go well?
+A: I did one thing. I changed one part, tested it, then the next part.
+B: Write that down. This question isn't there to cheer you up. It's there so you can do the good thing again on purpose.
+A: So it's not, well done me. It's, what was I doing when it worked?
+B: That. Time of day, size of the task, whether your phone was in the room.
+A: Do small things count as wins? Like, I named my workflow properly.
+B: If it'll help you later, yes. You'll find it in ten seconds, not ten minutes.
+A: I also asked Justin for help instead of staring for an hour.
+B: That's a big one. Write it, and write when you asked. After twenty minutes stuck? Great, that's something you can repeat.
+A: So the wins list is a recipe book.
+B: A very short one, with your own best recipes.
+A: Step two. What didn't, and why. The didn't part is easy. It stopped saving names.
+B: And why?
+A: Because I'm bad at this.
+B: That's not a why. You can't fix bad at this. Try again, like you're describing what a camera saw.
+A: On Wednesday I changed five things and then tested.
+B: And why was that a problem?
+A: When it broke, I didn't know which of the five did it. So Thursday was guessing.
+B: Now that's useful. Keep asking why one more time. Why did you change five at once?
+A: I was excited from Monday. And testing each one felt slow.
+B: There's the real thing. Testing felt slow. So next time you can make testing quicker, maybe with three saved messages you paste in.
+A: I'd never have got there from, I'm bad at this.
+B: Because one is an insult and the other is a clue.
+A: Let me try another. Thursday ran late. Why? Because I kept thinking the next try would fix it.
+B: Oh, everyone knows that one. Just one more try. What could you decide ahead of time?
+A: If I've tried three times and it's still broken, I write down what I tried and stop.
+B: That's a lovely rule. You go to bed, and the note is waiting. Often the answer's easier to see the next day.
+A: Or Justin sees it in a minute.
+B: Which stings slightly and saves you a night.
+A: What about the things that weren't my fault? Like a chaotic day.
+B: Write them. Then ask if there's anything you'd do differently around it. Sometimes yes, like keeping a ten-minute task for busy days. Sometimes no, and you just let it be.
+A: And Friday? I skipped.
+B: Why do you think?
+A: Thursday went late. I was tired and a bit fed up.
+B: So Friday started on Wednesday. That's the sort of thing you only see when you look at the whole week.
+A: Huh. One big change batch cost me two days.
+B: And you'd have blamed Friday on being lazy.
+A: Step three. What changes next week. I'll be more careful.
+B: What would I see you doing?
+A: Looking careful. Squinting.
+B: Make it an action.
+A: I test after every single change.
+B: Much better. And one thing, or two at most. If you promise eight changes, none of them happen.
+A: Even if I found eight problems?
+B: Even then. Pick the one that would have saved the most time. For your bakery week, that's testing after each change.
+A: How would three paste-in messages work?
+B: Keep them in a note. One, what time do you open? Two, do you make birthday cakes? Three, my name's Sam, here's a made-up number. After any change, paste all three.
+A: And check the answers and the sheet.
+B: Both. It takes a couple of minutes, and if something breaks, you know the last change did it.
+A: And I'd have saved my whole Thursday.
+B: Probably most of it. That's a pretty good return on a sticky note.
+A: How do I remember it on Wednesday, when I'm excited again?
+B: Put it where you work. A sticky note that says, one change, one test. And read last week's line before you write this week's.
+A: So next review, I check if I did it.
+B: Yes. That closes the loop. Did I test each change? If yes, keep it. If no, why not? Was it too hard, or did you forget?
+A: When should I do this?
+B: Pick a regular time. Sunday afternoon, say. Before you plan the next week, so the lesson goes into the plan.
+A: And I'd forget what happened by Sunday.
+B: So keep crumbs. Each time you finish working, one line. Fixed greeting. Broke names. Gave up at ten. Then Sunday you're reading, not remembering.
+A: Gave up at ten is very honest.
+B: Honest is the whole point. Nobody else has to read it.
+A: Should I do it with Justin?
+B: Do your own first, then compare one line each. If you both hit the same wall, that's worth fixing together.
+A: But no blaming.
+B: None. You're looking at the week, not putting each other on trial. Ask, what made that easy to get wrong?
+A: What if the same line shows up three weeks running?
+B: Good, you noticed. It means the fix is too big or too vague. Test more often hasn't stuck, so make it smaller. No saving the workflow until the three messages are pasted.
+A: Or maybe I just don't want to.
+B: Could be. Say that, too. Then ask what would make it less annoying. Change the plan, don't just write it louder.
+A: Common mistakes. I already did insulting myself.
+B: And only listing problems. Or only listing wins and feeling lovely. Another one is making it huge, with colours and categories, so you dread it and skip it.
+A: Ten lines is plenty?
+B: Ten short lines. A few for what went well, a few for what didn't and why, one or two for what changes.
+A: What if the week was nothing? I didn't work at all.
+B: Still review it. What went well might be, I slept. What didn't, I didn't open it. Why? Then one small change, like twenty minutes on Monday.
+A: No speech about it.
+B: No speech. A missed week is information too. And if it was a school week that ate everything, that's just true.
+A: Can we hear the bakery one as ten lines?
+B: Chat answers now. Worked well going one step at a time. Found the bug. Names stopped saving. Changed five things before testing. Testing felt slow. Stayed up late. Skipped Friday because tired. Next week, test after each change. Make three paste-in test messages.
+A: And that's it? I could do that.
+B: You could do that before your snack is finished.
+A: Does good news ever hide in the why didn't part?
+B: All the time. In your week, the names broke, but you caught it before anybody real was using it. Nothing's launched, so this is the cheapest time to learn it.
+A: A free lesson.
+B: Well, it cost you a Thursday. Might as well keep the receipt.
+A: Check question. What's the most important line in a review?
+A: (pause)
+B: The one thing you'll do differently. Without it, it's just a diary. A nice diary, but next Wednesday goes exactly the same.
+A: Should the review change if I'm in the middle of a big fix?
+B: No, same three questions, same twenty minutes. Those are often the weeks that teach the most, and the ones you're most tempted to skip.
+A: Because I want to keep fixing.
+B: Fix after. You might spot that you've been digging in the wrong place since Tuesday.
+A: Task. Do a review of last week in ten lines.
+B: Two-minute start. Write the numbers one to ten down a page. Next to one, put anything that worked, even something tiny.
+A: Then keep filling.
+B: Don't go in order if you don't want to. Just save the last line for, next week I will, and finish it with something a camera could see.
+A: Four points. One, find what worked so you can repeat it. Two, why means what happened, not what's wrong with you. Three, change one or two things. Four, read last week's line first.
+B: And be kind to last week's you. That person was doing their best with less information.
+A: Finish the course in the app, and put your ten lines in there. Till next time.

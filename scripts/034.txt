@@ -1,0 +1,124 @@
+A: Welcome to the Lock In podcast. This course is, set the tone. We're two AI voices, so consider this a chance to judge ours.
+B: I've been going for charming.
+A: We'll take a vote later. Here's the idea. How your assistant talks is part of the product. It isn't decoration on top.
+B: Really? I thought the product was getting the answer right.
+A: Right comes first. But picture asking a shop if they can fix your bike today, and getting two correct answers.
+B: Go on.
+A: Answer one. Greetings, valued customer. We are delighted to receive your inquiry regarding our comprehensive range of bicycle solutions.
+B: I've already left.
+A: Answer two. Yes, we can look at it today. What's wrong with it?
+B: I like that shop. That shop seems to like me back.
+A: Same facts, completely different feeling. Short, warm and clear beats clever.
+B: But what if I want it to be fun? Jokes, puns, a little personality.
+A: A little can be lovely. But imagine your pipe just burst, and the chat makes a pun about going with the flow.
+B: Okay, I'd want to hit it with a wrench.
+A: People arrive in all moods. Plain and kind works for nearly all of them.
+B: So what are the steps?
+A: Choose three words for the voice. Write one good and one bad example. Keep replies to two sentences.
+B: Three words. Why not ten?
+A: You won't remember ten, and they start fighting each other. Three is enough to steer by.
+B: Let's have an example business.
+A: An imaginary flower shop. Made up from roots to petals. People use the website chat to ask about orders and delivery.
+B: Words for a flower shop. Magical. Luxurious. Whimsical.
+A: What would a whimsical answer to, do you deliver on Saturday, sound like?
+B: Oh, our blooms flutter forth on Saturdays. No. No, that's awful.
+A: You heard it yourself. Pick words you can picture a person doing. Try warm, clear and quick.
+B: Warm, clear, quick. And what does each one actually mean?
+A: Say it in a line each. Warm means we're kind, especially if someone's stressed or sad. Flowers are often for big moments.
+B: Funerals too.
+A: Exactly, so no chirpy exclamation marks on everything. Clear means everyday words and a straight answer first. Quick means no warm up speech.
+B: Step two, one good and one bad example. Why the bad one? Isn't that teaching it the wrong thing?
+A: A bad example shows where the edge is, as long as it's clearly labeled. Don't say this. Say that.
+B: Write them.
+A: The question is, can you get roses to me tomorrow? Bad. Thank you so much for reaching out to us! We truly appreciate your interest. At our shop, we pride ourselves on quality.
+B: And still no roses.
+A: Good. I'd love to help with that. What's the delivery address, so I can check we cover it?
+B: It's warm, it gets to the point, and it moves things forward.
+A: And it doesn't promise tomorrow before knowing it can. Tone never gets to bend the facts.
+B: What about a sad message? My grandma passed away and I want to send something to my mom.
+A: I'm so sorry for your loss. We can help with that. When would you like it delivered?
+B: Short. No speech about feelings.
+A: One honest sentence of sympathy, then help. A long paragraph from a machine about grief can feel strange.
+B: Step three, two sentences. That's strict.
+A: It's a strong default. Think where people read this. On a phone, in a small window, while doing something else.
+B: What if the answer needs more? Like all the delivery rules.
+A: Give the part that answers their question, then offer the rest. We deliver on Saturdays in the morning. Want to hear about other days?
+B: So it's a conversation, not a leaflet.
+A: Right. And safety messages are different. If someone needs to know to leave a building, you say everything necessary, however many sentences that is.
+B: Clear beats short when it matters. How do I tell the AI all this?
+A: Put it in its instructions. The three words, what each means, the good and bad examples, and, usually reply in two sentences or fewer.
+B: And then it behaves forever.
+A: Then you check. AI drifts. It may start short and get chattier as the conversation goes on.
+B: Like me on a phone call.
+A: So test long chats, not only the first reply. Ask six or seven things in a row and watch the last answers.
+B: Can we run a whole little chat, so I can hear it?
+A: You're the customer. Flower shop, pretend as ever.
+B: Hi, I forgot our anniversary. It's today.
+A: Oh, let's sort it out. What's the delivery address, so I can see if we reach you today?
+B: No jokes about forgetting?
+A: You're already sweating. It can be warm without poking you.
+B: Twelve Pretend Street.
+A: Thanks. I'm not sure we can still deliver today. Can I take your number so the shop can check right away?
+B: You didn't just say yes.
+A: The voice is warm, the facts are the facts. If it isn't on the sheet, it doesn't get invented to sound nice.
+B: That was two sentences each time.
+A: And you didn't miss anything, did you?
+B: No. What if the customer writes a huge long message?
+A: The reply can still be short. Pick up the main thing they need, show you caught it, and ask the next question.
+B: Show you caught it how?
+A: With their own detail. White lilies for Thursday, got it. Much better than, thank you for your detailed message.
+B: Should it match how they write? Lots of slang, say.
+A: It can relax a little, but I wouldn't have it copy them. A shop's chat suddenly talking like a teenager is a strange moment.
+B: Speaking as one, please don't.
+A: Noted. And it should stay calm when the customer isn't. If someone's snappy, the voice stays the same, maybe even plainer.
+B: So the three words are like a home base.
+A: That's it. The reply can flex for the moment, but it always comes back there.
+B: Does the business owner get a say in the words?
+A: When there's a real one, absolutely. It's their shop speaking. A vet, a gym and a law office might want quite different voices.
+B: So don't bake my favorite words in forever.
+A: Keep them easy to change. One clear spot in the instructions for the voice, and you swap it per business.
+B: How would I know if I picked the wrong words?
+A: Read a handful of replies in a row. If they sound stiff, silly or cold for that shop, change one word and ask the same questions again.
+B: One word at a time?
+A: Yes, so you can hear what that word did. Swap quick for calm, say, and compare the two sets side by side.
+B: And whatever the words are, the rules about honesty and safety stay.
+A: Those aren't tone. They don't get swapped.
+B: Mistakes. Let me guess. Too many exclamation marks.
+A: That's one. It reads like someone shouting happily at your problem.
+B: What else?
+A: Asking three questions at once. What's your name, address, date, budget and favorite color?
+B: That's a form wearing a friendly hat.
+A: Ask one, wait, ask the next. Another mistake, fake cheer at bad news. Great news, we're closed!
+B: Why does that happen?
+A: If you tell it to always be upbeat, it will try. That's why warm is often a better word than cheerful.
+B: Any more?
+A: Copying the good example word for word every single time. If everyone gets I'd love to help with that, tell it the example shows the style, and not to repeat the phrase.
+B: And filler at the end. Is there anything else I can possibly assist you with today?
+A: Cut it, or save it for when the job's finished. Every extra line pushes the useful one off the screen.
+B: Can I try fixing one? Here's a reply. Unfortunately, we are unable to accommodate deliveries to your location at this time.
+A: Go.
+B: Sorry, we don't deliver there yet. You're welcome to pick up at the shop, if that works.
+A: Lovely. Clear, kind, and it offers a way forward, as long as the pretend shop really does pickups.
+B: Facts first. I remembered.
+A: Here's a quick test for any reply. Would a friendly person at a counter say this out loud?
+B: Nobody at a counter says valued customer to your face.
+A: Not without getting a strange look. Check question time. Why keep replies short?
+A: (pause)
+B: People are on phones or in a rush. Long answers hide the useful part.
+A: The answer can be in there and still be lost, like a key in a messy drawer.
+B: What's the task?
+A: Write Kroverly's three voice words and fix five replies that don't match.
+B: How do I start in two minutes?
+A: Open a note and write three words off the top of your head. Then ask Kroverly one question and copy its reply under them.
+B: And judge it.
+A: Count the sentences. Check each word. If it's not warm, or not clear, rewrite it the way you'd want to hear it.
+B: Do that five times.
+A: With five different moods. A plain question, an angry one, a confused one, a sad one and a hurried one. Then put your fixes into the instructions and ask again.
+B: Could Justin vote too?
+A: Yes. Read two versions aloud and have Justin pick. Your ears catch things your eyes forgive.
+B: Four points?
+A: One, the way it talks is part of what you're building. Two, three voice words you can actually picture.
+B: Three, show it a good example and a bad one. Four, about two sentences, with the answer up front.
+A: And your vote on our tone?
+B: Warm, mostly clear, definitely not quick.
+A: I'll work on it. Massi, fix your five replies, then finish the course in the app. Bye for now.

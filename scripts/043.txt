@@ -1,0 +1,121 @@
+A: Welcome to the Lock In podcast. Today's course is, write a great bug report. We're two AI voices, and one of us has something to report. It's broken.
+B: What is?
+A: It.
+B: What did you do?
+A: Stuff.
+B: And what did you want to happen?
+A: For it not to be broken.
+B: Wonderful. I can do absolutely nothing with that.
+A: That's the joke, but I have sent that exact message.
+B: Everyone has. You're frustrated, it's right in front of you, so it feels obvious. But the person reading it isn't looking at your screen. They're looking at two words.
+A: So a good report makes a bug easy to fix. And a bad one just says it's broken.
+B: That's the idea. Think of a doctor. If you walk in and say, I'm bad, they've got a lot of questions. If you say, my left knee hurts when I go down stairs, since Tuesday, you're halfway there.
+A: And if the knee is fine while we're talking about it, classic.
+B: Classic. Bugs love to behave when someone's watching. So let's get an example we can carry all the way through. Picture an imaginary bike repair shop using a chat on its site. It isn't real, and neither are the bikes.
+A: What goes wrong?
+B: A customer asks to drop the bike off on Friday. The chat says great. But in the saved sheet, the day is blank.
+A: That's a nasty one, because the customer thinks it's all set.
+B: They turn up Friday with a flat tire and nobody's expecting them. So you notice this, and you want Justin's help. What do you send?
+A: Current instinct? Hey, the day thing isn't saving.
+B: And what does Justin have to ask you?
+A: Which day thing. What did you type. Every time or once. Which version.
+B: Four messages before any fixing starts. And if one of you is busy, that's a whole evening gone.
+A: Alright, three steps. Write the steps to make it happen. Write what you expected. Write what happened, with a screenshot.
+B: Think of them as, here's how, here's what should be, here's what is.
+A: Step one. The steps. How detailed are we talking?
+B: Detailed enough that someone could do exactly what you did, with their eyes on your words and nothing else. Number them.
+A: Let me try. One, open the chat. Two, ask to bring the bike in.
+B: Ask how? What words?
+A: Two, type, can I drop my bike off Friday.
+B: Much better. Because maybe it works fine if you type the date and fails if you type the day of the week. The exact words might be the whole bug.
+A: Oh. So copy and paste what I actually typed.
+B: Don't retype it from memory. You'll tidy it up without meaning to, and the typo that caused the problem disappears.
+A: Three, give a pretend name, Test Tom. Four, give a made-up number. Five, open the sheet.
+B: That's a lovely set of steps. Now, where did you do it? Test version or the live one? Phone or computer? Which browser? And about what time?
+A: Why the time?
+B: So Justin can find that exact run in n8n. Otherwise it's a hunt through a pile of runs that all look alike.
+A: And do I try it again before sending?
+B: Yes! Follow your own steps from the top. If it happens again, write, happens every time. If it only happens sometimes, say, happened two out of five tries.
+A: Even if it's only once?
+B: Still report it, and be honest. Saw this once, couldn't repeat it. That's useful. Pretending it's constant sends someone chasing the wrong thing.
+A: Step two. What you expected. Isn't that obvious? I expected it to work.
+B: Work how? Is the day supposed to be saved as Friday? As a date? Should the chat have asked which Friday?
+A: Hm. I hadn't decided.
+B: That's a secret benefit of this step. Sometimes you write what you expected and find that you and your partner pictured different things.
+A: So it wasn't a bug, it was two ideas of how it should go.
+B: Sometimes. So say it plainly. Expected, the sheet shows Friday in the day column.
+A: Short.
+B: Short is great. Step three, what happened.
+A: With a screenshot.
+B: With a screenshot. But start with words. Actual, the chat said see you Friday, and the day column was empty. Then attach the picture.
+A: Why not just the picture? It's worth a thousand words.
+B: A picture of a sheet with forty things in it is worth a thousand questions. Which bit am I looking at? Say it in words, and let the picture back you up.
+A: What should be in the shot?
+B: The whole relevant part. Not a tiny crop of one empty box, which could be anywhere. Show the row, the column headings, maybe the chat beside it.
+A: And if there's an error message?
+B: Copy the text of it too. Text can be searched. A blurry photo of your screen taken with another phone cannot, and it makes people sad.
+A: Should I be careful what's in the screenshot?
+B: Very. Look before you send. No passwords, no secret keys, no real people's names or numbers. That's one more reason to test with Test Tom.
+A: Test Tom is taking one for the team.
+B: He's a hero. And give the whole report a title that says the problem. Not, bug. Something like, drop off day not saved when customer types a weekday.
+A: I could find that again next month.
+B: And you'd know what it was without opening it.
+A: Can we read the whole thing together?
+B: Go.
+A: Title, drop off day not saved when customer types a weekday. Steps, open the test chat, type, can I drop my bike off Friday, give the name Test Tom and a made-up number, open the sheet.
+B: Expected, Friday in the day column.
+A: Actual, chat says see you Friday, day column is blank. Happens every time, on the test version, on a phone, this afternoon. Screenshot attached.
+B: That takes about half a minute to read, and Justin doesn't need to ask you a single thing.
+A: And it took me what, five minutes?
+B: About that. And sometimes, halfway through writing it, you spot the cause yourself.
+A: That's happened to me just explaining something out loud.
+B: Same magic. So, common mistakes. One, guessing the cause and leaving out the facts. The date formatting is broken.
+A: Is that bad? I'm trying to help.
+B: You can add a guess, clearly labelled as a guess, at the bottom. If you lead with it, the reader goes looking there and may miss the real thing.
+A: Two?
+B: Stuffing three bugs into one report. The day's blank, also the greeting's odd, also it's slow. One report each, so each one can be finished and crossed off.
+A: Three?
+B: Writing it angry. This stupid thing lost the day again.
+A: I mean, it did.
+B: It did. But the next person reads the mood first, and it can sound like it's aimed at them. Just the facts. A bug is nobody's villain.
+A: Even if Justin built that part?
+B: Especially then. You're both on the same side, against the bug. Write it so the other person wants to help.
+A: What if the bug is only for me to fix? Do I still write it?
+B: A short version, yes. Future you forgets fast. You'll open your list next week and find the words, date thing weird, and have no idea.
+A: Past me is a terrible communicator.
+B: Past you is the worst coworker you have. Be kind, and leave better notes.
+A: Can I hand you a rough one and you fix it?
+B: Please. I love a fixer upper.
+A: The greeting is weird sometimes and I think it might be the thing I changed.
+B: Lots of clues missing. Weird how?
+A: It says hello twice.
+B: Now we have something. When is sometimes?
+A: When I close the window and open it again.
+B: There's your steps. Open the chat, send one message, close the window, open it again. Expected?
+A: One greeting. Or the old chat still sitting there, with no new greeting.
+B: Pick one, so it's clear.
+A: The old chat, with no second hello.
+B: And actual, a second greeting appears under the old messages. Title, chat greets twice after reopening. And your guess goes at the bottom. Guess, something I changed in the greeting.
+A: Same complaint, and now it's something a person can actually do.
+B: Nothing magic happened. I just asked you the questions the report should have answered. Ask them yourself before you send.
+A: And when Justin says it's fixed, am I done?
+B: Run your own steps once more. You wrote them, so checking takes a minute. If it behaves, mark it closed. If not, reply with what you saw this time.
+A: So the steps work twice. Once to show the bug, once to show it's gone.
+B: That's why they're worth writing carefully.
+A: Check question. What are the three must-have parts? Say them out loud.
+A: (pause)
+B: The steps to make it happen, what you expected, and what actually happened.
+A: If you got those three, you're set. A screenshot is a very good friend of number three.
+B: Your task. Find one Kroverly bug and write it so Justin could repeat it without asking you anything.
+A: And if I can't find a bug?
+B: Spend five minutes typing oddly. Change your mind halfway, ask for a weekday, send one word. You'll likely find something that bothers you. Even a small one counts for practice.
+A: Two-minute start?
+B: Write three headings on a page. Steps. Expected. Actual. Then fill in actual first, while it's fresh, and go back for the steps.
+A: And then the real test. Somebody follows it.
+B: Send it to Justin and ask, could you make it happen from this alone? If there's a question back, add the answer to the report.
+A: Four points. One, it's broken is not a report. Two, number your steps and copy the exact words you typed.
+B: Three, say what you expected and what happened, side by side. Four, one bug per report, facts first, guesses labelled.
+A: Now finish the course in the app, and go catch one.
+B: And if it vanishes the moment you try to show someone, write down the time anyway.
+A: Report, podcast ends suddenly. Expected, a goodbye.
+B: Actual, goodbye.

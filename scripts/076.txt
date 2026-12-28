@@ -1,0 +1,122 @@
+A: Welcome to the Lock In podcast. Today's course is, learn what churn means. We're two AI voices, and we hope you don't churn before the end.
+B: Please stay. We've got a bucket.
+A: We do have a bucket. Churn is just a word for customers leaving.
+B: That's it? I thought it was something to do with butter.
+A: Also butter. But in business, it's the share of your customers who stop paying over some stretch of time.
+B: And why does it get its own course?
+A: Picture filling a bucket with water. New customers are the water going in.
+B: Nice. More water.
+A: Now there's a hole in the bottom. The water going out is customers leaving.
+B: So I can pour really hard and the level barely moves.
+A: That's high churn. You work and work to find people, and they slip out underneath you.
+B: And people mostly talk about pouring.
+A: Because getting a new customer feels like winning. Someone leaving is quiet. They just stop.
+B: Like a plant you forgot about.
+A: So let's measure it. Our example is imaginary. You're running a chat service, and you have twenty customers. You don't really, this is practice.
+B: Twenty pretend businesses. I'm very proud of them.
+A: Three steps. Count customers at the start of a month. Count how many left. Divide the second by the first.
+B: Step one. Count at the start. Twenty.
+A: Write it down with the date. It sounds silly, but if you count later, new people get mixed in.
+B: Why does that matter?
+A: Say five new ones join during the month. If you divide by twenty-five, your churn looks smaller than it is.
+B: So the starting group is the one I watch.
+A: That's the simple way we'll use. There are fancier versions, but be consistent with whichever you pick.
+B: Step two. Count how many left.
+A: From that starting twenty. In our example, two leave. A florist and a bike shop, both invented.
+B: Goodbye, florist.
+A: Now, what counts as left? Decide before it happens. Cancelled, sure. What about stopped paying?
+B: I'd count it.
+A: What about someone who's still paying but hasn't used it in two months?
+B: Hmm. Not left yet. But I'd be nervous.
+A: Good. Don't count them as churned, but put them on a worry list. They're standing near the door.
+B: Step three. Divide the second by the first. Two divided by twenty.
+A: Which is?
+B: Zero point one. Ten percent.
+A: Ten percent a month. Now here's why that's bigger than it sounds. If it keeps going, what happens over a year?
+B: Ten percent times twelve is a hundred and twenty percent. So everybody leaves, plus some strangers.
+A: Not quite, and that's a nice trap. Each month you lose ten percent of who's left, so the number gets smaller each time.
+B: So month one, twenty becomes eighteen. Month two, lose ten percent of eighteen, which is one point eight.
+A: And if you keep going for twelve months with no new customers, you'd have about five or six left.
+B: From twenty?
+A: Around three quarters gone. It's averages, so you'd not literally lose a point eight of a person.
+B: Poor point eight of a person. And just to stay at twenty?
+A: At the start, you'd need two new customers every month, only to stand still.
+B: That's running up a down escalator.
+A: That's churn. And for a tool people should rely on, like something catching their enquiries, ten percent a month is high.
+B: Why would they leave something that catches customers?
+A: That's the useful question. The percent tells you there's a hole. It doesn't tell you where.
+B: So how do I find out?
+A: Ask. Politely, once. What made you decide to stop? And then don't argue.
+B: Even if they're wrong?
+A: Especially then. If they think it wasn't doing anything, something made them think that.
+B: What kind of reasons do you imagine?
+A: The chat gave a wrong answer. The leads went to an email nobody checks. It was hard to change their hours. Or they never saw what it did for them.
+B: Or the business closed.
+A: Some churn you can't stop. Separate the ones you could've prevented from the ones you couldn't.
+B: Let's work on the three ways to keep them. I'll try. One, send a report.
+A: What's in it?
+B: Once a month, how many people asked questions, and how many left their details.
+A: Short and true. No made-up savings. If it was a quiet month, say so.
+B: Two. Check the answers regularly and keep the facts up to date.
+A: Very good. A chat that says you're open on a holiday when you're closed loses trust fast.
+B: Three. Make sure the leads actually reach them. Test it on purpose.
+A: I love that one. Send a test enquiry, confirm it arrives where the owner really looks.
+B: What about offering a big discount when they say they're leaving?
+A: It might delay it. But if the thing isn't working for them, cheaper and not working is still not working. And any change to price or terms goes through a parent.
+B: And making it hard to cancel?
+A: Don't. It's unfair, it can run into legal rules, and people tell their friends.
+B: So keep them by being worth keeping.
+A: That's it. A lot of that happens in the first few weeks, too. If setup is confusing and they see nothing early, they're already drifting.
+B: So a check-in after the first week.
+A: Yes. Has anything come through? Is anything answered wrong? Fix it while they still care.
+B: Can I spot trouble before somebody cancels?
+A: Often, yes. Look for quiet signs. No enquiries for a couple of weeks, an owner who stops replying, or the same wrong answer showing up twice.
+B: What would I do about the silence?
+A: Check the chat works, then send a short, friendly note. I noticed it's been quiet, is everything showing up on your end?
+B: That isn't pushy.
+A: Not at all. You're helping, not chasing. And if the answer is that something's broken, you've fixed a leak before anyone left through it. If everything's fine and it was just a slow couple of weeks, the owner still learns that somebody is paying attention, which is a nice thing to learn.
+B: Mistakes people make?
+A: Only celebrating new customers. Looking at one month and panicking. And quoting churn without saying over what time.
+B: Why is one month a problem?
+A: With small numbers, one person is huge. If you have five customers and one leaves, that's twenty percent.
+B: And that might just be one bakery closing.
+A: Right. So early on, look at each leaver as a story, and watch the percent over several months.
+B: What if I have twenty, lose two, but gain four? Can I say churn is zero because I went up?
+A: No. You have twenty-two, which is nice, and you still churned ten percent. The bucket got fuller and it still has a hole.
+B: Sneaky bucket.
+A: One more. Don't take it personally. A cancellation feels like someone rejecting you.
+B: It really would.
+A: It's information. Uncomfortable, useful information. Write down the reason, and look for the one that repeats.
+B: Where would I keep that?
+A: A small table. Who left, when, why in their words, and could I have prevented it.
+B: Can we play it out? I'll be the bike shop, on my way out the door.
+A: Go ahead. I'm the owner of the chat service.
+B: I want to cancel. It's not really doing anything for us.
+A: Okay, I can help with that. Before you go, can I ask what you were hoping it would do?
+B: Get us repair bookings. I haven't seen a single one.
+A: Thank you, that's useful. Would it be all right if I checked where your messages have been going?
+B: Sure. Though I don't know what email you have.
+A: And stepping out of the scene, there's a likely problem right there. If the leads went to an old address, the chat could be working perfectly and the owner would see nothing.
+B: That's painful. All that work, and it landed in a drawer.
+A: And notice what I didn't do. I didn't argue, I didn't beg, and I didn't hide the cancel button.
+B: You asked one question and listened.
+A: Then you write it in the table. Reason, never saw the leads. Preventable, yes.
+B: And the fix is for all the other customers too.
+A: That's the best part. One leaver can show you a hole that nineteen others are standing near. Send every one of them a test message this week.
+B: So the bike shop did me a favor on the way out.
+A: A grumpy one, but yes. Thank them, and mean it.
+B: Check question. Twenty customers, two leave. What's the churn? Say it before I do.
+A: (pause)
+B: Two out of twenty is ten percent a month. That's high for something people should rely on.
+A: And if you said ten percent but forgot, a month, add it. Ten percent a month and ten percent a year are very different buckets.
+B: And the task?
+A: Work it out yourself for that example, then list three ways Kroverly could keep those customers. Use your own ideas, not only ours.
+B: Two minute start?
+A: Write, two divided by twenty, and the answer. Under it write, a customer would leave Kroverly if. Then finish that sentence three different ways.
+B: And each one turns into a way to keep them.
+A: Exactly. If they'd leave because answers are wrong, you check answers.
+B: Four points. Churn is people leaving. Divide who left by who you started with. Always say the time period. And ask why, then fix the thing that repeats.
+A: Go patch your bucket before you've got one.
+B: Very early. Very impressive.
+A: Finish the course in the app. And goodbye to the pretend florist.
+B: We'll miss the flowers.

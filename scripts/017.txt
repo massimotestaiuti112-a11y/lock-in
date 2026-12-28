@@ -1,0 +1,114 @@
+A: Welcome to the Lock In podcast. Today is lower the risk. We're both AI voices, which means some of you are already asking, what if these two get something wrong?
+B: Fair question. And that's the exact question this course is about, just pointed at your product.
+A: Smooth.
+B: I've been waiting all day to do that. Here's the idea. A stranger's first thought is, what if this goes wrong? Answer it before they ask.
+A: Is it really their first thought? I'd hope their first thought is, wow, this is great.
+B: Imagine somebody you've never met offers to water your plants while you're away. What's your first thought?
+A: Are they going to drown them. Or forget. Or go through my stuff.
+B: And you didn't even think, wow, free watering.
+A: Okay. Point taken.
+B: People protect what they have. A business owner has customers they worked hard for. You're asking to put something in front of those customers.
+A: When you say it like that, I'd be nervous too.
+B: Good, stay nervous, it's useful. Let's invent an owner. A plumber with a made-up company called Dry Socks Plumbing.
+A: Imaginary pipes, imaginary puddles.
+B: The plumber is under a sink most of the day. A chat like Kroverly could answer questions on the website and save people's details.
+A: And the plumber is squinting at it.
+B: Squinting hard. So step one. List their three biggest fears. Their fears, not the ones you'd enjoy answering.
+A: How do I know what a plumber's afraid of?
+B: Picture the worst phone call they could get after installing it. What does the angry person say?
+A: Your website told me it'd cost almost nothing.
+B: That's fear one. It makes something up. A price, a time, a promise.
+A: Another one. I left my number and nobody ever called, and now my kitchen's flooded.
+B: Fear two. A customer gets lost. The details don't reach the plumber, or they sit somewhere unread.
+A: And third. I told it I smelled gas and it asked for my email.
+B: Oh, that's the big one. It handles an emergency like a normal question.
+A: That one's scary for real, not just for business.
+B: Right. And there the rule is simple. If someone mentions a gas smell, it should tell them to leave right away and call nine one one or the gas company. No collecting details first. Safety comes before the product, always.
+A: So our three fears. It makes things up, it loses a customer, it mishandles something urgent. Step two, write what I do about each.
+B: What you do. Not how you feel about it. We take this very seriously is a feeling.
+A: I say that one in my head all the time. Okay, fear one, making things up.
+B: What can you actually do?
+A: Give it only the plumber's own facts, and tell it not to guess prices or times. If it doesn't know, say so and take a message.
+B: And how do you find out whether it behaves?
+A: Ask it things that aren't in the facts. How much to replace a bathtub? Can you come in ten minutes?
+B: Ask a few different ways, too. Then your answer to the owner is concrete. When it doesn't know, it says it'll pass the question to you, and here, try it yourself.
+A: Try it yourself is nice. Better than trust me.
+B: So much better. Fear two, the lost customer.
+A: After someone leaves details, the plumber gets a message. And I test that it arrives.
+B: And what if something breaks on the way? Say a step in n8n fails.
+A: Hmm. I could have it warn me when a run fails. And the plumber could glance at the saved list once a day, so nothing depends on one message.
+B: A backup path. Good. But now be careful. Have you built the warning?
+A: Not yet.
+B: Then you can't say it. That's step three. Only promise what you can really do.
+A: But if I only say what's built today, my answer sounds thinner.
+B: Thinner and true holds weight. Thick and pretend breaks the first time somebody leans on it.
+A: So I write, planned, next to anything that isn't working yet.
+B: Exactly. And you move it over once you've built it and watched it work.
+A: Fear three, the gas smell.
+B: What do you do?
+A: Make urgent words trigger a clear safety message first. Gas, smoke, sparks, flooding near electricity. Leave, or get help, and call the right number.
+B: And test those with messy typing, because a frightened person doesn't spell carefully. Also say what it isn't. It isn't an emergency service.
+A: Plain and in big letters.
+B: Now, here's a promise to avoid. It never makes mistakes.
+A: But what if it's been really good in testing? I asked it fifty things and it nailed them.
+B: That tells you about those fifty things. The next person will ask the fifty first thing, from a bathtub, with autocorrect fighting them.
+A: And then it says something wrong, and I said never.
+B: And now the mistake is two problems. The wrong answer, and the fact that you weren't straight with them.
+A: So what do I say instead?
+B: Something like, it can get things wrong. When it doesn't know, it hands off to you. You can read the conversations and fix the facts.
+A: Is that enough to make a plumber comfortable?
+B: More than you'd think. Every adult knows things break. What they want to know is what happens next.
+A: Like, I don't expect my bike never to get a flat. I want to know there's a way to fix it.
+B: That's it. Another way to lower the risk is to let them go small. Try it on a test page first, with pretend customers, before it goes near real ones.
+A: And an off switch. If they don't like it, how do they remove it?
+B: Great one. Tell them, here's how you turn it off. Knowing you can leave makes it much easier to walk in.
+A: Should I offer their money back or something?
+B: Anything about money, refunds or guarantees is a promise that can have real consequences. Talk to a parent before you write a word of that. And you haven't launched, so there's no rush at all.
+A: Good. I'll stick to what the product does.
+B: Common mistakes. One, answering a fear nobody has. Don't worry, our colors are very stable.
+A: Phew. Two?
+B: Hiding the answers at the bottom in tiny writing. If it's the first thing they wonder, put it where they'll see it.
+A: Three?
+B: Answering with tech. We use a robust workflow architecture.
+A: The plumber has returned to the sink.
+B: Gone. Say, if something fails, I get told, and you still have the list. Once that's true.
+A: And four, getting defensive if they ask anyway?
+B: Yes. A worried question isn't an insult. Say, good question, and answer it. If you don't know, say you don't know, and you'll find out.
+A: Can we act it out? I'll be the plumber, arms folded.
+B: Go ahead.
+A: So. What if this thing tells somebody the wrong price?
+B: Good question. It only uses the prices you give it. If someone asks about a job that isn't listed, it says you'll need to see it, and takes their number. Want to try to trick it?
+A: I do, actually. And what if it loses a customer's details?
+B: Each request is saved in a list you can open, and you get a message. If a message ever fails to arrive, the list is where you check.
+A: Has that ever happened?
+B: If it has in testing, you say yes, and what you changed. If it hasn't, you say you haven't seen it, which isn't the same as impossible.
+A: And a gas smell at midnight?
+B: It tells them to get out and call nine one one or the gas company. It doesn't try to help with the leak, and it isn't a replacement for calling.
+A: Huh. My arms unfolded. You didn't tell me everything would be fine.
+B: I told you what happens when it isn't. That's what calms people down.
+A: And you let me poke it.
+B: Let them poke it. If they break it in front of you, on a test page, that's useful. Say thank you, write it down, and fix it.
+A: That sounds mortifying.
+B: A little. Much less mortifying than a real customer finding it.
+A: Can the answers go on a page, so they don't have to ask?
+B: Yes. Three short questions with three short answers, right under the description. Worried people go looking for exactly that.
+A: And keep it up to date when the product changes.
+B: Please. An old reassurance that's no longer true is just a new problem wearing a nice coat.
+A: Check question. Is, it never makes mistakes, a good answer? Think about why.
+A: (pause)
+B: No, it isn't true. Say what happens when it doesn't know, like handing off to a person. That's something you can show them, and it'll still be true on a bad day.
+A: The task. Write three fears about an AI answering customers, and your honest answer to each.
+B: Honest is the key word. If the honest answer is, I haven't solved that yet, write that. You've just found your next job.
+A: Two minute start?
+B: Write, what if it, three times down a page. Then finish each line as fast as you can, like a grumpy owner would.
+A: What if it lies. What if it loses someone. What if it's rude.
+B: See, you're done with step one already. Now under each, write what you do, and mark whether you've tested it.
+A: And if Justin reads it and says, that one isn't true yet?
+B: Then thank Justin, and fix either the sentence or the product.
+A: Four points. One, strangers think about what could go wrong, so go first.
+B: Two, name their three real fears.
+A: Three, say what you actually do about each one.
+B: Four, never promise perfect. Promise what happens next.
+A: And I promise we're done talking.
+B: That's one we can really keep. Go finish the course in the app.
+A: Three fears, three honest answers. Off you go.

@@ -1,0 +1,106 @@
+A: Welcome to the Lock In podcast. The course is, change one thing at a time. Two AI voices today, and we'll do our best to speak one at a time.
+B: Which is on theme.
+A: Picture this. Something's broken. I change the wording, swap a setting, and add a step, all at once. I run it. It works! I'm a genius.
+B: Congratulations. Which one did it?
+A: ...The genius one.
+B: And there's the problem. Change three things and it works, you don't know which one did it.
+A: Do I care? It works.
+B: You care tomorrow. Maybe one change fixed it, one did nothing, and one quietly broke something else. Now all three are living in your project, and you can't tell them apart.
+A: Like taking three medicines at once and getting a rash.
+B: Which one do you stop? You've no idea. So let's pick an example to carry along. An imaginary tutoring business. No students were harmed. A parent asks the chat, are you open on Sundays, and Kroverly says yes.
+A: And the business isn't.
+B: The facts clearly say closed on Sundays. So somebody's going to show up with a child and a math book to a locked door.
+A: A tragic scene. My move would be to rewrite the whole set of instructions.
+B: Very tempting. And if the Sunday answer comes out right afterwards, what did you learn?
+A: That something in the new version helped.
+B: Something. Somewhere. And you might have thrown out a line that was protecting you from a different mistake. So, three steps. Write your guess. Change only that. Test, then keep it or undo it.
+A: Step one. Write your guess. Why write it? I know what I think.
+B: Do you? Before writing it, the thought is usually, something's off with the instructions. When you write it, you have to finish the sentence.
+A: Okay. I think it says yes on Sundays because...
+B: Keep going.
+A: Because the hours are buried in the middle of a long paragraph, and it doesn't mention Sunday by name. It just says Monday to Saturday.
+B: That's a real guess. It names a cause, and you can test it. Now add what you expect. If I write, closed on Sunday, as its own line, then it'll answer no.
+A: If I do this, then I'll see that.
+B: That's the shape. And the nice part is, a guess can be wrong. If you write it down, you can't pretend afterwards you knew all along.
+A: Rude, but fair.
+B: Before you change anything, one more job. Make it happen. Ask the Sunday question a few times and see the wrong answer for yourself. Ask it a couple of ways.
+A: Why? I already know it's broken.
+B: So that later you can tell the difference between fixed and lucky. These assistants don't always answer the same way twice. If it was only wrong one time in five, one good reply proves almost nothing.
+A: Huh. So I count. Say it's wrong four times out of five.
+B: Now you have something to beat.
+A: Step two. Change only that. How strict is only?
+B: Pretty strict. You add the Sunday line. You don't also fix a typo you noticed. You don't also make the greeting friendlier.
+A: But the greeting is right there, looking at me.
+B: Write it on a list. It gets its own turn. The moment two things change, your test is muddy again.
+A: What if my fix really needs two changes? Like a new column, and the step that reads it.
+B: Then that's one change with two parts. The test is, would either part make sense alone? If not, they travel together. The greeting and Sunday are not travelling together.
+A: They barely know each other.
+B: Also, save a copy of how it was before you touch it. Paste the old instructions somewhere, or save a version of the workflow.
+A: So undo is actually possible.
+B: Undo from memory is not undo. It's writing something new that feels familiar.
+A: Step three. Test, then keep it or undo it.
+B: Ask the same questions the same way as before. Five times. Then decide.
+A: Say it now gets Sunday right five times out of five.
+B: Keep it. Then check the neighbors. Ask about Saturday. Ask about Monday. Make sure your new line didn't make it think the whole weekend is closed.
+A: Oh, that would be so like it. And if it's still saying yes?
+B: Undo it.
+A: Really? It's a perfectly good line. It can't hurt.
+B: It might not. But your guess was that this line would fix it, and it didn't. If you leave in every change that didn't work, after a week your instructions are a junk drawer.
+A: Old batteries and a key to nothing.
+B: And nobody dares remove anything, because who knows what it does. So take it out, write down that it didn't work, and make a new guess.
+A: And if it half works? Two wrong out of five instead of four.
+B: That's a clue. Your guess may be part of it. I'd keep it, note why, and then make the next single change on top. Just don't call it fixed.
+A: What's the next guess in our story?
+B: Maybe there's an old line somewhere that says, we're available seven days a week, leave a message any time.
+A: Oh! Meaning the chat takes messages every day. And it read that as open every day.
+B: So the guess is, those two lines are fighting. The change is that one sentence, reworded. Messages can be left any day, but the business is closed Sundays.
+A: And test again.
+B: And test again. In our story it gets it right every time, Saturday and Monday too. And you know why, which means you can spot the same thing next time.
+A: You said write down what didn't work. Show me the log.
+B: One line per try. What I guessed, what I changed, what happened, kept or undone.
+A: Try one, Sunday on its own line, still wrong three in five, kept for now. Try two, reworded the seven days sentence, right five in five, kept.
+B: That's a perfect log. It took seconds. And it stops you trying the same thing twice on Thursday because you forgot Monday.
+A: Let me check I can do it on a different problem. The replies are way too long.
+B: Guess first.
+A: I think it's long because I told it to be thorough and very helpful.
+B: Good. Change?
+A: Take out thorough, shorten the examples, add keep it to two sentences, and switch models.
+B: How many was that?
+A: Four. I got excited.
+B: Pick the one that matches your guess.
+A: Take out thorough. Then ask the same three questions and count the sentences.
+B: And if it's shorter but still long?
+A: Keep it, log it, and try the two sentence rule next, by itself.
+B: And check it didn't get so short that it dropped something the customer needs.
+A: Like telling them how to book.
+B: Or the safety advice. Shorter is only better if the important part survives.
+A: Common mistakes, apart from my three at once genius move.
+B: Changing something while the test is running, because you had an idea. Testing with a different question after the change than before. And trying once, seeing it work, and running away.
+A: The run away is real. I don't want to give it a chance to fail.
+B: I understand completely. Give it the chance anyway. Better it fails for you than for a parent with a math book.
+A: What about changes that aren't mine? Like, the model gets updated in the middle.
+B: That can happen. It's one reason to note the date and the model in your log. If old results suddenly stop matching, you've got somewhere to look.
+A: Okay, honest objection. I'm in a rush. Justin wants to see it tonight. One at a time is slow.
+B: That's very nearly the check question, so let's ask it properly. What if you're in a rush? What would you say?
+A: (pause)
+B: That's when it matters most. Random changes usually take longer.
+A: Because I change five things, it breaks differently, and now I'm debugging my own fix.
+B: At ten at night, with no saved copy. Calm and one at a time only looks slow. You never have to walk back through a tangle.
+A: And if there's really no time to find it?
+B: Then go back to the last version that worked, and say so. That's a perfectly respectable move.
+A: And when I've fixed it?
+B: Write the winning change at the bottom of the log in one plain sentence. Then add that question to your tests, so if it ever goes wrong again, you'll see it early.
+A: The task. Fix one small Kroverly problem this way, and log each try.
+B: Small is important. A reply that's too long, a greeting that sounds stiff, one fact it gets wrong. Something you can test in a minute.
+A: What if I can't think of a problem to fix?
+B: Read your last few test chats and pick the first reply that makes you wince. That one will do nicely.
+A: Two-minute start?
+B: Make the log first. Four headings. Guess, change, result, keep or undo. Then fill in the guess for try one. Before touching anything, save a copy.
+A: Then ask the broken question and count how often it goes wrong.
+B: And you're properly off. If it takes three tries, that's three things you now know.
+A: Four points. One, several changes at once teach you nothing. Two, write the guess before you touch it.
+B: Three, change only that, with a copy of the old one. Four, test the same way, then keep it or undo it.
+A: Now go finish the course in the app, and change exactly one thing.
+B: Just one.
+A: I was going to change the ending too.
+B: Put it on the list.

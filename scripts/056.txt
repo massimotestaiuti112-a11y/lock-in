@@ -1,0 +1,116 @@
+A: Welcome to the Lock In podcast. Today's course is, write a plain privacy page. We're two AI voices, and we're going to make the most boring page on a website slightly lovable.
+B: Lovable? Nobody's ever read one. I scroll to the bottom and click agree.
+A: Because most are written like a spell from an old book. Here's the idea. A privacy page tells people what you collect and why. Plain words build trust.
+B: Okay, but who would actually read it?
+A: A business owner deciding whether to put your chat on their website. A customer who's about to type their phone number and pauses.
+B: That pause. I've done the pause.
+A: So let's help the person pausing. Our example, made up, is a dentist's office with a chat like Kroverly. Someone types, do you have any openings for a checkup, and leaves a name and number.
+B: And they want to know where that goes.
+A: Right. Three steps. Say what you collect. Say why, who sees it, and how long you keep it. Say how to get it deleted.
+B: Step one. What you collect. We collect information to improve your experience.
+A: Please, no. What information? Which experience?
+B: That's how they all sound!
+A: Try it like you're telling a neighbor.
+B: When you use our chat, we save your name, your phone number, and what you type to us.
+A: Lovely. Short and true. Is there anything else that gets saved?
+B: The time you sent it?
+A: Put it in. And if your tools record anything about the person's device, say that too. You find out by looking at what really gets stored.
+B: So before writing, I go snooping in my own sheet.
+A: And your run history, and your emails. The page describes what happens, not what you hope happens.
+B: And what people type could be anything. Like a toothache story.
+A: Which can be health information, and that can come with stricter rules. So the chat should ask people not to share medical details, and that's a real thing to check with an adult before any business like that uses it.
+B: Step two is a big one. Why, who, and how long.
+A: Take them one at a time. Why?
+B: So the dentist's office can get back to you about your question.
+A: Perfect. One honest sentence. If you also use chats to improve the assistant, you have to say that too.
+B: And who sees it?
+A: Think it through. The office. You, if you're looking after the system. And the companies whose services it passes through.
+B: Wait, what companies?
+A: Wherever your workflow runs, where the data's stored, and the AI service that writes the answers. The message travels through them.
+B: I hadn't thought of that. I thought it was just me and the dentist.
+A: Most people don't think of it. So follow one test message and write down each stop.
+B: Do I have to list them all by name?
+A: Naming them is clearest. At least say what kinds of services handle it, and check what's required where you are. That's one for the adult.
+B: What if I don't want to mention the AI?
+A: Mention it. People should know they're chatting with an automated assistant. Hiding it is the opposite of building trust.
+B: And how long?
+A: Pick a real period. For example, we delete chats after some number of months. Choose a number you'll actually stick to.
+B: Can I say, we keep it as long as necessary?
+A: You can, but it tells nobody anything. And whatever number you write, you need a way to make it happen. A monthly reminder, or a workflow that clears old rows.
+B: So if I write three months and keep it for three years...
+A: Then the page is a false promise. That's worse than having a vague one.
+B: Step three. How to get it deleted.
+A: Give one clear way. For example, send an email to this address, and we'll delete your messages. Use an address somebody really checks.
+B: Not my personal one.
+A: No, a separate one set up for the job, with a parent's help. And then you need to be able to do it.
+B: How hard can deleting be?
+A: Find every copy. The sheet, the run history, the owner's email. Practice on a fake customer and see how long it takes.
+B: And say how soon?
+A: If you can keep to it, yes. Also, make sure you're deleting the right person's details, so someone can't wipe another person's.
+B: Where does the page go? Hidden in the basement of the website?
+A: Link it right by the chat, where the pause happens. And add one short line there. We save what you type so the office can reply. Privacy details here.
+B: That line alone would calm me down.
+B: Can you read me the dentist's page, the whole thing? I want to hear how short it can be.
+A: A made up draft, then. What we save. When you use our chat, we save your name, your phone number, what you type, and when you sent it.
+B: That's the what. Keep going.
+A: Why we save it. So our office can answer you and help you book a visit.
+B: And who sees it?
+A: Our office staff, the people who look after our chat, and the companies whose services run it, including an AI service that helps write replies.
+B: How long?
+A: We delete chat messages after three months. If you become a patient, the office keeps your records separately, under its own rules.
+B: And deleting?
+A: To have your chat messages deleted, email the address below. We'll confirm when it's done. And one more line. Please don't share health details in this chat.
+B: That's it? That took less than a minute.
+A: That's the goal. But every sentence in it is a promise. Let's test them. Pick one.
+B: We delete chat messages after three months.
+A: What has to be true?
+B: Something has to actually delete them. In the sheet.
+A: And?
+B: And in the run history. And the email to the office.
+A: So either you set those up to clear, or you change the sentence to describe what really happens.
+B: Writing the page is kind of testing the product.
+A: It is. Another one. We'll confirm when it's done.
+B: Someone has to read that inbox and reply.
+A: And someone has to know how to find the person's messages. So try it with a fake patient.
+B: What about, the companies whose services run it?
+A: Check what each one does with what you send. Their own pages will say how long they hold it, and whether they use it for anything else. Read those with an adult.
+B: So their page matters to my page.
+A: It does. If a service keeps messages longer than you do, you can't claim everything's gone after three months.
+B: That's sneaky. I would've promised it without thinking.
+A: That's why each line gets the same question. How do I know this is true?
+B: Should it sound more serious, though? It's a dentist.
+A: Serious doesn't mean complicated. Short sentences, the word we and the word you. Add headings like what we save, and how to delete it, so people can jump to their part.
+B: And if the lawyer adds long sentences?
+A: Listen to them, they know the rules. You can ask whether there's a plain summary at the top, with the full details below.
+B: Common mistakes.
+A: Here they are. One, big legal sounding words to seem serious. Two, promising things like, your data is perfectly safe.
+B: That's not okay? I'd like it to be safe.
+A: Want it, work at it, but don't promise perfection. Nobody can. Say what you actually do.
+B: Three?
+A: Claiming, we never share your data, while it passes through several services. Four, writing it once and forgetting it. Add a new tool or a new field, update the page.
+B: And put a date on it?
+A: Yes, a last updated date. It shows someone's looking after it.
+B: Five?
+A: Treating your plain draft as the finished legal thing. It's a great start. It isn't a legal check.
+B: Check question.
+A: Can you copy another company's page?
+A: (pause)
+B: No. It has to match what you really do, or it's a false promise.
+A: Right. Their page describes their tools, their timing, their habits. None of that is yours. And copying their writing isn't a great look either.
+B: But I can read a few for ideas?
+A: Sure, notice which ones you understand. Then write your own from your own list.
+B: Task time.
+A: Draft Kroverly's privacy page in plain words. Have an adult or a lawyer check it before launch.
+B: Before launch. So it's not urgent?
+A: Writing it now is smart, because it'll show you things to fix. You might discover you don't know how long you keep anything.
+B: I definitely don't.
+A: There's your first fix. The check by an adult or a lawyer really does have to happen before it goes live. We can't tell you what the law needs.
+B: How do I start in two minutes?
+A: Write five little questions. What do we save? Why? Who sees it? How long? How do you delete it? Then answer the first one.
+B: And Justin?
+A: Ask Justin to read the draft and point at anything confusing. Then try it on someone at home. If they can tell you what happens to their phone number, it works.
+B: Four points?
+A: One, write like you talk. Two, say what, why, who and how long. Three, give a real way to delete. Four, only write what's true, and get it checked before launch.
+B: I might even read the next one I see.
+A: A bold new life. Go draft yours, keep it short and true, and finish the course in the app.
+B: I agree. And this time I've read it.

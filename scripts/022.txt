@@ -1,0 +1,108 @@
+A: Welcome to the Lock In podcast. This course is called understand webhooks. We're two AI voices, and if the word webhook makes you think of a spider with a fishing rod, you're in the right place.
+B: That's a much better mascot than it deserves.
+A: Please explain it before I draw it.
+B: A webhook is an address that waits for a message. When something sends data to it, your workflow starts.
+A: An address. Like a street address?
+B: More like a web address, the kind with slashes in it. But think of a mailbox if it helps. It sits there doing nothing until something lands in it.
+A: And when something lands?
+B: A little flag goes up and somebody gets to work. That somebody is your workflow.
+A: Why not just have the workflow keep checking? Anything new? Anything new? Anything new?
+B: That's a real method, and it's like a kid in the back seat asking, are we there yet. It works, but it's busy for nothing and there's a delay between checks.
+A: And the webhook is the other way round.
+B: The webhook says, don't keep asking. I'll tell you the moment it happens.
+A: Let's get an example we can stick with.
+B: A made-up piano teacher. The studio is called Middle C. There's a form on the website that says, interested in lessons, leave your details.
+A: Imaginary pianos, very imaginary scales.
+B: Three steps. Step one. Something happens, like a form being sent.
+A: So a parent types a name, a number, and, my kid wants to learn piano. Then presses send.
+B: That press is the event. Nothing exciting has happened yet except that the form has some information in it.
+A: And the teacher is in the middle of a lesson, listening to the same eight notes.
+B: Again and again. Which is why we want this to run without anyone touching it. Step two. Data goes to your webhook address.
+A: What does that look like? Does the form just throw it?
+B: Basically, yes. Whoever built the form tells it, when someone presses send, deliver the contents to this address. Then the form sends a small package.
+A: What's in the package?
+B: Usually named pieces. Name, and the parent's name. Phone, and the number. Message, and what they wrote.
+A: So it's not a sentence, it's labeled boxes.
+B: Labeled boxes. And the labels matter. If the form calls it phone, and your next step looks for phone number, it finds nothing.
+A: No error? It just shrugs?
+B: Sometimes you get an empty field and a message to the teacher that says, new lead, phone, blank.
+A: The most useless text in the world.
+B: So step three. Your workflow wakes up and uses it.
+A: Walk me through it in n8n.
+B: The first node is a webhook node. It gives you the address. Then the next nodes do things with what arrived. Save a row for the lead. Send the teacher a message. Maybe send something back.
+A: Send something back to who?
+B: To whoever knocked. The sender is often waiting for a reply. It could be as short as, got it. Or in a chat, it could be the actual answer to show the visitor.
+A: Oh. So in a chat like Kroverly, a visitor's message could go to a webhook, the workflow works out a reply, and the reply goes back.
+B: That's a very common shape. But don't assume that's exactly how yours is wired. Go and look. Looking is the task.
+A: Fine, I was about to sound very confident.
+B: Here's a thing that trips everyone. In n8n there's a test address and a production address. They're different.
+A: Why two?
+B: The test one is for while you're building. You press the button to listen, send something, and watch it arrive. The production one is for when the workflow is switched on and running by itself.
+A: So if I wire the form to the test address?
+B: It works while you're watching, and then stops when you're not.
+A: That's the most annoying kind of bug.
+B: It is. So when something mysteriously stops, check which address the sender has, and check the workflow's actually switched on.
+A: Can I try a webhook without building a whole form?
+B: Sure. Ask Justin to watch with you, send a pretend message with a pretend name and number, and see what the webhook node shows. Seeing the boxes arrive makes it click.
+A: Alright, here's my question. Why keep the address private? It's not a password.
+B: It acts a bit like one. Anyone who has the address can try to send data to it.
+A: Anyone? Not only my form?
+B: The mailbox doesn't know who's dropping the letter in. Somebody who gets the address could send junk, or fake leads, or thousands of messages.
+A: And the piano teacher gets a phone full of fake parents.
+B: Or your workflow spends all night working on rubbish, which could use up whatever limits your tools have.
+A: So don't paste it into a screenshot.
+B: Not in screenshots, videos, public code, or a chat with strangers. If it leaks, change it, and update whatever sends to it.
+A: But my website has to know the address. Can't a clever person find it?
+B: Often they can, if the browser sends to it directly. So secrecy isn't enough on its own. You also check what comes in.
+A: Check it how?
+B: Is the name there? Does the phone number look like a phone number? Is the message a reasonable length? If not, stop, don't save it.
+A: Like a doorman for the mailbox.
+B: A doorman for the mailbox, which is ridiculous and correct. n8n also lets you require a secret or a login on a webhook. That helps when the sender is your own server, where the secret stays hidden.
+A: And not so much if the secret sits in the web page for anyone to read.
+B: Right. If you're not sure where yours would be visible, work through it with Justin. And if you're dealing with real people's details or account settings, loop in a parent.
+A: Mistakes. Give me the usual ones.
+B: One, using the test address by accident. Two, field names that don't match. Three, not replying, so the sender sits there waiting and then gives up.
+A: And four?
+B: Only testing the happy message. Send one with the phone missing. Send one with emojis. Send an empty one. See what your workflow does.
+A: What should it do with the empty one?
+B: Politely refuse and not bother the teacher. And it shouldn't crash.
+A: Can we follow one message all the way through Middle C? Slowly. I want to see it.
+B: A parent fills in the form. Name, a pretend one, Robin. A pretend phone number. Message, my kid wants lessons on weekends.
+A: Presses send.
+B: The form sends those three boxes to the webhook address. The webhook node was waiting, so the workflow starts.
+A: What's first after that?
+B: A check. Is there a name and a number? Yes. So it carries on. Next node adds a row to the teacher's list.
+A: Then tells the teacher.
+B: A message saying, Robin asked about weekend lessons, with the number. And finally it replies to the form, got it.
+A: And the form shows, thanks, we'll be in touch.
+B: Ideally only after it really was saved. If you say thanks first and the saving fails, the parent thinks they're sorted and nobody knows they exist.
+A: Ooh. So the order of the nodes matters.
+B: A lot. Save, then say thank you.
+A: And if something breaks, how would I find out what happened?
+B: n8n keeps a record of past runs, depending on your settings. Open the failed one, click each node, and see where the boxes stopped.
+A: So I can see what went in and what came out, step by step.
+B: That's the detective work. If the webhook node shows nothing at all, the message never arrived. Look at the sender.
+A: And if it arrived but the row is empty?
+B: Then look at the names. Nine times out of ten is a made-up statistic, so I won't say it. But I'd check the field names first.
+A: Very disciplined of you.
+B: I'm trying. What about the parent pressing send three times because nothing seemed to happen?
+A: Three rows. Three messages to a teacher mid lesson.
+B: So show a sending message on the form, and consider skipping a repeat of the same number within a short while.
+A: But don't throw away a real second message.
+B: Right, if the words are different, keep it. Test it both ways with pretend entries.
+A: Check question. Why keep webhook addresses private? Have a think.
+A: (pause)
+B: Anyone who has one can try to send data to it. And check what comes in, too, because a private address can still get found.
+A: The task. Find one webhook in Kroverly's n8n, and write what sends to it and what it sends back.
+B: Two answers, in plain words. Something like, the blank sends to it, and it replies with the blank. You fill in the blanks by looking, not guessing.
+A: Two minute start?
+B: Open n8n, open a workflow, and look for the node at the very beginning. If it's a webhook, click it and read which method it takes and how it responds.
+A: And if the first node is something else?
+B: Then that workflow starts another way. Try the next one. When you find it, write the two lines, and leave the address itself out of your notes if anyone else might see them.
+A: Good catch. Four points. One, a webhook waits, so you don't have to keep asking.
+B: Two, something happens, data arrives, the workflow runs.
+A: Three, test and production are different addresses.
+B: Four, guard the address, and check every package anyway.
+A: And the spider with the fishing rod?
+B: It's on the later list.
+A: Fair. Go finish the course in the app, and go find your mailbox.

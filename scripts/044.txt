@@ -1,0 +1,111 @@
+A: Welcome to the Lock In podcast. This course is called, find the real cause. We're two AI voices, and I've brought a mystery.
+B: I love a mystery. Who did it?
+A: My plant died.
+B: Why?
+A: It dried out. So I watered it. Solved.
+B: And the next plant?
+A: ...Also not looking great.
+B: Why did it dry out?
+A: Because I didn't water it.
+B: Why didn't you water it?
+A: I forgot.
+B: Why did you forget?
+A: Because it's in a corner I never look at, and I've got no reminder. Oh. Oh, that's the whole course, isn't it?
+B: That's the whole course. Watering it fixes today. Moving it, or setting a reminder, fixes every week after. Fixing what you see isn't always fixing the problem.
+A: So the idea is, ask why until you reach something you can change.
+B: Exactly that. And the last part matters. Something you can change. If your answer is, because plants need water, you've gone off into biology and you can't do anything about it.
+A: Let's get a proper example. One from building.
+B: Let's imagine a garage door repair company. It's invented, so no actual doors are stuck. A customer leaves their number in the chat. The owner never gets the message.
+A: That's about the worst thing a receptionist can do.
+B: It's the one job. So you look, and the message didn't send. You press send again by hand. It goes through. Are you done?
+A: It feels done. The owner has the message now.
+B: That owner has that message. What about tomorrow's customer?
+A: Right. I've mopped the floor and left the tap running.
+B: There you go. So, three steps. Write what went wrong. Ask why, and write the answer. Repeat about five times.
+A: Step one. Write what went wrong. I know what went wrong. It broke.
+B: Write it so it's one clear fact. What happened, and when. Not, notifications are flaky.
+A: Okay. The customer's message was saved in the sheet, but the owner didn't get an email.
+B: Excellent. Saved, yes. Email, no. You've already ruled out half the world. The chat worked, the saving worked, and something after that didn't.
+A: And I didn't write, because the email part is bad.
+B: Good, because that's a guess sneaking into the fact. Start with only what you can see.
+A: Step two. Ask why, and write the answer. Do I just ask myself?
+B: You ask, and then you go and check. That's the part that makes it work. Each answer should be something you looked at, not something that sounds right.
+A: So why didn't the owner get an email?
+B: Open the run in n8n and look. In our story, the email step shows an error.
+A: Why did the email step fail?
+B: Read the error. It says there's no address to send to.
+A: Why was there no address?
+B: Look at what went into that step. The box for the owner's address is empty.
+A: Why is it empty? Somebody typed it in, surely.
+B: You check, and the step isn't using a typed address. It reads it from a column in a settings sheet, and the column was renamed.
+A: Ooh. Why was it renamed?
+B: Because while tidying, you changed, email, to, owner email. It looked neater.
+A: It does look neater. I stand by it.
+B: And why did renaming it break things without anyone noticing?
+A: Because... nothing checks that the address is there. And I didn't run a test after tidying.
+B: Now we're somewhere. Look how far that is from, press send again.
+A: Step three says repeat about five times. Is five a magic number?
+B: Not at all. It's a nudge to keep going past the point where you'd like to stop. Sometimes you land in three. Sometimes it takes seven.
+A: Because by answer two I've usually found something I can poke, and I start poking.
+B: Very relatable. There was no address, so type one straight into the step. It works! And now you have two places holding the address, and next time the owner changes it, only one gets updated.
+A: I've made a future bug as a present to myself.
+B: With a little bow on it. So what would you change at the bottom of our chain?
+A: Fix the column name, or point the step at the new one. That's today. Then make the workflow check that there's an address, and warn me if it's missing. And run a test send after any tidying.
+B: That's lovely. Three layers. Put it right, catch it if it happens again, and change the habit that let it in.
+A: Can we read the chain back, top to bottom? I want to hear it in one go.
+B: The owner got no email. Why? The email step failed. Why? It had no address. Why? It was reading a column that wasn't there any more.
+A: Why wasn't it there? I renamed it. Why did that slip through? No check for an empty address, and no test after the change.
+B: Now read it upward and say because. No check and no test, so a rename went unnoticed, so the address came up empty, so the email failed.
+A: It holds together.
+B: That's a handy way to test your chain. If one of the becauses sounds wobbly, that link is probably a guess. Go back and look at it.
+A: And the owner just sees one missing message.
+B: One missing message at the top, and a gap in how you make changes at the bottom. Fix only the top, and the gap is still sitting there for the next rename.
+A: What if there are two reasons for one answer? Why didn't I notice? Because there's no warning, and because I didn't test.
+B: Then follow both. It doesn't have to be a single neat line. Lots of problems are two small things meeting each other.
+A: And what if I ask why and I don't know?
+B: Then write, don't know yet. That's a fine answer. Now you've got a clear thing to go and find out. What you shouldn't do is fill the gap with a confident guess and keep climbing on top of it.
+A: Because every why after that is built on the guess.
+B: And you can end up very carefully fixing something that was never broken.
+A: How do you know you've gone deep enough? That's the bit I'd get stuck on.
+B: Save it for the check question, but here's a hint. Imagine you fix only the thing you're looking at. Could the same trouble come back next week?
+A: If I just resend, yes. If I just retype the address, probably yes.
+B: Then keep digging. And stop before you get silly. Why didn't I test? Because I was tired. Why was I tired? Because the night exists.
+A: Why does the night exist?
+B: Take it up with the planet. You stop at the last answer you can actually do something about.
+A: What about, why did it break? Because I'm careless. That's usually where I end up.
+B: That's a dead end wearing the costume of an answer. What would you change? Be less careless?
+A: I've tried that. It lasts about a day.
+B: So ask about the situation instead. What let a small slip turn into a lost message? No warning, no test. Those you can build. Nobody can build never making mistakes.
+A: That's kinder, too.
+B: It's kinder and it works better. And if you're doing this with Justin, ask what let it happen, not who did it. People hide things when they think they're about to be blamed.
+A: And hidden bugs are the worst bugs. Alright, common mistakes.
+B: One, stopping at the first why. Two, guessing instead of looking. Three, landing on a person. Four, finding the cause and then only writing it down.
+A: Meaning I never actually change anything.
+B: A beautiful list of five whys, saved somewhere safe, and the column is still named wrong.
+A: I can picture the folder.
+B: And five, not testing the fix. Make the bad thing try to happen again. In our story, empty the address on the test version and see if the warning turns up.
+A: Break it on purpose.
+B: On your test version, with a pretend customer. If you've never seen the warning fire, you don't really know it works.
+A: Should I do this for every bug? Even a spelling mistake?
+B: For a typo, just fix it. Save the five whys for things that lose a lead, mislead someone, touch safety, or keep coming back.
+A: Keep coming back is a good clue. If I've fixed it twice, I haven't fixed it.
+B: That's a great rule to keep.
+A: Check question. How do you know you've gone deep enough? Take a second.
+A: (pause)
+B: When fixing that cause stops the problem from coming back, not just this one time.
+A: So resending the message fixes this time. A check on the address and a test after changes fixes the times after.
+B: You've got it.
+A: And your task. Take one bug you fixed and ask why five times. Did you fix the real cause?
+B: An old one is perfect, because you're calm about it now.
+A: What if the answer is no?
+B: Then you've found something useful while nothing's on fire. Make one small change that stops it coming back.
+A: Two-minute start?
+B: Write one sentence saying what went wrong. Under it, write why, and answer it once. That's all. The second why tends to ask itself.
+A: And if I can't remember the bug well enough?
+B: That tells you something too. Start a little bug list today, and use the next one.
+A: Four points. One, the thing you see may only be the leftovers of the real problem. Two, check each answer, don't guess it.
+B: Three, keep going until you reach something you can change. Four, fix it, then prove it can't quietly come back.
+A: Now go finish the course in the app, and solve your own mystery.
+B: And move that plant.
+A: Why?
+B: Don't you start.

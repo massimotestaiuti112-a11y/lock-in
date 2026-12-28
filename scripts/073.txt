@@ -1,0 +1,121 @@
+A: Welcome to the Lock In podcast. The course is, work out cost per customer. We're both AI voices, so technically we're a cost per message ourselves.
+B: Don't make it weird.
+A: Too late. Here's the idea. One customer might be cheap to serve, or expensive. You want to know which before you set a price.
+B: Aren't customers all about the same? Same product, same chat.
+A: Think of an all-you-can-eat buffet. One person has a salad. Another shows up hungry from football practice.
+B: And brings the team.
+A: Same ticket price, very different cost. A quiet business might get a few chats a week. A busy one might get chats all day.
+B: So if I charge them both the same without looking, the hungry one could cost me more than they pay.
+A: That's the danger. Let's use one example all the way. An imaginary busy hair salon. We'll call it Snip and Shine.
+B: Do they exist?
+A: Only in this episode. And every price we use is invented to make the math easy. Real tools charge different amounts, so you'll look those up.
+B: Three steps?
+A: Guess messages and minutes per month. Multiply by each tool's price. Then add your time.
+B: Step one. Guess. That feels wrong. Aren't we supposed to measure?
+A: You should, once you can. But there's no customer yet, so you guess carefully and write down how you guessed.
+B: How do you guess carefully?
+A: Break it into pieces you can picture. How many chats does Snip and Shine get in a day?
+B: Busy salon. Let's say ten.
+A: How many messages in each chat? Count the ones your AI answers.
+B: Someone asks about hours, then prices, then leaves a number. Maybe six.
+A: Open days per month?
+B: Around twenty-five.
+A: So?
+B: Ten times six is sixty a day. Times twenty-five is fifteen hundred messages a month.
+A: Good. Now minutes. Kroverly is a website chat, so it might have no phone minutes at all. But suppose a later version answers calls.
+B: Just for the exercise.
+A: Just for the exercise. Say two hundred minutes a month. And say it sends a text to the owner for each new lead, a hundred and fifty texts.
+B: Where does a hundred and fifty come from?
+A: Ten chats a day for twenty-five days is two hundred and fifty chats. We're guessing a hundred and fifty of them leave details.
+B: Okay, I can follow that. And I can argue with it, which is nice.
+A: That's why you write it down. Step two. Multiply by each tool's price. Pretend an AI message costs two cents.
+B: Fifteen hundred times two cents is three thousand cents. Thirty dollars.
+A: Pretend a phone minute costs ten cents.
+B: Two hundred times ten cents is twenty dollars.
+A: And a text costs one cent.
+B: A hundred and fifty cents. A dollar fifty.
+A: Add the usage.
+B: Thirty plus twenty plus one fifty. Fifty-one dollars and fifty cents.
+A: And say the automation and hosting share for this one customer comes to about eight dollars fifty.
+B: How do you get a share?
+A: Take what you pay for shared tools and split it across customers. With few customers, each one carries a bigger piece.
+B: So fifty-one fifty plus eight fifty. Sixty dollars.
+A: Step three. Add your time.
+B: My time is free. I live here.
+A: It's free until you have fifteen customers and no evenings left.
+B: Fair. What does the time go on?
+A: Updating the salon's prices. Reading chats to check the answers. Fixing something that broke. Replying to the owner.
+B: Say two hours a month.
+A: Put a value on an hour. This isn't a wage anyone's promised you. It's just a number so the time doesn't vanish. Say fifteen dollars.
+B: Two hours times fifteen is thirty dollars.
+A: So Snip and Shine costs?
+B: Sixty plus thirty. Ninety dollars a month.
+A: Ninety. When you started, what would you have guessed?
+B: Like, five dollars. I was thinking only about the hosting.
+A: That's the most common mistake here. Now try the quiet customer. Two chats a day, everything else smaller.
+B: Messages would be two times six times twenty-five. Three hundred. That's six dollars.
+A: Scale the minutes and texts to a fifth too.
+B: Forty minutes is four dollars, thirty texts is thirty cents. So ten dollars thirty.
+A: Plus the same eight fifty share, and maybe one hour of your time.
+B: Ten thirty plus eight fifty is eighteen eighty. Plus fifteen is thirty-three dollars and eighty cents.
+A: Same product. One costs about thirty-four dollars, one costs ninety.
+B: So one price for both would be weird.
+A: It could be. You might have a small plan and a busy plan, or include a set number of messages. Anything that's a real agreement, though, goes past a parent first.
+B: What happens if my guess is wrong?
+A: Try a bad month on purpose. Double the messages and minutes. What happens to Snip and Shine?
+B: Usage was fifty-one fifty, so that's a hundred and three. Plus eight fifty is a hundred and eleven fifty. Plus thirty for time, a hundred and forty-one fifty.
+A: And if the texts and everything double, you've more than covered your surprise. Better to meet that number on paper.
+B: Let's do mistakes. Forgetting my time. Using one average customer. What else?
+A: Forgetting that one message can be bigger than another. Many AI tools charge by the amount of text, not the number of messages.
+B: So a long chat history costs more?
+A: It can, because it may be sent again with each new message. So check real usage in the tool's dashboard after a test chat.
+B: That's better than guessing.
+A: Much. Do twenty test chats, look at what they cost, divide by twenty. Now you've got a measured number per chat.
+B: Another mistake, I think. Counting my own testing as if it were free.
+A: It isn't, and setup time isn't either. Setup is a one-time cost, so keep it separate from the monthly number.
+B: And using prices I saw once, a while ago.
+A: Write the date next to each price. Prices move.
+B: Can we try the fix where Snip and Shine gets shorter answers? I want to see if it matters.
+A: Sure. Say shorter answers bring a message from two cents down to one and a half. Fifteen hundred messages.
+B: That's twenty-two dollars and fifty cents, instead of thirty. Saves seven fifty.
+A: So the ninety becomes eighty-two fifty. Helpful, but what's the biggest single line on the list?
+B: My time. Thirty. Tied with the AI messages.
+A: So another place to look is the two hours. What could shrink them?
+B: A simple form where the salon sends price changes, so I'm not chasing them. And an alert when something breaks, so I'm not checking all day.
+A: Nice. Say that gets you from two hours to one.
+B: That saves fifteen. Eighty-two fifty minus fifteen is sixty-seven dollars fifty.
+A: From ninety, without charging anyone a cent more. But test the shorter answers. If they get so short that they're useless, you haven't saved anything.
+B: Short and helpful. Not short and grumpy.
+A: Exactly. Read ten of them yourself before you switch.
+B: What if one customer is way hungrier than I guessed? Like, chatting all night.
+A: That's why plans often include a limit, with something clear that happens past it. You'd want to know before the bill arrives, not after.
+B: So an alert at, say, most of the limit.
+A: Yes. Then you can talk to the owner while it's still a friendly conversation.
+B: What about a customer who barely uses it at all? Are they pure profit?
+A: They're cheap to run, but don't get too comfortable. You still spend a little time on them, and they still carry their share of the shared tools.
+B: And they might notice they're not using it.
+A: They might. Someone paying for a buffet and eating one cracker starts to wonder why they came. So knowing the cost helps, and so does checking that they're getting something out of it.
+B: So cheap customers need attention too.
+A: A little. One friendly check can be worth the fifteen minutes.
+B: Would I recheck these numbers later?
+A: Every month once there's real use. Put your guess in one column and what happened in the next. The gap teaches you how to guess better.
+B: And if I was way off?
+A: Then you learned something cheaply. Change the number, not your feelings about yourself.
+B: Okay, check question. A plan is a hundred dollars and costs ninety to run. Is it good? Think it over.
+A: (pause)
+B: Not really. You keep ten dollars, and one long support call wipes it out.
+A: At fifteen dollars an hour, ten dollars is forty minutes. One confused afternoon and you're working for less than nothing.
+B: Though the ninety already includes two hours of my time, right?
+A: In our example, yes. So you'd be paid for those planned hours. But there's no cushion for anything unplanned, and there's always something unplanned.
+B: What could I do about it?
+A: Raise the price, if the value supports it. Lower the cost, maybe with shorter answers. Or include fewer messages in the plan.
+B: The task?
+A: Work out what one busy salon would cost Kroverly per month. Use real tool prices, and your own guesses for how busy.
+B: And the two minute start?
+A: Write one line. Chats per day, times messages per chat, times days open. Fill in the three numbers and multiply.
+B: That's your message count, and you're already moving.
+A: Then add one price at a time.
+B: Four points. Guess from small pieces and write the guess down. Multiply by real prices. Count your time. And test a busy month before it happens.
+A: And remember the football team at the buffet.
+B: They're still eating.
+A: They always are. Go finish the course in the app, and run your numbers.

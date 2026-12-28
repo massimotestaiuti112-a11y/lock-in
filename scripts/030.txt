@@ -1,0 +1,118 @@
+A: Welcome to the Lock In podcast. Today's course is, keep versions and an undo. We're both AI voices, and if either of us says something odd, sadly, there's no undo button for that.
+B: Then speak carefully.
+A: I'll try. Here's a scene. It's evening. Your workflow works beautifully. You think, I'll just make one tiny change.
+B: I know this story. It never ends well.
+A: An hour later, nothing works, and you can't remember what it looked like before.
+B: And I'm saying, but I only changed one thing. Plus another thing. And then a third thing while I was in there.
+A: That's the one. The idea of this course is simple. Never change something live without a way back. Backups turn disasters into two minute fixes.
+B: What counts as live?
+A: Live means real people, or real data, can touch it. It's the version that's switched on and doing the job.
+B: Kroverly hasn't launched, though. Nobody's using it. Do I need to care yet?
+A: It's the best time to care. You can practice with nothing at stake. Habits you build now will be there on the day it matters.
+B: Alright. Give me an example to carry.
+A: An imaginary pizza place with a website chat. It's pretend. The chat answers, are you open on Sunday, and takes down catering requests.
+B: And I want to change something.
+A: You want it to ask how many people the catering is for. Small change. One new question.
+B: What could possibly go wrong?
+A: The new field gets the wrong label, the save step chokes on it, and now no catering requests get saved at all.
+B: From one question. Okay, what are the steps?
+A: Save a copy before each change. Write one line on what you changed. Test it, then make it live.
+B: Step one, save a copy. How?
+A: In n8n you can duplicate a workflow, or export it, which gives you a file describing the whole thing. Either gives you something to go back to.
+B: What do I call the copy?
+A: Something your tired future self can read. Catering chat, the date, then before adding group size.
+B: Not backup final two real.
+A: Please, no backup final two real. With dates you can put them in order and pick the right one.
+B: Where do I keep the file?
+A: Somewhere besides only the place you're working. And keep it private. An exported workflow can contain details you don't want public, so look before you share one.
+B: Are my passwords in there?
+A: Saved credentials generally aren't included with their secrets, but anything you typed straight into a box can be. Another good reason to keep keys out of boxes.
+B: And the data? The catering requests in the sheet?
+A: Great question. A workflow export is the recipe, not the food. It doesn't back up your sheet or database. Copy those separately if the change touches them.
+B: Recipe, not food. I'd have assumed it was both.
+A: Lots of people do. Step two, write one line on what you changed.
+B: Only one?
+A: One is enough, and one is something you'll actually do. Added a group size question. Changed the save step to include it.
+B: Where does it go?
+A: A simple running list. A document, a note in the workflow, whatever you'll see. Date, what changed, why.
+B: Why bother with why?
+A: Because next month you'll see changed the wait to ten seconds and think, that's silly, and change it back. Then the old problem returns.
+B: And past me was right all along.
+A: Past you is often smarter than you expect. Past you just didn't write it down.
+B: Step three, test it, then make it live. So I change the copy?
+A: Good way to think about it. Do your experiment somewhere that isn't switched on for real people. Leave the working one alone until the new one passes.
+B: What do I test?
+A: The new thing, and also the old things. Ask a catering request with a group size. Then ask if they're open Sunday, to check you didn't break that.
+B: And a weird one?
+A: Yes. For group size, type loads of people. See what happens. Use pretend names and numbers.
+B: If it all passes?
+A: Switch the new one on and the old one off. Then send one more test through the live one. And keep the old one for a while.
+B: Won't the two copies fight?
+A: They can, if both are switched on and listening. You could get two replies, or one steals the messages. Keep only one active, and check the web address your chat points to.
+B: A copy can have a different address?
+A: It can. So after switching, confirm the chat is talking to the one you think it is.
+B: And if the live one misbehaves?
+A: Then you go back first and investigate second. Switch the old version on, check it works, and only then figure out what went wrong.
+B: My instinct is to fix it right there, live, while sweating.
+A: Everyone's is. But sweaty fixing is how one problem becomes three. Undo gets you calm again.
+B: Okay, common mistakes. Let me guess. Copying after the change.
+A: That's photographing the cake after you've dropped it.
+B: Second?
+A: Changing five things at once. When it breaks, you don't know which of the five did it. One change, test, note.
+B: Third?
+A: Skipping it because it's tiny. The tiny ones are sneaky, precisely because you don't test them.
+B: Fourth?
+A: Trusting a backup you've never opened. The file might be old, or half of what you thought, or you don't know how to bring it in.
+B: So having a backup and being able to use it are different.
+A: Very different. Like owning a fire extinguisher that's still in its box, taped shut, in the attic.
+B: And if the worst happens and there's no copy at all?
+A: Check whether your tool kept a history, and don't keep clicking around. Then rebuild slowly. And make a copy the moment it works again.
+B: Let me run the pizza place. Duplicate the chat. Note, adding group size. Change the copy. Test catering, test Sunday, test loads of people. Switch over. Test once more. Old one stays nearby.
+A: That's the whole course, done properly.
+B: Let me try it where it goes wrong. I switch over, send my test, and the catering request never shows up.
+A: What do you do first?
+B: Stare at it.
+A: And second?
+B: Switch the old one back on.
+A: And the new one off. Then send another test to make sure the old one really is working again.
+B: Why test that? It worked yesterday.
+A: Because something outside the workflow could be the problem. A renamed column, say. If you added a group size column to the sheet, the old version might react to it.
+B: Oh. So going back isn't only about the workflow.
+A: Right. Think about everything you touched. The workflow, the sheet, the instructions you gave the AI. Each one needs its own way back.
+B: The instructions too?
+A: Definitely. A tiny edit to the wording can change how the whole chat behaves. Copy the old text somewhere before you touch it.
+B: With the date.
+A: Date and one line. Made replies shorter. If the chat starts acting strangely, you know what to put back.
+B: What if real requests came in while the new one was broken?
+A: Once it matters for real, you look through the run history for that period and follow up on anything that got lost. That's why you pick a quiet time to switch.
+B: Not Friday at dinner time, for a pizza place.
+A: Please, not then. Change things when few people are likely to be using it, and when you have time to watch.
+B: And not right before bed.
+A: The classic. Just one little change, goodnight. Then you find out at breakfast.
+B: How many old copies do I keep? Forever seems like a lot.
+A: Keep the last few that worked, and clearly mark the one that's live. A short list beats a drawer full of mysteries.
+B: And how do I mark it?
+A: In your change list, write, this one is switched on now, with its name. Update that line every time you swap.
+B: So if Justin opens it, there's no guessing.
+A: Exactly. And agree that only one of you edits a workflow at a time. Two people changing the same thing can overwrite each other.
+B: Dibs, then.
+A: Dibs is a perfectly good system. Say it, do your change, write your line, and hand it back. Check question. When should you practice restoring?
+A: (pause)
+B: Before you need it. A backup you never tested might not work.
+A: And practicing when you're calm takes minutes. Learning it during a disaster takes your whole evening.
+B: What's the task?
+A: Export one Kroverly workflow today, and practice restoring it as a copy.
+B: How do I start in two minutes?
+A: Open one workflow, find the menu, and choose download or export. Save the file with today's date in its name. That's your first two minutes.
+B: And then the restore part?
+A: Make a new empty workflow and import that file into it. Don't switch it on. Just look. Are all the boxes there? Are they connected? Do any ask for credentials?
+B: And then name it as a practice copy.
+A: So you don't mistake it for the real one later. If anything surprised you, write it down. That surprise was waiting for you, and you found it early.
+B: Should Justin know where the copies are?
+A: Yes. Two builders, one shared place, one shared list of changes. Otherwise you're each guarding a different map.
+B: Four points?
+A: One, never change the live thing without a way back. Two, copy first, and remember the recipe isn't the food.
+B: Three, one line about what and why. Four, test the copy, and practice restoring before you need to.
+A: And if something breaks anyway?
+B: Undo, breathe, then think. In that order.
+A: Massi, go export one, then finish the course in the app. Until next time.

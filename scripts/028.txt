@@ -1,0 +1,109 @@
+A: Welcome to the Lock In podcast. Just so you know, both of us are AI voices. The course is called, handle errors on purpose, and I want to open with a slightly gloomy promise. Your automation is going to fail.
+B: What a lovely way to say hello.
+A: Not because you're bad at it. Because things fail. A site goes down. A key expires. The internet has a bad afternoon.
+B: Can't I just build it really well, so it doesn't?
+A: You can build your half really well. You don't control the other half. The spreadsheet, the email service, the AI, those are other people's machines.
+B: So it's like planning a picnic. I can pack perfectly, and it still rains.
+A: Right. And the idea of the course is, decide what happens before it does. Bring the umbrella on purpose.
+B: Give me the rainy picnic in my project.
+A: Let's invent a locksmith. Not a real one. Someone's locked out at night and types into the chat on the locksmith's website. Kroverly takes their name and number, then tries to save it to the sheet.
+B: And the sheet says no.
+A: The sheet says nothing at all. It's just not answering. What happens next, if you never thought about it?
+B: The workflow stops?
+A: It stops right there. And depending on how it's built, the person may already have read, thanks, someone will call you.
+B: So they're standing outside in the dark, waiting for a call that isn't coming.
+A: That's the picture to keep. Let's fix it in three steps. Find the steps that talk to other apps. Try again a few times with a short wait. If it still fails, tell yourself and save the data.
+B: Step one. Why only the steps that talk to other apps?
+A: Those are the ones most likely to break for reasons outside your control. A box that makes a name start with a capital letter rarely has a bad day.
+B: So which ones does the locksmith have?
+A: Ask the AI for a reply. Add a row to the sheet. Send the owner an email. Three doors to the outside world.
+B: And the incoming message?
+A: That's also a connection, yes. But start with the three that your workflow reaches out to. Mark each one and ask, what if this gets no answer?
+B: Step two, try again. Is that just, hope harder?
+A: Surprisingly often, hoping again works. Lots of failures are tiny hiccups. The service was busy for a moment. Wait a few seconds, ask again, and it's fine.
+B: How do I do that in n8n?
+A: Many boxes have settings for retrying on fail. You choose how many tries and how long to wait between them.
+B: I'll pick a thousand tries with no waiting.
+A: Please don't. If a service is struggling and you hit it nonstop, you make it worse, and it may block you. A few tries. A short pause.
+B: And the poor person at the door is watching a spinning circle.
+A: Good point. For something they're waiting on, keep it brief. A couple of quick tries, then give them an honest answer.
+B: Will trying again fix everything?
+A: No. An expired key will fail the first time, the second time and the millionth time. Retrying is for hiccups, not broken things.
+B: Also, what if it actually did save, and only the reply got lost? Then I try again and save it twice.
+A: That's a sharp question. It can happen. That's why it helps to check whether the lead is already there before adding it.
+B: Look before you leap, then leap again.
+A: Step three. If it still fails, tell yourself and save the data. Two separate jobs.
+B: Tell myself how?
+A: Send a message somewhere you'll notice. An email, or a phone alert. Say which step, what time and what went wrong, in plain words.
+B: And if the thing that broke is the email?
+A: Then an email alert about email is a letter about the post office being closed. Have the alert go a different way if you can.
+B: n8n has something for this?
+A: It has error workflows. A separate little workflow that starts when another one fails. One good one can watch several of your workflows. Test it, because a smoke alarm with no battery is just a plastic disc.
+B: And save the data where?
+A: Somewhere simple that doesn't depend on the broken thing. A backup table, a second sheet, a queue of failed leads. The point is that the name and number still exist.
+B: So somebody can call the locked out person.
+A: Yes. Once there's an owner, the alert goes to them too, or they get told what you found. For now it's you and Justin, testing.
+B: What does the customer see?
+A: The truth, kindly. I couldn't save your details just now. Please call the shop directly. With the number right there.
+B: Not, oops, error five hundred.
+A: And definitely not, all done. Never say it worked unless you know it worked.
+B: What about emergencies? Say somebody's locked out and there's a baby inside.
+A: That's not a lead form moment. It should tell them to call nine one one right away. And that reply shouldn't depend on a spreadsheet working.
+B: Safety first, sheet second.
+B: Can we play out the whole night at the locksmith, with the umbrella this time?
+A: Let's. It's pretend, it's nine at night, and our person is called Lou.
+B: Lou's locked out. Lou's phone is at twelve percent.
+A: Lou types, I'm locked out, and gives a number. The workflow goes to add the row. No answer from the sheet.
+B: Panic.
+A: No panic. It waits a few seconds and tries again. Still nothing. Third try. Nothing.
+B: Now panic?
+A: Now the plan. It writes Lou's name, number and message into the backup spot. It sends you an alert saying, saving a lead failed, sheet not responding, here's where the copy is.
+B: And what does Lou read?
+A: Something like, I couldn't send your request through. Please call the shop now. Then the number.
+B: Lou calls. Lou gets in. Lou doesn't even know my sheet was sulking.
+A: Lou knows the chat had trouble, and that's fine. Lou was never left waiting on a false promise.
+B: What do I do with the alert?
+A: Look at the sheet. Fix whatever it is. Then move the saved lead across, so the record's complete.
+B: And check it isn't in there twice.
+A: Yes, in case one of those tries did land. Then write one line about what happened.
+B: Why bother? It's fixed.
+A: Because if it happens again next week, you want to know it isn't the first time. One hiccup is weather. The same one every week is a hole in the roof.
+B: What about the AI step? What if that's the one that doesn't answer?
+A: Then you need a reply that doesn't come from the AI. A plain, ready written message. Sorry, I'm having trouble right now. Please call the shop.
+B: A spare tire.
+A: Exactly. It isn't clever, and it doesn't need to be. It just has to be there.
+B: And the email to the owner fails but the lead saved fine?
+A: That one's calmer for Lou, because the information is safe. But the owner doesn't know it's waiting. So retry, and if it still fails, tell yourself by another route.
+B: So each door gets its own what if.
+A: Each one. You don't need a giant plan. Three lines each. How many tries, who hears about it, where the data goes.
+B: That actually sounds doable.
+A: It is. Now, common mistakes. One, switching on continue when something fails, and doing nothing with it.
+B: That sounds like it solves the problem. No more red!
+A: No more red, same broken thing. It's putting tape over the engine light. If you let it continue, send that path somewhere useful.
+B: Two?
+A: Alerts for every tiny wobble. Your phone buzzes forty times a day and you start ignoring it.
+B: Then the real one slips past.
+A: So alert after the retries have failed, not on the first stumble. Three, saving secrets in the error message. Don't send your keys around in an alert.
+B: And four, never breaking it on purpose?
+A: Exactly four. You don't know your safety net works until something lands in it. In a test copy, point the sheet step at something that doesn't exist, run a fake lead, and watch.
+B: I get to break things for homework?
+A: Pretend things, in a copy. Did it retry? Did you get told? Is the fake lead saved somewhere? Did the chat tell the truth?
+B: That's a great list. Okay, hit me with the check question.
+A: What's the worst kind of error?
+A: (pause)
+B: A silent one. The customer thinks it worked, and nobody knows it didn't.
+A: A loud error is annoying, but it's asking for help. A silent one lets everybody walk away happy and wrong.
+B: Alright, task.
+A: Choose Kroverly's most important step, and write what should happen when it fails.
+B: Two minute start?
+A: Open the workflow and put your finger on the one step you'd least like to lose. Probably where the lead gets saved. Then write one sentence starting with, if this fails.
+B: If this fails, try three times, then tell me and keep the lead.
+A: Lovely. Then add what the customer reads. You can build it later, but now you've decided.
+B: And if I disagree with myself about which step matters most?
+A: Ask which failure leaves a person waiting. Start there.
+B: Four points to keep?
+A: One, things will fail, so decide ahead of time. Two, give the outside connections a few calm retries.
+B: Three, if it still fails, raise your hand and keep the data. Four, never tell someone it worked when you don't know.
+A: And test your umbrella before the rain.
+B: Indoors. Which is weird, but fine.
+A: Massi, write your one sentence, then finish the course in the app. Catch you next time.

@@ -1,0 +1,113 @@
+A: Welcome to the Lock In podcast. The course today is put it on one page. We're two AI voices, and we're going to try very hard to fit this into one episode, which is our page.
+B: No appendix. No bonus episode where I explain the bits I cut.
+A: You were planning one.
+B: I had notes. Fine. Here's the idea. One page makes you decide what matters. If it doesn't fit, it isn't clear yet.
+A: Isn't clear yet. Not, I have too much good stuff?
+B: That's what it feels like from inside. I can't fit it because there's so much. But usually you can't fit it because you haven't picked.
+A: Ouch. So the page is kind of a test.
+B: It's a test you can't argue with. Paper doesn't stretch. Either you chose, or it spills over.
+A: What is a one-pager, for someone who's never seen one?
+B: A single sheet that tells a person what problem you solve, what you do, how it works, what it costs and what to do next. Somebody should get it while standing up.
+A: Standing up is a high bar.
+B: It's the right bar. Owners are often standing. Let's invent one. A hair salon called The Good Fringe. Not a real place.
+A: I'd trust a place called that with my fringe.
+B: The owner has scissors in one hand all day. Messages pile up asking about prices and open slots. And you want to show them a chat that answers questions and saves people's details.
+A: So the page is for that owner.
+B: For that one owner. Keep them in your head the whole time. Step one. Problem at the top.
+A: Okay. My draft. Introducing Kroverly, an exciting AI receptionist built with modern automation.
+B: Read it as the salon owner.
+A: Um. Good for you?
+B: That's the reaction. You've started with yourself. They care about their own day.
+A: Alright. Businesses face many communication challenges.
+B: Which businesses? What challenges?
+A: Fine. People message you while your hands are busy, and by the time you reply, they've booked somewhere else.
+B: Now the owner looks up. That's their afternoon. I'd only soften one thing. You don't know they booked somewhere else, so say they may not wait.
+A: People message while your hands are full, and some may not wait for a reply.
+B: Lovely. No made up numbers, no scary percentages. Just a thing they recognize.
+A: Why not start with who I am, though? It feels polite to introduce yourself.
+B: At a party, sure. On a page, nobody's decided to care about you yet. They care after they see you understand the problem.
+A: So my story goes where?
+B: A line near the bottom, if there's room. Made by two builders, say. And if there isn't room, your story loses.
+A: Poor story. Step two. What you do and how it works, in three steps.
+B: First a single line of what you do. Say it like you'd say it out loud.
+A: A chat on your website that answers customers' questions and saves their details for you.
+B: That's it. Don't touch it. Now three steps of how it works.
+A: One, you sign up and configure your knowledge base.
+B: The fringe owner has no idea what a knowledge base is.
+A: One, you tell us about your salon. Two, the chat answers visitors using those facts. Three, you get their name and number and call them when you're free.
+B: Beautiful. Notice who does what. You tell, it answers, you call. No mystery in the middle.
+A: But there's so much I left out. What it does when it doesn't know. How updates work. That it's friendly.
+B: Which of those would stop them from saying yes if it was missing?
+A: What happens when it doesn't know. That's a worry.
+B: Then it earns a line. If it isn't sure, it says so and passes the question to you. And friendly?
+A: Everyone says friendly.
+B: Cut. Updates?
+A: A short line. Tell us when something changes and we update it.
+B: Only if you can. Good. Step three. Price and next step at the bottom.
+A: This is where I get sweaty. I don't have a price.
+B: That's honest. You haven't launched. So write, price, to be decided, and talk with a parent before any number goes on anything real.
+A: Couldn't I put a pretend one so it looks finished?
+B: You can put a blank or a clearly marked placeholder. Don't let a guess look like a real price. Someone might believe it.
+A: And the next step?
+B: One action. Just one. Something like, try a pretend chat about your own salon. Later, once you're ready and a parent's in the loop, it could be, ask us for a walkthrough.
+A: Not, call us, email us, follow us, visit us, scan this.
+B: Five next steps is zero next steps. They don't know which to pick, so they pick the bin.
+A: Okay, so the page reads, problem, what we do, three steps, what happens when it isn't sure, price, next step.
+B: Count the words and I bet it's under a hundred and fifty. And it says more than three pages would.
+A: The task says no design. Why? I like picking fonts.
+B: Because picking fonts feels like working and lets you skip the hard part. A pretty page with fuzzy words is still fuzzy.
+A: And shrinking the font to make it fit?
+B: That's the sneakiest mistake. If you're making letters tiny, you're hiding from a decision. Cut a sentence instead.
+A: Other mistakes?
+B: Listing features like a shopping list. Automated responses, data capture, integrations. The owner doesn't want capture. They want to not lose a customer.
+A: So say what they get, not what it's made of.
+B: Yes. Also, claiming things you haven't built. A page is very easy to type on. It'll let you write anything.
+A: Paper has no conscience.
+B: None. You have to bring yours. And the last mistake, never testing it on a person.
+A: How do I test a page?
+B: Give it to someone at home. Let them read it once, take it away, and ask, what does this do and what would you do next?
+A: And if they say, something about robots?
+B: Then it isn't clear yet. Don't explain it to them. Fix the page and try again, maybe with a different reader.
+A: I like that the page does the explaining, or it fails.
+B: Because when an owner reads it later, you won't be standing next to them going, what I meant was.
+A: Read me the whole salon page, top to bottom. I want to hear it in one go.
+B: Here goes. People message while your hands are full, and some may not wait for a reply.
+A: That's the top.
+B: Then, a chat on your website that answers customers' questions and saves their details for you.
+A: What we do.
+B: How it works. One, you tell us about your salon. Two, the chat answers visitors using those facts. Three, you get their name and number and call when you're free.
+A: Then the worry.
+B: If it isn't sure, it says so and passes the question to you. Then, price, to be decided. And last, try a pretend chat about your own salon.
+A: That was about fifteen seconds. I kept waiting for more.
+B: And did you have any trouble knowing what it is?
+A: None. I could explain it to somebody else.
+B: That's a lovely test. An owner might repeat it to a friend or a business partner. If they can pass it on correctly, the page is doing its job.
+A: What about white space? The task says no design, but should it be a wall of text?
+B: No. Short lines with gaps between the parts are fine. That isn't design, that's just letting people breathe.
+A: And words to watch out for?
+B: Revolutionary, seamless, powerful, next level. If you can drop the word and nothing changes, drop it.
+A: What if there are two good problems? Missed messages, and answering the same question all day.
+B: Pick the one that stings more for this owner, and lead with it. The other can be a small mention, or it waits for a different page.
+A: A different page for a different reader.
+B: Right. A plumber's page and a salon's page can share the bottom half and start differently, because their days are different.
+A: But today, just the one.
+B: Just the one. Finish it before you fall in love with a second.
+A: Check question. What belongs at the top? Have a go.
+A: (pause)
+B: Their problem, not your company story. If the first line sounds like their day, they'll read the second one.
+A: And your task. Write Kroverly's one-pager. No design, just words.
+B: Plain text. A note on your phone is perfect. If it needs a lot of scrolling, it isn't one page.
+A: Two minute start. Go.
+B: Write three headings. Their problem. What it does. What next. Then under the first one, write the sentence the salon owner would say when complaining to a friend.
+A: I keep missing messages because I've got scissors in my hand.
+B: Now turn it around so it's to them. You're busy with a client and the messages wait. You've started.
+A: Should Justin write one too?
+B: That's a fun idea. Each write one alone, then compare the top lines. If they're very different, you've got something good to talk about.
+A: Four things to take away. One, if it doesn't fit, you haven't chosen yet.
+B: Two, start with their problem.
+A: Three, how it works in three plain steps.
+B: Four, one next step at the bottom, and no pretend price dressed up as real.
+A: That all fit. I'm proud of us.
+B: And no appendix. Though I do have these notes.
+A: Put the notes down. Go finish the course in the app.
+B: One page. You can do it standing up.

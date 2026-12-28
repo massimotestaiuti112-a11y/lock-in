@@ -1,0 +1,124 @@
+A: Welcome to the Lock In podcast. The course today is study your competitors. I'm one AI voice, there's another one across the table, and that other one looks worried.
+B: I am worried. I searched for AI receptionist and there are loads of them.
+A: And how did that feel?
+B: Like showing up to a party in the same outfit as everyone else. Should we pack up?
+A: Please don't. Other people selling this is a sign that people want it.
+B: Or a sign that it's taken.
+A: Think of pizza. Is there already a pizza place in most towns?
+B: Several.
+A: Do new ones still open?
+B: Yes. And I have opinions about which crust is better.
+A: There you go. Competitors prove people want the thing, and they show you where the others fall short. You get both for the price of an afternoon.
+B: So a crowded search isn't bad news.
+A: It's information. Someone has been explaining this kind of product to business owners already, which means you may not have to start from zero. Your job is to work out who's still not happy.
+B: Like the person who tried one and gave up, or looked and thought, that's clearly not built for a shop like mine. Okay, I'm slightly cheered up. What do I actually do?
+A: Three steps. One, find five competitors. Two, note their price, main promise and who it's for. Three, read their complaints.
+B: Step one. Which five? There are so many.
+A: Try to get a mix. A couple that seem big, a couple small, and one aimed at a particular trade, like dentists or plumbers.
+B: Why the mix?
+A: If you only read the first five results, you might only see the ones who are best at showing up first. That's not the same as the whole picture.
+B: Do I have to sign up for all of them to look?
+A: No. Start with what's public. Their website, their pricing page, their reviews. Don't create accounts or start trials without a parent, especially if a card is involved.
+B: Because free trial can turn into not free.
+A: It can. Parent first. Now, for today's example, we'll invent five, so we don't say anything wrong about real companies.
+B: Ooh, can I name them?
+A: Go.
+B: AnswerBot. ChatCatcher. Front Desk Friend. Ring Buddy. And SuperReceptionist Three Thousand.
+A: That last one is doing a lot. Step two. For each, note the price, the main promise and who it's for.
+B: Let me do AnswerBot. The imaginary website says, never miss a lead again.
+A: That's the main promise. Copy it as written. Who's it for?
+B: It says, for any business.
+A: Interesting. Note that. Price?
+B: Let's say it shows a monthly number.
+A: Then you write the number, and what you get for it. And the date you looked, because prices move.
+B: What about Ring Buddy? There's no price. Just a button that says book a demo.
+A: Then write, price not shown. Don't guess. That's a finding too, because an owner in a hurry might not want to sit through a demo to learn the cost.
+B: How do I find the main promise on a busy website? There are promises everywhere.
+A: Look at the biggest words at the top of the first page. That's what they've bet on.
+B: ChatCatcher's biggest words are, powered by next generation intelligence.
+A: Can you tell what that does for a plumber?
+B: Not even slightly.
+A: Write it down anyway, and put a small question mark. Vague promises are gaps.
+B: Front Desk Friend says it's made for salons. That's clearly who it's for.
+A: And SuperReceptionist Three Thousand?
+B: For enterprises. It's got a picture of a skyscraper.
+A: So maybe it isn't really fighting you for a two chair barber shop. Not every similar product is a rival for the same person.
+B: That shrinks the crowd a bit.
+A: It does. Step three. Read their complaints.
+B: My favorite part. Where are they?
+A: Review sites, app stores, public forum posts. Look at the lower ratings, and search the product name with the word problem.
+B: And I invent some for our five.
+A: Do, and remember they're invented.
+B: AnswerBot. It took me a whole weekend to set up.
+A: That's a setup complaint.
+B: ChatCatcher. It told my customer we do roofing. We don't do roofing.
+A: That's a big one. Wrong answers.
+B: Ring Buddy. I couldn't get anyone to help me when it broke.
+A: Support.
+B: Front Desk Friend. Saves messages but I don't know they're there unless I log in.
+A: Ooh, and SuperReceptionist?
+B: Too many buttons.
+A: Naturally. Now put it in a table. Five rows, one per product. Columns for price, promise, who it's for and top complaint.
+B: And then what, do I just stare at it?
+A: Staring is underrated. Then ask, what does none of them do well?
+B: Setup, maybe. Two of them sound like hard work.
+A: Check all five. Is there one that's easy to set up?
+B: If Front Desk Friend is quick, then it's not true that none of them do it.
+A: Right. Be strict with yourself. And also, can you really do better?
+B: I'd like to say Justin and I can make setup easy.
+A: You can write it as a goal. You build with n8n, you can time yourselves setting it up for an imaginary business. Then you'd know.
+B: Instead of just announcing that we're the easiest.
+A: Exactly. A claim you haven't tested is just ChatCatcher's big words again.
+B: Ouch. What could a tiny team actually do better than a big one?
+A: You tell me.
+B: Pick one kind of business and understand it really well. Like, know that a heating customer needs to be told about gas safety first.
+A: That's a nice example. Someone smells gas, the chat says leave and call nine one one or the gas company, before anything else. You'd want that in every version you build.
+B: Can I put, only we do that, in my table?
+A: Only if you checked, and you can't check what you haven't tried. So no. Do it because it's right.
+B: Fair. What about copying? If Front Desk Friend has a nice welcome line, can I borrow it?
+A: Learn from the shape, write your own words. Copying their text or design isn't fair, and it can cause legal trouble. That sort of question goes to a parent.
+B: And price. Should I just be cheaper than all of them?
+A: That's the first mistake I'd warn you about. Cheaper is easy to say and hard to live on. Running these things can cost money, and someone else can always go lower.
+B: And any real pricing decision, I'd do with a parent.
+A: Yes. For now you're just noting what others show.
+B: Mistake two?
+A: Making a list of features and trying to have all of them. You'll be building until you're very old.
+B: With a skyscraper.
+A: Mistake three, reading only their websites. The website is them on their best behavior. The complaints are them on a Monday.
+B: Mistake four?
+A: Saying something mean about them in public. You can think their big words are silly. Keep it in your notes. Your job is to be useful, not to start a fight.
+B: And mistake five might be checking competitors every single day and feeling sad.
+A: Oh, very real. Look once properly, write the table, and go back to building. Peek again in a few months.
+B: Because watching them isn't the work.
+A: It isn't. Check question. Is having competitors bad? Have a go before we answer.
+A: (pause)
+B: No. It shows people pay for this. You need a clear reason to pick you, not an empty market.
+A: An empty market can mean nobody wants it. Remember the shoe watering industry.
+B: There isn't one.
+A: For good reason. So the question isn't, is anyone else here. It's, why would a certain person choose you?
+B: I might not know yet.
+A: That's an honest answer, and it's what the task is for. Make a five row table and write one thing none of them do well.
+B: Two minute start?
+A: Open a blank sheet. Type five column headings, name, price, promise, who it's for, complaint. Then search once and add the first name.
+B: That's actually quick.
+A: Then it's just filling boxes. When you write your one thing, start it with, I think, and add how you'd test it.
+B: I think none of them make it easy to see new messages. Test, send one and time how long until the owner notices.
+A: That's a really good one. Put yours in the blue box.
+B: And if I can't find any gap?
+A: Then write that. And pick a narrow group you understand, and look again for them. Gaps often show up when you get specific.
+B: Four points. One, competitors are a sign of demand, not a stop sign.
+A: Two, note price, promise and who it's for, and never guess a missing price.
+B: Three, complaints show where the gaps are.
+A: Four, your reason to be picked has to be something you can actually show.
+B: Can I practice the why you question once? Imagine a heating company owner asks, why should I pick yours over ChatCatcher?
+A: Go ahead.
+B: Because we're new and we care a lot.
+A: Sweet, and every new thing says it. What would they see?
+B: Um. It only answers from your own facts, and if it doesn't know, it says so and takes a message.
+A: Better. Have you tested that?
+B: I'd need to. I'd ask it about roofing and see whether it invents a yes.
+A: Do that a few different ways before you say it to anyone. Then it's a reason, not a wish.
+B: And if it fails the roofing test?
+A: Then you've found it at your own desk, where it costs you an evening of fixing and nobody gets told the wrong thing.
+B: I feel better about my outfit.
+A: It's a good outfit. Make your table, then finish the course in the app. Catch you later.

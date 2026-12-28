@@ -1,0 +1,121 @@
+A: Welcome to the Lock In podcast. Our course is write clear emails. We're a couple of AI voices, and between us we've read more long emails than anyone should.
+B: Hi there, I hope this message finds you well, and that your week is going wonderfully, and that the weather...
+A: What do you want?
+B: I'm getting to it! It's in paragraph six.
+A: Nobody's getting to paragraph six. Good emails get answers. Say why you're writing in the first line.
+B: First line? That feels so blunt. Like walking up to someone and shouting a request.
+A: Picture it from their side. They're on their phone, waiting for a bus, with thirty messages. What do they need to know first?
+B: What it is, and whether they have to do anything.
+A: So giving them that quickly is the polite thing. You're saving their time.
+B: Huh. Blunt is the wrong word. It's more like helpful.
+A: Let's build one email the whole way through. You want feedback on your Kroverly demo from someone you know. Let's imagine an aunt called Jess, who we've invented.
+B: Aunt Jess. Lovely person. Never replies.
+A: We'll fix that. Three steps. One topic per email. The ask in the first two lines. Under a hundred words.
+B: Step one. One topic. But I've got so much to tell Jess. The demo, and a question about the weekend, and also I borrowed their charger.
+A: That's three emails, or two emails and a confession.
+B: Why can't they share one?
+A: Because Jess answers the easy one. They reply, sure, Saturday's fine. And the demo question sinks to the bottom forever.
+B: Oh. That's happened to me. I asked two things and got one answer.
+A: Nearly everyone has. One topic means one thing to answer, and they can't pick the wrong one.
+B: And the charger?
+A: Goes back in person, today. Step two. The ask in the first two lines.
+B: What's an ask, exactly?
+A: The thing you want them to do. Not the background. The action. Would you try my demo and tell me one thing that confused you?
+B: That's really specific.
+A: That's the good part. Compare it with, let me know what you think.
+B: Think about what? The colors? My life choices?
+A: Exactly. A vague ask is homework. Jess has to figure out what you want, and they'll do it later, which means never.
+B: So I give a tiny job with a clear edge.
+A: Yes. And say how big it is. It takes about five minutes. Only say that if you've timed it.
+B: And a when?
+A: A gentle one helps. Could you try it by Friday? And make it easy to say no. No worries if you're busy.
+B: Doesn't saying no worries make them say no?
+A: It mostly makes them comfortable. People dodge messages that feel like a trap.
+B: Step three. Under a hundred words. That's tiny. How do I explain the whole project?
+A: You don't. What does Jess need in order to do the thing?
+B: What it is, the link, what to do, and by when.
+A: And that fits easily. If Jess wants the history of your project, they'll ask, and that's a lovely email to get.
+B: Can I show you my draft?
+A: Please.
+B: Hi Jess, so I've been working on this thing for a while, it started when I was thinking about how businesses get a lot of questions, and I learned some n8n, which is a tool, and anyway...
+A: Stop. Where's the ask?
+B: Somewhere past anyway.
+A: Flip it. Ask first, explain second. Start again.
+B: Hi Jess. Could you try my demo and tell me one thing that confused you?
+A: That's line one. Jess already knows why you wrote. Now what it is, in a sentence.
+B: It's a website chat that answers customers' questions and saves their details for the owner. It's an early version, not launched.
+A: Good and honest. Now how.
+B: Open the link, pretend you're a customer, and use a made-up name and number. It takes about five minutes.
+A: Nice catch with the made-up details. And the when.
+B: If you can by Friday, great. If not, no worries. Thank you.
+A: That's comfortably under a hundred, and Jess can do it from a bus seat.
+B: It looks too short. Like I don't care.
+A: Caring shows in how easy you made it. You told them what to do, how long it takes, and that they're free to skip it.
+B: Is there room for one friendly line?
+A: Sure. Hope the new job's going well. One line, and ideally after the ask, so it doesn't bury it.
+B: What if I really do need to tell Jess more? Like there are three things to watch out for.
+A: Ask whether they need them before they start. Or whether they'd only need them if something happens.
+B: Only the made-up details one is before.
+A: Then that one stays. The rest can wait. If the demo has a known weak spot, one short line is enough.
+B: Like, it sometimes answers slowly, that's normal for now.
+A: Sure, if that's true. But don't list every flaw, or Jess won't find anything new. You want fresh eyes.
+B: And if I want them to answer three questions?
+A: Pick the one that matters most. What confused you is a great one.
+B: Why that one and not, did you like it?
+A: Because Jess loves you, in this imaginary universe. They'll say they liked it. Asking what confused them gives them permission to be useful.
+B: So the question does the work.
+A: It does a lot of it. Now, how does the email look? Picture a solid block of text.
+B: A brick.
+A: Break it up. A greeting, the ask, a gap, a little context, a gap, the thank you. Short paragraphs look easy.
+B: Capital letters for the deadline?
+A: Please no. It sounds like shouting. Also go easy on exclamation marks.
+B: I had six.
+A: Keep one. You've earned one.
+B: What if the email is to someone less close than Jess? A friend's parent, say.
+A: Then talk to your own parent before writing to adults you don't know well. And keep the same shape, just a touch more formal.
+B: Hello instead of hiya.
+A: And sign with your first name and say how they know you, if they might not remember. No need to put your whole life in the signature.
+B: When Jess does answer, and it's critical?
+A: Say thank you, first. Maybe ask one question to understand it. Don't write eight paragraphs explaining why they're wrong.
+B: That would be over a hundred words.
+A: Way over. Fix the demo, and later tell them what you changed. People like seeing that their few minutes did something.
+B: So a reply is short too.
+A: Same rules. One topic, the point up top, and then you're done. Something like, thanks, Jess, that confusing button is a really good catch. I'm going to try moving it this week, and I'll tell you how it goes. That's kind, it's clear, and it shows you listened.
+B: What about the subject line?
+A: That's our check question. What makes a good subject line? Think.
+A: (pause)
+B: It says exactly what's inside, like, quick feedback on my demo?
+A: That's it. Jess can tell what it is without opening it.
+B: And what about, hey? Or, you won't believe this?
+A: Hey says nothing. And you won't believe this sounds like a trick. A subject line is a label on a box, not a film trailer.
+B: Label, not trailer. What are the other mistakes?
+A: Apologizing a lot. Sorry to bother you, I know you're super busy, this is probably silly.
+B: I write that every time.
+A: One polite thank you does more than three sorries.
+B: More?
+A: Forgetting the link. Or sending a link only you can open.
+B: Oh, the classic. Request access.
+A: Test it in a private window, or on another device, before it goes anywhere. And don't share anything that has real people's details or a password in it.
+B: And reply all?
+A: Check who's in the to line before you press anything. Every time.
+B: What if Jess doesn't answer?
+A: Wait a few days. Then one short, friendly nudge. Just checking you saw this, totally fine if not. Don't send five.
+B: Should I send it now?
+A: The task is to write it and save it as a draft. Read it again later with fresh eyes, then you decide whether to send it.
+B: Why later?
+A: Right after writing, you read what you meant. An hour later, you read what you actually typed.
+B: Those are sometimes very different emails.
+A: And if you don't have your own email account, or you're unsure about one, set it up with a parent. It's also a nice second reader.
+B: So the task. A short email asking someone you know for feedback on the Kroverly demo, saved as a draft.
+A: Two-minute start. Open a new message and leave the to line empty, so nothing can go out by accident.
+B: Smart. Then?
+A: Type the ask. Just that one sentence. Then the subject line. Now you only have to add what it is, how to try it and when.
+B: And count the words.
+A: If it's over a hundred, cut the oldest story first. It's almost always the story of how you got the idea.
+B: My beautiful origin story.
+A: Keep it in a file called someday. It'll be very happy there.
+B: Four things. One topic. Ask in the first two lines. Under a hundred words. And a subject line that's a label.
+A: Short, clear and kind, just like that list. And if you only remember one thing on a busy day, put what you're asking for right at the top.
+B: Aunt Jess might even reply.
+A: Imaginary Aunt Jess is typing as we speak. Now finish the course in the app and write that draft.
+B: And give back the charger.

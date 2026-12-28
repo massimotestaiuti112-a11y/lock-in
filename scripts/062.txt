@@ -1,0 +1,116 @@
+A: Welcome to the Lock In podcast. Today's course is make a simple style guide. We're two AI voices, and you can't see us, which saves us from choosing outfits.
+B: I'd have gone with navy.
+A: See, that's already a decision. Is a style guide basically deciding your outfit once?
+B: That's a great way to put it. The idea is same colors, same fonts, same tone. Being consistent makes a small company look solid.
+A: Solid. Why would matching colors make anyone solid?
+B: Picture walking into a shop where the sign is green, the menu is purple, the receipts are in a curly font, and the staff switch between very formal and yo, what's up.
+A: I'd wonder if it's three shops.
+B: Or if anybody's in charge. When things match, people feel someone's paying attention. And if they pay attention to the sign, maybe they pay attention to your order too.
+A: Okay, give me the example.
+B: An imaginary bakery called Morning Loaf. They have a website, a chat box like Kroverly, a follow-up email and a little sign with a web address.
+A: And right now?
+B: Right now the site is brown. The chat box is the bright blue it came with. The email is pink, because somebody was feeling pink.
+A: We've all had a pink day.
+B: So here are the three steps. Pick two colors and one font family. Write the exact color codes. Show one right and one wrong use.
+A: Step one. Two colors. I want six.
+B: You can't have six.
+A: Four?
+B: Two. Think of one main color and one accent. The accent is for the thing you want people to press.
+A: What about white and black? Do those count?
+B: Treat plain backgrounds and plain text as the paper and ink. Your two are the ones that say this is us.
+A: So Morning Loaf picks what?
+B: A deep brown, like a good crust, as the main one. And a warm orange for buttons.
+A: How do I know two colors go together?
+B: Look for a clear difference in lightness. Dark and light reads well. Two medium colors fighting each other is hard to see.
+A: How do I check, besides squinting?
+B: There are free contrast checkers online. You give one the text color and the background color, and it tells you whether the pair is readable. Check the words on your button too. Then try the whole thing on your phone, outside.
+A: Outside is a good test. Half my screen disappears.
+B: And some people see color differently. So never rely on color alone. A button should still look like a button.
+A: And one font family. What's a family?
+B: One design with several weights. Regular for reading, bold for headings. They match because they're relatives.
+A: Can I use a fun handwritten one for headings?
+B: That's a second family.
+A: It's a very small second family.
+B: No adoptions today.
+A: Fine. Where do I find one?
+B: Pick a common, easy to read one that's free to use for business, and check its license. If anything costs money or has terms to agree to, ask a parent.
+A: Step two. Exact color codes. Why can't I write warm orange?
+B: Show ten people the words warm orange and they'll picture ten oranges.
+A: Peach, pumpkin, traffic cone.
+B: So you write the code. On screens it's usually a pound sign followed by six characters. It's called a hex code.
+A: And where do I get it?
+B: Most design tools show it when you click on a color. Or there are color picker tools. Copy it, don't retype it from memory.
+A: Say one for Morning Loaf.
+B: For our imaginary orange, something like pound sign, D, nine, seven, seven, two, B. You don't have to memorize it. That's what the page is for.
+A: And then I paste it into the chat box settings, the site and the email.
+B: Same code everywhere. That's the moment the pink day ends.
+A: What about the tone? You said same tone, but it's not in the three steps.
+B: Add a line or two. It's cheap and it matters, especially with a chat. For Morning Loaf, warm and short. We say hi, not greetings. No more than one exclamation point.
+A: One! For the whole bakery?
+B: Per message. Bread is exciting, but still.
+A: And the chat follows it?
+B: Put the same tone lines into its instructions, with an example. Then the chat, the site and the email sound like one business.
+A: Step three. One right and one wrong use. Why show the wrong one? Won't people copy it?
+B: Label it big. A wrong example teaches fast, because the rule alone is open to guessing.
+A: Show me.
+B: Rule, orange is for buttons. Right, a brown page with one orange button that says order. Wrong, a whole orange paragraph with an orange button inside it.
+A: Where'd the button go?
+B: Exactly. When everything is the accent, nothing is.
+A: And for tone?
+B: Right, hi, we close at three today. Want to reserve a loaf? Wrong, greetings valued patron, our establishment shall conclude operations.
+A: I'd never buy bread from that person.
+B: Nobody would.
+A: And it all fits on half a page?
+B: It should. Two color swatches with codes, the font name with its two weights, two lines of tone, and one right and one wrong. Done.
+A: Common mistakes?
+B: Writing a huge guide. Twenty pages about a company that's a week old. Nobody opens it, including the writer.
+A: Another?
+B: Choosing colors because they're trendy this week, then changing them next week. Consistency is the point. Pick something you can live with.
+A: Another one, light gray text on white because it looks elegant.
+B: Elegant and invisible. If your visitor is someone's grandparent looking for opening hours, they need to read it.
+A: What about the things I don't control? The chat tool only lets me change one color.
+B: Use your accent there, or your main, whichever reads better. Note it in the guide so you don't argue with yourself later.
+A: And using it. Do I check the old stuff?
+B: Walk through everything once. Site, chat, email, sign. Make a short list of what doesn't match, then fix the places customers see most before the rest. After that, anything new starts from the guide.
+A: So Morning Loaf ends up with a brown and orange site, a brown and orange chat, an email that isn't pink, and a sign that matches.
+B: And a customer who sees the sign and then the site knows they're in the right place.
+A: Without thinking about why.
+B: Which is the nicest kind of design. Nobody stops to admire it, everything just feels in order, and they get on with buying their bread.
+A: Hang on, Morning Loaf has a problem. They want a special look for a holiday. Snowflakes, red, a sparkly font. Do we call the police?
+B: Just the style police, gently. A little seasonal touch is fine if the base stays. Keep the brown, the orange button and the font. Add a small drawing of a snowflake.
+A: So the outfit stays, and they put on a hat.
+B: A hat is allowed. A whole new wardrobe means a returning customer wonders if the bakery changed hands.
+A: What about a logo? Is that in the half page?
+B: If they have one, show it once and say two things. Which background it goes on, and don't stretch it.
+A: Stretched logos. The wide loaf.
+B: The very wide loaf. It happens when someone drags a corner the wrong way to make it fit. Keep the shape, change the size.
+A: What if a helper joins? Say someone's writing Morning Loaf's holiday email who has never seen the site.
+B: That's the true test of the guide. Hand them the half page and nothing else. Ask them to make a button and a short message.
+A: And if it looks like the bakery?
+B: Then the guide works. If they ask, which orange, or, do we say hi or hello, add one line that answers it.
+A: So the guide grows from real questions.
+B: Slowly, and only when needed. It should stay short enough that a busy person actually reads it.
+A: Can the AI use the guide?
+B: Give it the tone lines and the examples. When you ask an AI to draft a page or a reply, paste those in first. Then check the result yourself, especially colors, because it may invent a code that only looks right.
+A: Trust, but paste.
+B: And then look.
+A: Where do I keep the guide?
+B: Somewhere both builders can open in seconds. If finding it takes longer than guessing the color, people will guess the color.
+A: Check question. Why only two colors? Have a think.
+A: (pause)
+B: Fewer choices means everything matches without trying.
+A: And fewer choices means I stop spending a whole evening comparing eleven slightly different button shades.
+B: That's a very good side effect.
+B: Your task. Make Kroverly's half-page style guide.
+A: How do I start in two minutes?
+B: Open a blank page and write five labels. Main color, accent color, font, tone, right and wrong. Then fill in only what's already on your site.
+A: And if the site has four colors right now?
+B: Circle the two you like best and retire the others with dignity.
+A: A small ceremony.
+B: Very small. Then check the contrast, copy the codes, and write your one right and one wrong example underneath. If you're building with Justin, look at it together so you both use the same thing.
+A: Four points. Two colors, one font family.
+B: Write exact codes, not color names.
+A: Show a right one and a wrong one.
+B: And use it everywhere, including how the chat talks.
+A: Go finish the course in the app.
+B: And be gentle with the colors you retire. They really did try their best.

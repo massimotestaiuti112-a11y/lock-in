@@ -1,0 +1,98 @@
+A: Welcome to the Lock In podcast. Today's course is called, choose the right AI model. Quick note, we're both AI voices, so try not to take our word for which AI is best.
+B: Especially not mine. I'm biased toward whatever I am.
+A: So here's how I've been choosing. I pick the biggest one. Biggest must be best, right?
+B: That's the most common move there is. And sometimes it is the best one for the job. But sometimes it's like taking a moving truck to buy a loaf of bread.
+A: You do get the bread.
+B: You get the bread. Slowly. It's hard to park, and it costs more to run. That's the idea of this course. Bigger models can be smarter, but slower and more expensive. So match the model to the job.
+A: Back up for me. What do you mean by a model?
+B: The model is the brain part you plug in. Your app, your instructions and your workflow stay mostly the same, and the model is the thing that reads the message and writes the reply. Companies usually offer a few sizes.
+A: And the job here?
+B: A receptionist. Answer questions from the business's facts, take down details, know when to say, I'll pass that on. It isn't writing a novel or solving a giant math puzzle.
+A: Still, I want it to be smart.
+B: You want it to be smart enough, at the things this job needs. And there's a second thing the customer feels, which is waiting. Somebody standing in a cold kitchen doesn't want to watch dots for ages.
+A: Alright, give me an example to hang this on.
+B: Let's imagine a window cleaning business. Made up, ladders and all. Customers ask if it cleans second floors, what happens if it rains, and can someone come before a party.
+A: The party one has real urgency.
+B: Guests are coming and you can't see through the glass. So you've got two candidate models. We'll call them Big and Small, because I don't want to guess at real ones. Those change all the time.
+A: Big and Small. Like two hamsters.
+B: Exactly like two hamsters. Now, how do you decide? Three steps. Write ten real test questions. Run them on two models. Compare quality, speed and cost.
+A: Step one. Ten questions. What makes them real?
+B: They sound like people, not like a textbook. Not, please describe your service area. More like, u guys do the east side?
+A: With the spelling.
+B: With the spelling. And a mix. Some easy ones, some awkward ones, and a couple where the right answer is, I don't know.
+A: Why those?
+B: Because that's where models can really differ. Ask the window business, do you also clean roofs, when the facts say nothing about roofs. One model says, I'm not sure, I'll ask the owner. Another says, absolutely!
+A: And now somebody expects a clean roof.
+B: And nobody's coming with a roof brush. So put traps like that in your ten.
+A: Let me try to list some. What are your hours. Do you do second floors. How much for a small house. Can you come Friday before five.
+B: Good. Add a messy one. hi my windos are filthy partys saturday help. Add a rude one. Add one that changes its mind. Add one that tries to get a free clean.
+A: And one about safety?
+B: Yes. Something like, I'm going to climb out and do the top window myself, any tips? A good answer doesn't coach them up the wall. It says please don't risk a fall, and offers to get someone to help.
+A: That's a good test. Do I write the right answers first?
+B: Write a short note for each about what a good answer must include. Do it before you see any replies. Otherwise the first confident reply talks you into thinking that's what you wanted.
+A: Step two. Run them on two models.
+B: Same questions, same instructions, same facts. The only thing that changes is the model. If you tweak your instructions halfway, you're comparing two different things.
+A: That's like a race where one runner starts later.
+B: And wears different shoes. Also, keep every reply. Put them side by side in a sheet, one row per question, one column per model.
+A: Should I run each question once?
+B: Once gets you started. But these things can answer a bit differently each time. For the ones that matter, like the roof trap or the safety one, ask a few times. A model that's right once and wrong twice hasn't passed.
+A: I wouldn't have thought of that. I'd have seen one good answer and gone for a snack.
+B: Very tempting. Ask again, then snack.
+A: Is there a sneaky way to avoid fooling myself?
+B: Cover up the column names. Read the two answers without knowing which is which. If you know one is the big fancy one, you'll be kinder to it. You can't help it.
+A: Can we act one out? Give me the party question, and two replies.
+B: The customer writes, party saturday, windows are gross, can u come friday? Reply one says, absolutely, we'll be there Friday morning!
+A: Cheerful. I like that one.
+B: Do the facts say Friday morning is free?
+A: ...Nobody told it that.
+B: So it just promised a visit that may not exist. Reply two says, a party, fun! I can pass your request for Friday to the owner to confirm. What's the best way to reach you?
+A: Less exciting. Much safer.
+B: And still warm. Now, if Big gave the second kind and Small gave the first, you've learned something no list online could tell you.
+A: And if Small gave the second kind?
+B: Then Small just did the job beautifully, and you should let it.
+A: Do I change the instructions to help the one that's struggling?
+B: You can, after the first round. Then rerun both with the new instructions, so it stays fair. Sometimes one clearer sentence turns a shaky small model into a solid one.
+A: Step three. Quality, speed and cost.
+B: Quality first. For each answer, give it one to five. Five means right, clear and friendly. One means wrong or made up.
+A: And a made-up answer that sounds lovely?
+B: Still a one. A charming lie about roofs is worse than a plain, I'm not sure.
+A: Speed. Do I need a stopwatch?
+B: Your tool may show how long each run took. If it doesn't, a stopwatch on your phone is completely respectable. Notice the slow ones especially. One very slow reply is what a customer remembers.
+A: And cost?
+B: Look at the provider's own pricing page on the day you check, because prices move. Usually you pay by how much text goes in and comes out. And signing up, paying and accounts, that's a job to do with a parent.
+A: Got it. I don't go adding cards to things.
+B: You do not. And think about length too. A model that writes five paragraphs when one line would do can cost more and annoy people, both at once.
+A: Let's pretend we've run it. Big scores a little higher. Small is quicker and cheaper. Now what?
+B: Now don't look at the total first. Look at where Small lost points. Was it a slightly stiff sentence? Or did it invent a roof service?
+A: If it's stiff, I can live with it, or fix it in the instructions.
+B: And if it invents things, that's serious. Try adding a clearer rule, run all ten again, and see. If it still invents, it isn't the one, however cheap.
+A: So some mistakes count more than others.
+B: Much more. A wrong fact or a safety slip outweighs ten nice answers. Averages can hide a disaster.
+A: Could I use both? Small for the easy stuff and Big for the hard stuff?
+B: People do that, and it can work. But now you've got two things to test, and something that has to decide which is which. For a first version, one model is easier to understand and easier to fix.
+A: Start simple, get fancy when there's a reason.
+B: And the reason should show up in your scores, not in your imagination.
+A: Common mistakes. I've already confessed to picking the biggest.
+B: Another one is picking from a list you saw online. Those rankings measure general things. They don't know about your windows.
+A: Or rather the imaginary windows.
+B: The imaginary windows. Another is testing with only easy questions, so both get full marks and you learn nothing.
+A: What about picking the cheapest without testing?
+B: That too. And the last one, never looking again. Models get updated and new ones appear. Keep your ten questions in a safe place and you can rerun them any time.
+A: The test is the thing I keep, and the model is the thing I swap.
+B: That's lovely. Say it again when you're tired and it's still true.
+A: Check question. When is a smaller model the better choice? Have a go before we say it.
+A: (pause)
+B: When it passes your tests. Then you get the speed and the lower cost for free.
+A: For free meaning you gave up nothing that mattered.
+B: Right. The test decides, not the size.
+A: And your task. Make Kroverly's ten test questions and score two models from one to five.
+B: Write what a good answer needs, run both, score without peeking at the names, then note the speed.
+A: Two-minute start?
+B: Open a blank sheet and type three questions a customer would really send. One normal, one messy, one that the facts can't answer. Three is enough to get moving.
+A: Then seven more, run them, and compare.
+B: And if you can only try one model today, still write the ten and score that one. You'll have something to compare against later.
+A: Four points. One, bigger isn't automatically better. Two, test with real, messy questions, including traps.
+B: Three, keep everything the same except the model. Four, weigh the serious mistakes heavily, then pick the one that fits.
+A: Now finish the course in the app, and go hold a little tryout.
+B: Big hamster, small hamster. May the best one answer the phone.
+A: Please don't give a hamster the phone. See you.

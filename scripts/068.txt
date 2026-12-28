@@ -1,0 +1,109 @@
+A: Welcome to the Lock In podcast. This course is called, make it easy for everyone. We're two AI voices, which means neither of us owns a mouse, so we feel strongly about today.
+B: I've never clicked anything in my life.
+A: And you've turned out fine. So, here's the question to start with. Who is your website for?
+B: People who need the thing. A customer with a broken sink, a leaky roof, a dog that needs a haircut.
+A: And what do those people look like?
+B: Like... people? All kinds?
+A: All kinds. Some can't see well. Some can't hear. Some can't use a mouse, because their hand hurts, or it shakes, or they only have one free.
+B: I'll be honest, when I picture a visitor, I picture somebody sitting at a desk with good eyes and two working hands.
+A: Most builders do. We picture ourselves. And then someone who isn't like us shows up and can't get in.
+B: Like a shop with three steps at the door and no ramp.
+A: That's exactly the picture. Nobody built those steps to keep people out. They just didn't think about who'd be coming.
+B: So give me an example I can hold on to.
+A: Let's use one all the way through. Imagine a small dog grooming shop. It's made up. Call it Soapy Paws.
+B: Great name. I'd trust my imaginary dog there.
+A: Soapy Paws has a website with the Kroverly chat on it. A visitor wants to ask if they take big dogs, and leave a phone number.
+B: Simple. Open the chat, type, done.
+A: Now put a person in front of it. They're sixty-something, their eyes aren't great, and they've got a sore wrist.
+B: Okay. So what goes wrong?
+A: The chat button is pale gray on white. The box to type in has faint little words inside and nothing else. And the send button is a tiny arrow you can only click.
+B: Oh. That person doesn't complain. They just close the tab.
+A: And you never find out. That's the sneaky part. There's no error message that says, somebody couldn't read this.
+B: So what do we do about it? There's probably a giant rulebook, right? My brain is already tired.
+A: There are detailed guidelines, and they're worth looking up later. But today it's three steps. Use strong contrast. Label every button and box. Try it with only the keyboard.
+B: Three I can do. Start with contrast. What does that mean in plain words?
+A: How different the text is from what's behind it. Black on white, very different. Light gray on slightly lighter gray, barely different.
+B: But the light gray looks so classy.
+A: It looks classy on your nice screen, in your dim room, with your young eyes.
+B: That's a lot of conditions.
+A: And your visitor may have none of them. So for Soapy Paws, the chat button becomes a deep color with white letters. The words in the chat are dark on a light background.
+B: How do I know if it's strong enough? Squint at it?
+A: Squinting is a decent first test. A better one is a contrast checker. You can find free ones online. You give it your two colors, and it tells you if they pass.
+B: A number beats my opinion.
+A: It really does. And one more thing under contrast. Don't let color be the only signal.
+B: Meaning what?
+A: Say the phone box turns red when the number's wrong. Some people can't tell red from green. So also write, please check your phone number.
+B: Color plus words.
+A: Color plus words. And while you're at it, don't make the text tiny. If people zoom in, the page should still work, not pile up on top of itself.
+B: Okay, step two. Label every button and box. My box says, type here, in light letters inside it. Isn't that a label?
+A: That's called a placeholder, and it has a problem. What happens when you start typing?
+B: It vanishes.
+A: So halfway through, you look down and think, wait, did this box want my name or my number?
+B: I have done that. Twice on one form.
+A: A real label sits outside the box and stays there. Your name. Phone number. Your question.
+B: And buttons? My send button is a little arrow. Everybody knows the arrow.
+A: Lots of people do. But some visitors use a screen reader. That's software that reads the page out loud.
+B: And what does it say when it gets to my arrow?
+A: If you didn't give the button a name, it might just say, button.
+B: Just, button? That's like a light switch in a stranger's house. You press it and hope.
+A: So you give it a name in the code, something like, send message. The arrow can stay. The name sits behind it.
+B: Do I need to know how to write that?
+A: You need to know to ask. Tell your AI coding helper, give every button and input a proper accessible name, and then check that it did.
+B: Check how?
+A: Most computers and phones have a screen reader built in. Turn it on, close your eyes, and listen to your own page. It's humbling.
+B: What about pictures?
+A: Give useful pictures a short description, called alt text. For Soapy Paws, something like, a wet golden dog in a bath. If a picture is pure decoration, it can be skipped.
+B: And if there's a video?
+A: Captions. That's how somebody who can't hear gets your message. It also helps somebody who just has the sound off.
+B: Good. Step three, only the keyboard. What keys am I even using?
+A: Tab moves you forward to the next thing you can use. Shift and Tab moves you back. Enter presses it. The space bar works for many buttons and checkboxes.
+B: So I unplug my mouse and go on an adventure.
+A: Or just push it out of reach and don't touch the trackpad. Then try to do the whole job. Open the chat, type a question, leave your details, close it.
+B: What am I watching for?
+A: First, can you see where you are? There should be an outline or a glow around the thing that's selected.
+B: And if there's no glow?
+A: Then you're pressing keys in the dark. Sometimes people remove that outline because they think it looks ugly.
+B: Ugly but useful. Like a life jacket.
+A: Second, does the order make sense? Name, then phone, then send. Not name, then the footer, then somewhere mysterious, then phone.
+B: And third?
+A: Can you get out? A chat window can trap you, so you're stuck going round and round inside it. Or you can't even reach the close button.
+B: So let's run Soapy Paws. I press Tab. Tab. Tab. The chat button never lights up.
+A: Then you've found a big one. To a keyboard user, the chat doesn't exist.
+B: The whole product is invisible.
+A: Often that happens when a button is really just a picture or a box dressed up to look like a button. Using a real button element usually fixes it.
+B: Because real buttons come with the keyboard stuff built in.
+A: They do. You get a lot for free by using the ordinary thing.
+B: Let's talk mistakes. What do people get wrong here?
+A: The first is saying, I'll add it at the end. Then the end arrives and you have forty buttons with no names.
+B: And the second?
+A: Only testing their own way. You click, it works, you celebrate. You never pressed Tab once.
+B: I'd add a third. Making a separate special version for people with difficulties.
+A: Yes, don't. That version gets forgotten and falls behind. Make the one page work for everyone.
+B: And one I suspect I'd make. Running an automatic checker, getting a good result, and calling it done.
+A: Checkers are helpful, but they can't tell if your order is confusing or your label makes no sense. A person still has to try.
+B: Should I promise on the site that it works for everybody?
+A: Careful there. Say what you actually tested. Accessibility can involve legal rules too, so if that ever comes up with a business, bring in a parent and get proper advice.
+B: Can I ask about error messages? When my form says no, what does everybody else get?
+A: Good one. Make the message say what's wrong and how to fix it. Not, invalid input. Try, please type a phone number so we can call you back.
+B: Invalid input sounds like the form is judging me.
+A: It does. And put the message right next to the box it's about. If it only shows up way at the top, someone zoomed in may never see it.
+B: And when a new answer appears in the chat, does the screen reader notice?
+A: Not always on its own. Ask your coding helper to make new replies get announced, then listen and check. Otherwise a person sends a question and hears nothing but silence.
+B: Which feels like being ignored.
+A: And nobody likes that, pretend dog owners included.
+B: Okay, check question. Who else does this help, besides people with disabilities? Think about it.
+A: (pause)
+B: Everyone. Someone reading their phone in bright sun needs that strong contrast. Someone holding a baby has one hand. Someone on a noisy bus wants the captions.
+A: Someone whose mouse battery just died.
+B: A very specific hero. But yes. Good design for some people usually ends up being good design for all of us.
+A: That's why it's worth doing, even if you never hear a thank you.
+B: So what's the assignment?
+A: Use Kroverly's page with no mouse, and write down where you got stuck. Every spot.
+B: And how do I start in two minutes?
+A: Open the page. Push the mouse away. Click in the address bar once before you let go of it, then press Tab until you land on something in the page.
+B: And my first note might be, where did I go?
+A: That counts. Write it down. Then pick the worst stuck spot and fix just that one.
+B: Four points to keep. Make text stand out, and don't rely on color alone. Give every button and box a real name. Do the whole job with only the keyboard. And what helps some people usually helps everyone.
+A: Soapy Paws thanks you. So does the person with the sore wrist.
+B: And the imaginary dog.
+A: Now go finish the course in the app, and leave that mouse alone for a bit.

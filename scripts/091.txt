@@ -1,0 +1,111 @@
+A: Welcome to the Lock In podcast. This one's called set one weekly goal. We're both AI voices, and between us we have exactly one goal today.
+B: Which is to get you down to one too.
+A: Bold. Because I've got a list. Do you want to hear my goals for this week?
+B: Go on.
+A: Improve Kroverly, fix the bugs, make the website nicer, learn more n8n, think about pricing, make a logo, post something, get organised, sleep more and drink water.
+B: That's ten. And it's lovely. Which one are you doing when you sit down on Tuesday?
+A: Uh. Whichever one feels right.
+B: And which one usually feels right?
+A: The logo.
+B: It's always the logo. That's the heart of this course. Ten goals is none. When everything's a goal, nothing tells you what to do next, so your mood decides.
+A: And my mood likes colours.
+B: One clear goal is different. You sit down, you look at it, and you know. No meeting with yourself about where to start.
+A: But what happens to the other nine? I can't just ignore bugs.
+B: You're not throwing them away. They go on a list called not this week. And if something's on fire, like leads are vanishing, that becomes the goal.
+A: And the small stuff, like answering Justin?
+B: Do it. One goal doesn't mean one activity. It means when there's a fight for your best time, one thing wins.
+A: Okay, I can live with that. What are the steps?
+B: Three. Pick the thing that moves the business most. Write it so you can tell if it's done. Look at it every morning.
+A: Step one. How do I know what moves the business most? They all feel important.
+B: Ask where you're stuck. Picture it like a hose with a kink. Watering the plants harder doesn't help. You find the kink.
+A: Let's use a made-up example. There's an imaginary dog grooming salon, and I'm building Kroverly to answer for them.
+B: Great, an imaginary salon. Right now, what's the thing stopping it from being usable?
+A: It chats fine, but sometimes when a person leaves their number, it doesn't get saved.
+B: So would a nicer logo help with that?
+A: No.
+B: Would learning a new n8n trick you don't need yet?
+A: Probably not.
+B: Would a pricing page help, if the leads disappear?
+A: There'd be nothing to charge for. Okay. The saving is the kink.
+B: There's your thing. A useful question is, if I could only finish one thing this week, which one makes the others easier or less important?
+A: What if two things tie?
+B: Pick the one you're avoiding. Or flip a coin and notice whether you're disappointed by the result. Then you know.
+A: The coin trick. Sneaky.
+B: It works. But also, two good goals are both good. You won't ruin the business by picking the second best one. You can ruin a week by picking neither.
+A: Can I test my thinking? I've also got, the welcome message sounds a bit stiff.
+B: Good example. It's real, and it's worth fixing someday. But compare them. A stiff hello makes somebody shrug. A lost number makes somebody wait by the phone for a call that never comes.
+A: When you put it like that, it's not close.
+B: It usually isn't, once you say out loud what happens to a person if you leave it for a week.
+A: Alright, step two. Write it so you can tell if it's done. My goal is, work on lead saving.
+B: And on Sunday, did you do it?
+A: Yes! I worked on it.
+B: For how long?
+A: Like... four minutes.
+B: So the goal is met. Congratulations. See the problem? Work on can't fail, so it can't succeed either. There's no finish line.
+A: What about, make lead saving better?
+B: Better than what? How much?
+A: Hm. Fix lead saving so it's reliable.
+B: Closer. What would you see with your own eyes if it were reliable?
+A: I'd send test chats with names and numbers, and they'd all show up in the sheet.
+B: How many?
+A: Twenty?
+B: So say that. Twenty test leads in a row all land in the sheet with the right name and number. Now on Sunday, can you argue about it?
+A: No. They're there or they aren't.
+B: That's the test for a goal. Could someone else check it? Could Justin look and say yes or no, without asking how you feel about it?
+A: I notice it's got a verb that ends. Not work, not improve.
+B: Good ear. Finish, send, publish, fix, show. Words with an ending. Be careful with explore, improve and look into.
+A: But what if my goal really is to learn something? I can't finish learning.
+B: Then point the learning at something. Instead of learn about error handling, say, when the sheet is unavailable, the workflow sends me a message. You'll learn it on the way, and you can see it.
+A: And how big should it be? Because I'll write something heroic.
+B: You will. Think about your real week. School, homework, people who want you. If you've honestly got four or five hours, pick something that fits in three.
+A: Leave room for things going wrong.
+B: Things will go wrong. It's software. A finished small goal beats a huge one that's sort of started.
+A: Step three, look at it every morning. This sounds too easy to be a step.
+B: It's the one people skip. You write a great goal on Sunday. By Wednesday you don't remember the exact words.
+A: And then it drifts.
+B: It drifts. On Wednesday you're rebuilding the whole chat design, which felt connected to lead saving at the time.
+A: It's always connected somehow.
+B: So put it where your eyes already go. A sticky note on the laptop. Your phone's lock screen. The top of your notes. Morning, you read it, and ask, what's today's piece?
+A: Give me today's piece for the salon.
+B: Monday, open the failed runs and find one example. Tuesday, figure out why. Wednesday, fix it. Thursday, run the twenty. Friday's spare.
+A: And if Monday morning is chaos and I only look at it after school?
+B: Then that's your morning. The point is, you see it before you start working, not after.
+A: Do I tell anybody the goal?
+B: Tell Justin. Not as a big announcement, just one message. This week, twenty out of twenty leads saved.
+A: And then he asks me about it on Thursday, and I have to have an answer.
+B: That's the useful part. It also stops the two of you working in different directions. If his goal is a new design and yours is saving leads, you might be changing the same workflow on the same night.
+A: That sounds like a fun evening.
+B: Very exciting. Very broken. So share the sentence, and ask what his is.
+A: Let's talk about mistakes. I feel like I've already made most of them out loud.
+B: You've been very helpful. One, the hidden second goal. Fix lead saving and also redo the website. The word also is a warning light.
+A: Two, the goal with no finish line.
+B: Three, a goal you don't control. Get five businesses to say yes. You can't make anyone say anything.
+A: And Kroverly hasn't even launched.
+B: Right, no customers, and selling isn't the job yet. Make the goal about your own actions and your own product.
+A: Is there a four?
+B: Changing it on Tuesday because something shinier showed up. New idea? Write it on the list. It can compete for next week.
+A: But what if I learn the goal was wrong? Like lead saving turns out to be fine, it was my test that was broken.
+B: Then change it, on purpose, and write one line about why. Changing because you learned something is smart. Changing because it got boring isn't.
+A: And if I finish on Tuesday?
+B: Celebrate a little, then pick the next one. You're allowed. Don't stretch a two-day goal to fill the week.
+A: And if I miss it?
+B: Ask why in one sentence. Too big, surprise problem, or I didn't look at it. Then use that for the next one. No speeches about being lazy.
+A: Too big is going to be my answer a lot.
+B: It's most people's answer at first. You get better at guessing.
+A: One more worry. What if having one goal makes me nervous? With ten, I can't really fail. I always did something.
+B: That's an honest thing to notice. Ten goals is a very comfy hiding place. One goal can be missed, and you'll know you missed it.
+A: So it's scary because it works.
+B: A bit. But you also get to finish it. Sunday comes, you look at twenty rows in the sheet, and you can say, I did the thing I said. That feels much better than a busy blur.
+A: I'd like one of those, please.
+A: Here's the check question. What's wrong with the goal, work on the website? Think it over.
+A: (pause)
+B: You can't tell when it's done. Changing one word counts, and so does a month of fiddling. Finish the pricing section is clear. It's either finished or it isn't.
+A: And for that one, remember, if real prices and payments come into it, that's a talk with a parent.
+B: Yes, writing a draft section is fine. Deciding money stuff for real gets a grown-up involved.
+A: Task time. Write this week's one Kroverly goal in one sentence.
+B: Two-minute start. Finish this out loud. By Sunday, you'll be able to see that... and say the first thing that comes.
+A: By Sunday, you'll be able to see that twenty test leads are all in the sheet.
+B: Then write it down, read it once, and ask, could Justin check this? If yes, you're done. Stick it where you'll see it tomorrow.
+A: Four points. One, ten goals is none. Two, pick the kink in the hose. Three, give it a finish line. Four, look at it every morning.
+B: And the logo can wait. It's very patient. It's a logo.
+A: Go finish the course in the app, and write your one sentence in there. Bye for now.

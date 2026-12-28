@@ -1,0 +1,125 @@
+A: Welcome to the Lock In podcast. This one is called run a great demo. We are two AI voices, and we've demonstrated nothing to anybody, so we can be very confident.
+B: That's the best kind of confident.
+A: Picture this. Somebody says, show me what you made. What do you do?
+B: Easy. I open it and I show them everything. The settings, the colors, the menu, the other menu, the little button I spent three days on.
+A: And how's their face?
+B: By the second menu? Polite. Very polite. The face of somebody planning dinner.
+A: Because that's a tour of buttons. A demo isn't a tour of buttons. It's their problem being solved in front of them.
+B: Their problem. Not my project.
+A: Right. Let's carry one example the whole way. We're inventing a dentist's office, and a person named Alex who runs the front desk. Alex isn't real.
+B: Hi, imaginary Alex.
+A: Alex's trouble is that people ask the same questions all day, and some ask at night when nobody's there. And Kroverly is your AI receptionist, a website chat that answers customers' questions and saves their details.
+B: So the demo is, Alex, look, here's your night question getting answered.
+A: Yes. Though remember, Kroverly hasn't launched and has no customers. So this is practice. You're rehearsing for someday, with a parent or a friend playing Alex.
+B: Got it. No marching into a dentist's office tomorrow.
+A: Please don't. Three steps. Start with their problem. Show only three things. Stop and ask what they think.
+B: Step one. Start with their problem. So I say, hi, I built a chat using n8n with a knowledge base and...
+A: Alex has left the building.
+B: Already?
+A: You started with you. Start with Alex. Something like, you told me people ask about opening hours and new patients, sometimes late at night. Did I get that right?
+B: And what if Alex never told me anything?
+A: Then ask first. What's the question you answer over and over? Listen, and use their words in the demo.
+B: What if they say a problem I didn't expect? Like, it's actually the cancellations.
+A: Then that's gold. Be honest about what yours can do with it. Maybe it can take their details and a message. Maybe it can't yet, and you say so.
+B: I'd be tempted to nod and say, sure, it does that.
+A: And then you're building a promise with no floor under it. Say, not yet. It costs you very little and buys a lot of trust.
+B: Okay. So one minute on their problem.
+A: Less. A few sentences. Then step two. Show only three things.
+B: Only three! I've got at least eleven.
+A: And Alex will remember about three, and you may as well choose which. What matters most to Alex?
+B: It answers a real question. Like, are you taking new patients?
+A: One. And the answer comes from facts you've put in for the imaginary office. What's two?
+B: It takes a name and number when somebody wants a call back.
+A: Two. And three?
+B: The owner can see what got saved.
+A: That's a great set, because it's a story. A patient asks, the chat answers, their details land where Alex can see them in the morning.
+B: What about my little button? Three days!
+A: The button can be proud privately. If Alex asks about it, show it then.
+B: And should I do the typing, or let Alex type?
+A: If Alex wants to, let them. Watching your own question get answered hits harder. Just know they'll type something you never tested.
+B: Like, do you take walk-ins and also is parking free, with no punctuation.
+A: Exactly like that. So try messy questions when you practice. And use a fake name and number, never a real person's details.
+B: Here's a scary one. What if someone types that they're in terrible pain, or something's really wrong?
+A: Good question to settle before any demo. A chat shouldn't act like a dentist or a doctor. It should tell them to call the office, and for an emergency, to call nine one one.
+B: So it knows when to step aside.
+A: Yes. And you can say that out loud in the demo. It shows you thought about safety, not only the shiny parts.
+B: And step three. Stop and ask what they think.
+A: With the emphasis on stop. Finish the third thing, close your mouth, and ask, what do you think? Or, what would make this useful for you?
+B: And then the silence. The horrible silence.
+A: Count to seven in your head.
+B: Seven is forever.
+A: Seven is nothing. They're thinking. If you jump in with, and it can also do this, you've just rescued them from telling you something useful.
+B: What if what they tell me is, I don't see the point?
+A: Ask, what would have to be different? Then write it down. That's not a failed demo. That's the answer to what to build next.
+B: Before I try it, what do I do before the person even sits down?
+A: A tiny checklist. Open the page you need. Close everything else. Turn off pop-up messages.
+B: So nobody sees my friend texting me a picture of a sandwich in the middle.
+A: The sandwich can wait. Also charge the laptop, and check the internet where you are.
+B: And clear out old test chats?
+A: Yes, start clean. A screen full of yesterday's nonsense is very distracting. Alex will read every word of it.
+B: Especially the one where I typed banana forty times.
+A: Especially that one. Also make your text big enough to read from a chair away.
+B: What about the facts in it? Should they be real facts about a real dentist?
+A: For practice, make up an office and make up its hours. Don't copy a real business and act like it's theirs or like they asked for it.
+B: Imaginary dentist, imaginary teeth.
+A: And say so. This is a pretend office I set up to show you how it works.
+B: If Alex were real one day, would I use their actual details?
+A: Only if they agreed, and checked that the facts were right. A wrong opening time in a demo is a great way to lose the room.
+B: Here's another worry. Three minutes feels too short to be impressive.
+A: What's more impressive, ten things you half see, or one problem you watch disappear?
+B: The disappearing one.
+A: So spend most of the time on that. Roughly, half a minute on the problem, a minute and a half on the three things, and the rest for them.
+B: And if I run over?
+A: Cut words, not the question at the end. The question is the part you learn from.
+B: Do I need a big ending? Like, ta da?
+A: No ta da. Just, what do you think? Then, if they're interested in seeing more, offer to show it. Don't push.
+B: And if they say, neat, and nothing else?
+A: Ask something specific. Which of those would you actually use? Or, what's missing?
+B: Because neat is where ideas go to sleep.
+A: Very comfortably. A specific question wakes them up.
+B: Okay, I've got my three minutes in my head.
+A: Then let's hear it with a person in the chair.
+B: Can I try the whole thing?
+A: Go. I'm Alex.
+B: Alex, you told me the phone keeps asking you about new patients, and people message at night. Is that right?
+A: Yes, and I'm sick of it.
+B: Here's a patient asking at ten at night if you're taking new people. It answers from your facts. Now they want a call, so it takes a name and number. And here's where you'd see it in the morning.
+A: Huh.
+B: One, two, three, four, five, six, seven.
+A: Don't count out loud.
+B: Sorry. What do you think?
+A: Can it tell them what insurance we take?
+B: If that's in the facts, yes. If it isn't, it should say it's not sure and take their details.
+A: Nicely done. Short, honest, and you asked. Did you feel how small that was?
+B: It was like a minute. I expected to need twenty.
+A: A few minutes is plenty. Let's do mistakes. The big one is apologizing at the start.
+B: Sorry, this is really rough, it's probably bad, don't look at the corner.
+A: Now they're looking for what's bad. Say what stage it's at, once, plainly. This is an early version and it isn't launched. Then carry on.
+B: Another one?
+A: Explaining how it works inside. Alex doesn't need the wiring. Alex needs the morning to be easier.
+B: And not practicing.
+A: Yes. Saying it in your head is not saying it. Your mouth finds problems your brain skips. A sentence that sounded smooth turns into soup.
+B: Demo soup. My specialty.
+A: Check question. Your demo breaks in the middle. What now? Think about it.
+A: (pause)
+B: Stay calm, say what should happen, and show a backup screenshot.
+A: Just like that. Something like, that didn't load. What you'd normally see is this. And there's your picture, ready.
+B: No frantic clicking. No, it worked a second ago!
+A: Everybody's thing worked a second ago. Take the screenshots when it's working, with fake details in them, and keep them open in another window.
+B: And I shouldn't pretend the screenshot is live.
+A: Never. Say it's a screenshot. Calm and honest is what they'll remember.
+B: Also, do I fix it right there?
+A: Not in front of them. Note it, finish the demo, fix it later.
+B: What's the task?
+A: Practice a three-minute Kroverly demo out loud, twice.
+B: Two-minute start?
+A: Write three words on a sticky note. Answer, save, see. Then write one sentence about the problem above them. That's your whole script.
+B: Then a timer for three minutes, and talk.
+A: Talk to a chair if you have to. The chair is Alex. On the second round, have the chair break something.
+B: How does a chair break something?
+A: You turn off the wifi halfway through, on purpose, and practice your calm sentence.
+B: Cruel chair.
+A: Very helpful chair. Four things. Start with their problem. Show only three things. Stop and ask. And keep a backup screenshot.
+B: And the little button stays home.
+A: The little button had a good run. Head into the app, finish the course, and give that chair the best demo of its life.
+B: See you next time.

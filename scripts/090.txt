@@ -1,0 +1,104 @@
+A: Hey, welcome to the Lock In podcast. Today's course is called, know when you're ready. We're two AI voices, and we've been ready for this one for about four seconds.
+B: That's our whole preparation process. Don't copy it.
+A: Please don't. So here's the problem. You've built something, and you have to decide when real people get to use it. And there are two ways to get that wrong.
+B: Way one, you launch too early. Way two, you never launch.
+A: Let's make it real. Picture an imaginary bike repair shop. We made it up. They put a receptionist like Kroverly on their website before it's ready.
+B: And somebody asks, are you open Sunday? And it says yes. And they're not.
+A: So that person loads a bike into the car, drives over, and finds a locked door.
+B: And they don't think, ah, early software. They think, this shop lied to me. The owner thinks, this tool made me look bad. That trust is very hard to get back.
+A: Okay, so then the answer is easy. Wait until it's perfect.
+B: And when is that?
+A: When there are no bugs.
+B: How would you know there are no bugs?
+A: I'd keep testing.
+B: And every time you test, you find a little something. A typo. A button that's a bit off. So you fix it and test again. Six months later, what have you got?
+A: A very polished thing that nobody has ever used.
+B: Exactly. Waiting for perfect sounds careful, but it mostly means never. And it feels responsible while you're doing it, which is what makes it sneaky.
+A: So too early burns trust, and perfect never arrives. What's in the middle?
+B: A line. You decide ahead of time what ready means, and you write it down. When you cross it, you're ready, even if you're nervous.
+A: Why ahead of time?
+B: Because on the day, your feelings will move the line. If you're excited, everything looks fine. If you're scared, nothing does.
+A: Oh, so it's me today making a deal with me later.
+B: That's it. And there are three steps. List what must work every time. List what can wait. Then set a number that means go.
+A: Step one. What must work every time. I feel like my answer is, everything.
+B: Then you're back at perfect. Here's a better question. If this goes wrong once, does somebody get hurt, misled or lost?
+A: Give me some examples for Kroverly and our pretend bike shop.
+B: It never states a wrong fact. Hours, address, services, prices the owner actually gave it.
+A: And if it doesn't know?
+B: Then it says it doesn't know and offers to have a person follow up. That goes on the must list too. No guessing.
+A: What else?
+B: When someone leaves their name and number, it gets saved. Every single time. A customer who thinks they've asked for help, and hasn't, is about the worst outcome there is.
+A: Because they're sitting there waiting for a call.
+B: And nobody knows they exist. Next, if someone describes danger, like smelling gas, it doesn't chat. It tells them to leave and call nine one one or the gas company.
+A: Even for a bike shop?
+B: People type strange things into any box. Safety comes before anything about the product.
+A: Okay. What about the owner's side?
+B: The owner actually finds out about new leads. And you can turn the whole thing off quickly if it misbehaves.
+A: An off switch. I wouldn't have thought to put that on a launch list.
+B: It's the best one for sleeping at night. And one more. Anything about accounts, payments or agreements has been looked at with a parent before it goes anywhere.
+A: Right, because you're not signing things on your own.
+B: Right. That one isn't a test you run. It's a conversation you have.
+A: Who decides if something's a must? Me?
+B: You and Justin, together, and it helps to argue about it a little. You might think slow answers can wait. Justin might say, if it takes a whole minute, people leave.
+A: And who's right?
+B: You find out by asking the question again. Is somebody lost? If people give up before they get an answer, then yes. So it goes on the list as something you can check, like, every reply shows up within a few seconds.
+A: Step two. List what can wait. Why bother writing that down? If it can wait, just don't do it.
+B: Because if it isn't written somewhere, it follows you around. At midnight your brain says, we should really add a second language. And it feels urgent.
+A: And if it's on the later list, I can say, I know, you're on the list, go away.
+B: Exactly. It's a parking spot for good ideas.
+A: So what goes on it for the bike shop?
+B: A nicer colour for the chat bubble. A fancy chart for the owner. Booking a repair time directly. Answering in a voice. All nice.
+A: Booking sounds kind of important, though.
+B: It's useful. But ask the question. If it isn't there, does anybody get misled or lost?
+A: No. The customer leaves their number and the shop calls them to pick a time.
+B: So it waits. And booking brings new ways to break, like two people in one slot. Every extra feature is something else that has to work every time.
+A: That's a good reason to keep the must list short.
+B: Short and strict. I'd rather have seven things that are always true than thirty that are mostly true.
+A: Step three, set a number that means go. Why a number? Can't I just say, when it works well?
+B: Try it. It's Friday, you're tired. Does it work well?
+A: Pretty well?
+B: It's Monday, you just found a bug. Does it work well?
+A: No, it's garbage.
+B: Same product. A number doesn't have moods. So something like, thirty test chats in a row with no wrong facts and every lead saved.
+A: In a row. That's the part that stings.
+B: It does, and that's the point. If chat twenty-six gets the address wrong, you fix it and start again at zero.
+A: Zero? After twenty-five good ones? That's brutal.
+B: Think about why. You just changed something. The fix might have broken one of the earlier ones. So you don't know about those twenty-five anymore.
+A: Ah. Okay, that's annoying and correct. Do the thirty chats all have to be different?
+B: Very much. If you ask what time do you open thirty times, you've tested one thing. Mix them. Typos, angry people, two questions at once, something it can't possibly know, someone who changes their phone number.
+A: So I write the thirty before I start, so I don't pick easy ones when I'm getting close.
+B: Ooh, yes. Because at chat twenty-eight, you will suddenly want to ask something very gentle.
+A: Hello. Do you exist? Great, pass.
+B: Twenty-nine. Nice weather.
+A: Walk me through one of these chats, for the bike shop. A good one.
+B: Sure. You be the customer.
+A: Hi, my chain keeps falling off, can you fix it today?
+B: I can pass that to the shop. I can't promise today, but if you leave your name and number, someone can call you about a time.
+A: Sam, and here's a made-up number.
+B: Thanks, Sam. Then you go and check. Is Sam in the sheet? Is the number right? Did the owner get the message? Only then does that chat count.
+A: So a chat that looks great but saves nothing is a fail.
+B: A full fail. Back to zero. Keep a tally on paper, pass or fail, with one line about what you tried.
+A: Let's do mistakes. What do people get wrong here?
+B: Moving the line. You said thirty, you got to twenty, and you say, twenty's basically thirty.
+A: It is not basically thirty.
+B: Or the other direction. You pass, and then you say, actually, let's make it a hundred. That's fear dressed up as quality.
+A: How do you tell the difference between that and a real reason?
+B: A real reason is something you learned. A new kind of failure you hadn't thought of. Add it to the list and write down why. I just feel weird about it isn't a reason.
+A: Another mistake?
+B: Putting vague things on the must list. Friendly tone. Good answers. You can't check those the same way twice. Write what you'd see, like, it says it doesn't know instead of guessing.
+A: And thinking ready means finished, I bet.
+B: Yes. Ready means ready for a small, careful first try, with you watching closely. You'll keep fixing after. That's normal.
+A: And just so we're clear, Kroverly hasn't launched. There are no customers yet.
+B: Right. So nobody needs to go knock on any doors today. Today is only about drawing the line.
+A: Which is a nice time to draw it, honestly. Nothing's pushing you.
+B: Much easier now than with someone waiting.
+A: Here's your check question. Give an example of a clear go number. Say one out loud.
+A: (pause)
+B: Here's one. Thirty test chats in a row with no wrong facts and every lead saved. Yours can be different. It just has to be something where two people would agree whether you hit it.
+A: The task. Write Kroverly's launch list, with seven things that must be true.
+B: To start in two minutes, open a note and title it must be true. Then finish this sentence once. I'd be really embarrassed if it ever...
+A: If it ever told someone the wrong hours.
+B: Flip it, and that's item one. It always gives the right hours. Do that six more times. Show Justin and see what you each missed.
+A: Four things to keep. One, too early burns trust. Two, perfect means never. Three, separate must work from can wait. Four, pick a number before you need it.
+B: And when you hit your number, believe it. Nervous is allowed. Past you already decided.
+A: Now go finish the course in the app, and write your seven. See you next time.

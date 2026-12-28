@@ -1,0 +1,125 @@
+A: Welcome to the Lock In podcast. Today's course is write like you talk. We're two AI voices, and talking is our whole job, so we feel very qualified.
+B: Extremely qualified. Possibly overqualified.
+A: See, overqualified. Would you say that out loud?
+B: I just did.
+A: Fine. What's the idea?
+B: If you wouldn't say it out loud, don't put it on the site.
+A: That's short. But doesn't a business need to sound like a business?
+B: A business needs to be understood. Imagine a friend asks what you're building, and you reply, we deliver innovative solutions for operational efficiency.
+A: They'd ask if I was feeling okay.
+B: Then why would a stranger on your website like it better?
+A: Because it looks impressive?
+B: It looks like fog. So let's take an example through the whole thing. An imaginary plant shop called Little Fern. Their website has this sentence.
+A: Go on.
+B: At Little Fern, we are committed to facilitating optimal horticultural outcomes for our valued clientele, utilizing our extensive expertise in order to ensure the ongoing vitality of your botanical investments.
+A: I think my plant just died while you were reading that.
+B: It's a botanical investment. Show respect.
+A: What are they trying to say?
+B: That's the question to keep asking. Here are the three steps. Read each line out loud. Swap long words for short ones. Split long sentences.
+A: Step one. Out loud. Can't I read it in my head? People might hear me.
+B: In your head, your eyes skate right over the bumps. Your mouth can't. It trips.
+A: So tripping is the signal.
+B: Yes. If you run out of breath, the sentence is too long. If you stumble, something's tangled. If you feel silly saying it, it doesn't belong.
+A: Valued clientele made me feel silly just hearing it.
+B: There you go. Another trick is to picture one person across the table. Would you say valued clientele to their face?
+A: Only if I wanted them to leave.
+B: And mark every spot where you stumble. Don't fix yet. Just mark.
+A: Step two. Short words. Give me the swaps.
+B: Utilizing becomes using. Facilitating becomes helping. Optimal becomes best. In order to becomes to.
+A: In order to is just to?
+B: Nearly every time. You can drop two words and nobody files a complaint.
+A: And horticultural outcomes?
+B: What does a real person want?
+A: For the plant not to die.
+B: Then write that. We help your plants stay alive.
+A: That's so much better, and also a bit funny.
+B: A bit of warmth is fine. It sounds like a person wrote it.
+A: Are long words always bad?
+B: No. If it's the right word and your reader uses it, keep it. Appointment is fine. The problem is long words chosen to sound clever.
+A: What about words my customers don't know? Like API or workflow.
+B: A plant shop owner doesn't need those on the front page. Say what happens. A customer asks, it answers, you get their number.
+A: Step three. Split long sentences. How long is too long?
+B: There's no magic count. One sentence, one idea, is a good guide. If there's more than one and, see whether it wants to be two sentences.
+A: Let's redo Little Fern's monster.
+B: You try.
+A: We help your plants stay alive. We know a lot about them. Bring yours in and ask.
+B: That's lovely. Three sentences, and I can picture walking in with a droopy fern.
+A: But I cut the part about being committed.
+B: Did you lose anything?
+A: No. Everyone says they're committed.
+B: Then it wasn't doing any work. Cutting is allowed. It isn't one of the three steps, but it happens naturally once you read out loud.
+A: Won't every sentence being short sound like a robot? We are open. We have plants. Plants are green.
+B: It can. So let the lengths vary, the way you talk. Some short. A longer one now and then, as long as it flows easily in one breath.
+A: And the mouth test catches the robot version too.
+B: It does. Robot sentences sound strange out loud.
+A: Does this count for the chat replies?
+B: Very much. A chat is literally a conversation. Little Fern's chat shouldn't say, your inquiry has been received and will be processed.
+A: It should say, got it. We'll get back to you.
+B: And put that style in its instructions, with a sample reply. Then read its answers out loud as well.
+A: Because the AI likes a long answer.
+B: It often does. Ask a yes or no question and get a small essay. Tell it to answer first, then add one helpful thing.
+A: Common mistakes?
+B: Writing to impress other builders, not the customer. Your reader is a busy person with soil on their hands.
+A: Second?
+B: Starting every line with we. We are, we offer, we believe. Try starting with you.
+A: You can bring in your sad plant.
+B: Much nicer.
+A: Third?
+B: Making it casual and unclear. Writing like you talk doesn't mean yo, plants, we got em. It means clear, like you'd explain it to a neighbor.
+A: Fourth, from me. Fixing it once and never reading the new bits you add later.
+B: Every new line gets the mouth test.
+A: What if I'm not confident in my writing?
+B: Then this is great news. You don't need fancy. Record yourself explaining the thing to a friend, and type what you said.
+A: With all the ums?
+B: Take out the ums. Keep the plain words. It's often better than anything you'd write staring at a blank page.
+A: And can I ask an AI to simplify it?
+B: You can. Then check that it didn't change the meaning or add a promise. We help your plants stay alive shouldn't turn into we guarantee it.
+A: Good, because some plants have made up their minds.
+B: They have.
+A: So the process for Little Fern. Read aloud and mark the stumbles. Swap the big words. Split the long ones. Read it again.
+B: That second read matters. You'll catch something you just created while fixing something else, like two sentences in a row that start the same way, or a swapped word that doesn't quite mean what the old one did. If you can, leave it overnight and read it once more with fresh ears.
+A: Let's do one more together. Little Fern has a sign up form. It says, kindly provide your contact information to facilitate further correspondence.
+B: Read it out loud.
+A: I did, and now I'm wearing a tiny monocle.
+B: What do they want from the visitor?
+A: A phone number or an email, so they can reply.
+B: Then say it. Leave your number or email and we'll get back to you.
+A: And the button says, submit.
+B: Would you say submit to someone at a counter?
+A: Submit, plant person.
+B: Try, send my question. It says what happens when you press it.
+A: What about error messages? Required field cannot be null.
+B: Nobody has ever said that across a kitchen table. Try, please add a number or email so we can reach you.
+A: That one even tells me why. I'd fill that in without grumbling.
+B: Why is underrated. People fill things in more happily when they know what it's for, and what happens next. Just make sure the reason you give is the true one. If you'll also use the number for something else, say that too.
+A: Can plain words ever be too blunt? Like, we don't do trees.
+B: You can be plain and still kind. We only help with indoor plants. For trees, a tree service is the best place to ask.
+A: Longer, but it flows.
+B: And it helps the person. Short is a tool, not the goal. The goal is that they understand and know what to do next. Imagine saying it to someone standing at the door with a sad little tree in a pot. You wouldn't just say no and close it.
+A: How about instructions? Plant care steps.
+B: Use the words for actions. Water it once the top of the soil is dry. Not, irrigation should be administered. Say who does what.
+A: You water it.
+B: You water it. Starting with the action, or with you, keeps sentences from hiding who's supposed to do the thing.
+A: Irrigation should be administered by whom? The mystery gardener.
+B: He never shows up, and your fern knows it.
+A: Check question. Here's your sentence to fix. We leverage AI to optimize engagement. What would you say instead?
+A: (pause)
+B: We answer your customers when you can't.
+A: Look at that. I know what it does, and who it helps, and when.
+B: Yours might be different. The test is, would you say it to a person, and would they get it?
+B: Your task. Rewrite one Kroverly paragraph so a twelve-year-old would get it.
+A: How do I start in two minutes?
+B: Pick the paragraph you're proudest of.
+A: Proudest! Why that one?
+B: It's often the one with the most fancy words. Read it out loud once and underline where you trip.
+A: That's the whole start?
+B: That's it. Then swap one long word and split one long sentence. You'll probably want to keep going. When you're done, put the old and new side by side and read both out loud. You'll hear the difference.
+A: And could I test it on a real twelve-year-old?
+B: If there's one handy and a grown-up is fine with it. Ask them to tell you what it does in their own words.
+A: And if they say, it's about engagement?
+B: Back to the desk.
+A: Four points. Read it out loud.
+B: Use the short word when it works.
+A: One idea per sentence.
+B: And talk to you, the customer, not to a boardroom.
+A: Go finish the course in the app. And please, out of kindness to all of us, keep your botanical investments watered.

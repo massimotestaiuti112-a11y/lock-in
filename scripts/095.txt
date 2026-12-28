@@ -1,0 +1,108 @@
+A: Welcome to the Lock In podcast. This course is called write things down. You're hearing two AI voices, and yes, we did write this one down first.
+B: Otherwise it's just two voices saying um at each other.
+A: So let me start with a question. Is there something in your project that only you know how to do?
+B: And before you say it proudly, notice something. If only you can do it, then you have to do it. Every time. Forever.
+A: Forever is a long time to reset a test sheet.
+B: That's the idea of the course. If it's only in your head, you're stuck doing it forever. Once it's written down, someone else can do it, or future you can do it half asleep.
+A: Future me is often half asleep.
+B: Future you is also a stranger. Think about something you set up two months ago. Do you remember how?
+A: I remember that there was a trick. I don't remember the trick.
+B: That's the painful one. You solved it, and then the solution evaporated. Now you pay for it twice.
+A: Okay, give me the steps.
+B: Three. Do the task once and note each step. Write it for someone who's never done it. Have someone try it.
+A: Let's pick one example and stick with it. An imaginary pizza place, which we made up. Kroverly answers for it, and the owner changes their opening hours. So the job is, update the hours.
+B: Great one. It sounds tiny.
+A: It is tiny. You just change the hours.
+B: Do you? Where?
+A: In the facts.
+B: Only there?
+A: Well, also the welcome message mentions hours. And then you should ask it, to check it picked up the change.
+B: So it's three places and a test, and you almost told me it was one. That's what living in your head does. It squashes steps together.
+A: Okay, you got me. Step one. Do the task once and note each step.
+B: And the important words are, do it. Don't sit on the couch and remember it. Open everything and actually change the hours, and write as you go.
+A: Why? I know how to do it.
+B: Because your memory gives you the highlights. Your hands give you everything. The tab you opened, the button you pressed to save, the bit where you waited.
+A: So I change one thing, write one line. Change the next, write the next.
+B: Exactly. Rough notes are fine. Open workflow. Find facts. Change closing time. Save. Don't make it pretty yet.
+A: What if I mess up halfway?
+B: Write that down too! If there's a spot where you nearly forgot to save, that spot needs a big warning. Your mistakes are the best part of the guide.
+A: Screenshots?
+B: Helpful where words get silly. Like, the small icon that looks sort of like a gear. But check there's no real person's details in the picture, and no passwords.
+A: Right. Passwords don't go in the guide.
+B: Never. The guide can say, sign in with the account. How the account is handled is something to sort out with a parent.
+A: Step two. Write it for someone who's never done it. Who is that, though? Justin knows n8n.
+B: Imagine someone smart who has never seen your project. A cousin on their first day. They can read and click. They can't read your mind.
+A: Give me a bad line and a good one.
+B: Bad. Update the facts.
+A: That's what I would've written.
+B: Good. Open the workflow named pizza chat. Click the step called business facts. Find the line that starts with hours. Change the closing time. Press save.
+A: That's so much longer.
+B: It is, and nobody has to guess. Also say what they should see. After you press save, a little message says saved. That way they know it worked before moving on.
+A: And if they don't see it?
+B: Then one line. If it doesn't say saved, stop and message me. A guide should say when to give up and ask.
+A: What about the test at the end?
+B: Spell it out. Open the test chat. Type, what time do you close? The answer should show the new time. Then check the welcome message says the same.
+A: And what if the answer still shows the old time?
+B: Put that in too. You've probably hit it once. Start a new chat and ask again, or whatever fixed it for you. Write what really worked, not what should work.
+A: I want to explain why, too. Like why the welcome message has hours in it.
+B: A little why helps. One short sentence. But don't bury the steps under a speech. When somebody's following a guide, they want the next click.
+A: Numbered?
+B: Numbered, one action each. So they can say, I'm stuck at five, and you know exactly where.
+A: Can you try me? I'll write a line and you play the new person.
+B: Go.
+A: Line one. Open the pizza one.
+B: The pizza one what? I see a folder, a sheet and a workflow, and they all say pizza.
+A: Open the workflow called pizza chat.
+B: Lovely. Next.
+A: Fix the time.
+B: There are two times. Opening and closing. Which one, and what do I type? Nine, or nine o'clock, or twenty one hundred?
+A: Change the closing time, and type it the same way the other hours are typed.
+B: Now I can do it. You see what happened? You knew which time you meant. I didn't.
+A: Step three, have someone try it. This is the scary one. It's where my beautiful guide meets a human.
+B: And the human wins. Hand it over, ask them to follow it, and then here's the hard part.
+A: Let me guess. Say nothing.
+B: Say nothing. No, not that button. No, I meant the other tab. Every time you want to help out loud, that's a missing line in the guide.
+A: So I sit there with a pencil, suffering.
+B: Suffering productively. Write down where they paused, where they asked, and where they did something you didn't expect.
+A: Who do I ask?
+B: Justin is good, though Justin may fill gaps without noticing. Someone at home who's never seen it is even better. Use a test copy, with pretend data, so nothing real can break.
+A: And then I fix the guide, not the person.
+B: Ooh, say that again.
+A: Fix the guide, not the person.
+B: If they clicked the wrong thing, the line let them. Change the line.
+A: How many tries until the guide's done?
+B: Until one person gets through without asking anything. Often that's two or three goes. Use a fresh person if you can, because the first one has learned it now.
+A: And it's fine that the first try goes badly?
+B: That's the whole reason for trying it. A test where nothing goes wrong teaches you nothing new. Say thank you to your tester, they did real work.
+A: Mistakes people make?
+B: Trying to write a guide for everything at once. You'll do three and quit. Pick the job you do most, or the one that would hurt most if you forgot.
+A: Like restarting it if it stops answering.
+B: Yes, that one you'll need when you're stressed, and stressed people don't remember things.
+A: Another one?
+B: Writing it once and never touching it. You change the workflow, the guide still says the old thing, and now it lies.
+A: A lying guide is worse than none.
+B: It can be. So put the date at the top, and when you change how the job works, change the guide in the same sitting.
+A: And hiding it somewhere clever.
+B: A guide nobody can find is a diary. One folder, clear names. How to change opening hours. Not, notes final two.
+A: I feel personally attacked by notes final two.
+B: We all have a notes final two.
+A: Doesn't writing all this take longer than just doing the job?
+B: The first time, yes. Much longer. If it's something you'll do once ever, skip it. If you'll do it again and again, or someone else might have to, it pays back.
+A: And I find out which steps are silly.
+B: You really do. Writing it out, you'll notice, why do I change the hours in two places? Maybe it should be one. That's a bonus.
+A: Is there anything that shouldn't be a guide?
+B: Anything that needs judgment each time, like how to answer an upset customer, can't be a click list. You can still write what to check and who to ask.
+A: Like, if someone mentions a gas smell.
+B: That one gets written very plainly. Tell them to leave and call nine one one or the gas company. No waiting for the owner, no chatting about pizza.
+A: And an undo line? In case the person changes the wrong thing.
+B: Very kind idea. Before the first step, write, copy the old hours into a note. At the end, if something's broken, put them back. Now your tester isn't scared to press save.
+A: Check question. How do you know the guide is good? What would you look for?
+A: (pause)
+B: Someone else finishes the job without asking you a question. Not you liking it. Not it being long. They finish, and you stayed quiet.
+A: Task. Write the steps for one thing you do often in Kroverly.
+B: Two-minute start. Name the guide, how to, and then the job. Then do the job's first action, and write that as line one. You're off.
+A: And keep going while you do it.
+B: One action, one line. When you're done, find your willing human.
+A: Four points. One, in your head means it's yours forever. Two, write while you do it. Three, write for someone brand new. Four, watch someone try it, quietly.
+B: And future you says thanks. Sleepily.
+A: Finish the course in the app, and drop your steps in. Bye for now.
