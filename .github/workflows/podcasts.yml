@@ -1,0 +1,52 @@
+name: Make podcasts
+on:
+  push:
+    branches: [scripts]
+permissions:
+  contents: write
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs:
+      groups: ${{ steps.l.outputs.groups }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        run: |
+          python3 - <<'P' >> "$GITHUB_OUTPUT"
+          import glob,os,json
+          t=[f[8:11] for f in sorted(glob.glob('scripts/*.txt')) if not os.path.exists('pod/'+f[8:11]+'.mp3')]
+          k=min(18,len(t)) or 1
+          print('groups='+json.dumps([' '.join(t[i::k]) for i in range(k)] if t else []))
+          P
+  make:
+    needs: list
+    if: needs.list.outputs.groups != '[]'
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        g: ${{ fromJson(needs.list.outputs.groups) }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get install -y -qq ffmpeg && pip install -q supertonic numpy
+      - run: python3 tools/tts.py ${{ matrix.g }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pod-${{ strategy.job-index }}
+          path: out/*.mp3
+  save:
+    needs: make
+    if: always() && needs.make.result != 'skipped'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: new
+          merge-multiple: true
+      - run: |
+          git checkout --orphan audio && git rm -rfq --cached . 
+          mkdir -p done && mv new/*.mp3 done/
+          git config user.name "podcast maker" && git config user.email "actions@users.noreply.github.com"
+          git add -f done && git commit -qm "New podcasts" && git push -f origin audio
