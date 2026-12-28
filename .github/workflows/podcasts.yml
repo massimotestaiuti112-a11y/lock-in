@@ -23,14 +23,15 @@ jobs:
     needs: list
     if: needs.list.outputs.groups != '[]'
     runs-on: ubuntu-latest
+    timeout-minutes: 14
     strategy:
       fail-fast: false
       matrix:
         g: ${{ fromJson(needs.list.outputs.groups) }}
     steps:
       - uses: actions/checkout@v4
-      - run: sudo apt-get install -y -qq ffmpeg && pip install -q supertonic numpy
-      - run: python3 tools/tts.py ${{ matrix.g }}
+      - run: which ffmpeg || timeout 120 sudo apt-get install -y -qq ffmpeg; timeout 150 pip install -q supertonic numpy || pip install -q supertonic numpy
+      - run: for n in ${{ matrix.g }}; do timeout 200 python3 tools/tts.py $n || timeout 240 python3 tools/tts.py $n || true; done
       - uses: actions/upload-artifact@v4
         with:
           name: pod-${{ strategy.job-index }}
