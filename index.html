@@ -42,8 +42,6 @@ h1{font-size:34px;line-height:1.08;font-weight:500;letter-spacing:-.02em}h2{font
   <div id="dial"><svg viewBox="0 0 360 192" aria-hidden="true"><path id="trk" d="M20 180A160 160 0 0 1 340 180" fill="none" stroke="#232427" stroke-width="5" stroke-linecap="round"/><path id="arc" d="M20 180A160 160 0 0 1 340 180" fill="none" stroke="#9fe3ff" stroke-width="5" stroke-linecap="round" pathLength="1000" stroke-dasharray="0 2000"/><circle id="dot" r="10" fill="#fff"/></svg>
     <div id="mid"><div id="clock"></div><div class="dim" id="left"></div></div></div>
   <div id="ends"><span><b id="eA"></b>Alarm</span><span style="text-align:right"><b id="eB"></b>Lights out</span></div>
-  <div class="pan" id="xc" hidden><div class="row"><b style="font-size:23px;font-weight:500">Late breakfast</b><span class="dim sm">Today only</span></div>
-    <ul class="ls" id="xl" style="margin-top:6px"></ul><div class="acts"><button class="btn" id="xB"></button></div></div>
   <form class="one" id="oneF"><label for="one">The one thing that makes money today</label><input id="one" maxlength="90" placeholder="Pick it while you eat" autocomplete="off" enterkeyhint="done"><div style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" id="oneC">Spin the wheel</button><button id="oneB">Done</button></div></form>
   <div id="wz" hidden>
   <div id="wbox"><canvas id="whl" role="img" aria-label="Wheel of the courses you have left"></canvas><i id="pin"></i><button id="spin">Spin</button></div>
@@ -184,18 +182,18 @@ const learned=x=>!!get("skills","s"+x.id,0),leftS=()=>SK.filter(x=>!learned(x)),
 /* days with a finished course: the value is the day it was finished */
 function cStreak(){const D=new Set(SK.filter(learned).map(x=>{const e=all.skills["s"+x.id];return typeof e.v==="string"?e.v:iso(new Date(e.t))}));const back=d=>{let n=0;while(D.has(iso(d))){n++;d=plus(d,-1)}return n};const n=new Date();let best=0;D.forEach(id=>best=Math.max(best,back(new Date(id+"T12:00"))));return{now:back(D.has(iso(n))?n:plus(n,-1)),best,today:D.has(iso(n))}}
 const TXT=window.PODT||{},POD={...window.PODS};Object.keys(TXT).forEach(k=>{if(!POD[k])POD[k]=TXT[k]});
-let bonus=false,rot=0,spinning=false,picked=0,course=0,wl=[];
+let rot=0,spinning=false,picked=0,course=0,wl=[];
 function wheel(){wl=leftS();const c=$("whl"),w=c.clientWidth,q=Math.min(devicePixelRatio||1,3);if(!w)return;c.width=c.height=w*q;const x=c.getContext("2d"),R=w*q/2,st=Math.PI*2/(wl.length||1);x.translate(R,R);
   if(!wl.length){x.fillStyle="#9fe3ff";x.arc(0,0,R,0,7);x.fill();return}
   wl.forEach((k,i)=>{x.beginPath();x.moveTo(0,0);x.arc(0,0,R,i*st-Math.PI/2,(i+1)*st-Math.PI/2);x.closePath();x.fillStyle=SHADE[TOP.indexOf(k.t)%SHADE.length];x.fill();x.strokeStyle="#000";x.lineWidth=1.5*q;x.stroke()})}
 const under=()=>{const st=360/wl.length;return wl[Math.floor(((360-rot%360)%360)/st)%wl.length]};
 function showPick(x,ok){$("pT").textContent=x?x.t:"";$("pN").textContent=x?x.n:leftS().length?"What are you learning today?":"You finished every course.";$("pB").hidden=!(x&&ok)}
 function spin(){
-  if(spinning||!leftS().length)return;wheel();spinning=true;$("spin").disabled=true;const pool=wl.map((x,k)=>k).filter(k=>!bonus||wl[k].id!==get(today,"skill",0)),i=pool[Math.floor(Math.random()*pool.length)],st=360/wl.length,end=360-(i+.25+Math.random()*.5)*st,from=rot%360,to=360*6+end,t0=performance.now(),D=matchMedia("(prefers-reduced-motion:reduce)").matches?1:4600;let last;
+  if(spinning||!leftS().length)return;wheel();spinning=true;$("spin").disabled=true;const pool=wl.map((x,k)=>k),i=pool[Math.floor(Math.random()*pool.length)],st=360/wl.length,end=360-(i+.25+Math.random()*.5)*st,from=rot%360,to=360*6+end,t0=performance.now(),D=matchMedia("(prefers-reduced-motion:reduce)").matches?1:4600;let last;
   const step=n=>{const p=Math.min(1,(n-t0)/D);rot=from+(to-from)*(1-(1-p)**4);$("whl").style.transform="rotate("+rot+"deg)";const u=under();if(u!==last){last=u;showPick(u,false)}
     if(p<1){requestAnimationFrame(step);return}spinning=false;$("spin").disabled=false;$("spin").textContent="Again";picked=wl[i].id;showPick(wl[i],true)};
   requestAnimationFrame(step)}
-function choose(x){put("skills","u"+x.id,1);if(bonus){bonus=false;$("wz").hidden=true;put(today,"xSpin",x.id)}else if(!get(today,"oneDone",0)){put(today,"one",x.n);put(today,"skill",x.id)}openC(x.id)}
+function choose(x){put("skills","u"+x.id,1);if(!get(today,"oneDone",0)){put(today,"one",x.n);put(today,"skill",x.id)}openC(x.id)}
 function openC(id){const x=SK[id-1];if(!x)return;course=id;$("cT").textContent=x.t+", about 20 minutes";$("cH").textContent=x.n;$("cI").textContent=x.i;$("cS").replaceChildren(...x.s.map(t=>{const l=document.createElement("li"),p=document.createElement("span");p.textContent=t;l.append(p);return l}));$("cD").textContent=x.d;$("cN").value=get("skills","n"+id,"");$("cQ").textContent=x.q;$("cA").textContent=x.a;$("cA").hidden=true;$("cR").hidden=false;podLoad(x);go("course")}
 
 /* ---- the podcast for a course: pod/001.mp3 and so on, listed in pods.js as {course: seconds} ---- */
@@ -216,15 +214,11 @@ $("pdS").onclick=()=>{rate=(rate+1)%RATE.length;au.playbackRate=RATE[rate];$("pd
 $("pdR").oninput=()=>{drag=true;$("pdR").style.setProperty("--f",$("pdR").value/10+"%")};$("pdR").onchange=()=>{drag=false;const t=$("pdR").value/1000*POD[podId];if(say)sayGo(say.find(t));else if(au.src)au.currentTime=t;else au.dataset.s=t;podDraw()};
 ["play","pause","ended","timeupdate","seeked"].forEach(e=>au.addEventListener(e,()=>{if(e!=="play"&&!(e==="timeupdate"&&Math.floor(au.currentTime)%5))keepSpot();if(e==="ended"){au.dataset.s=0}podDraw()}));
 
-/* ---- one day only: Massi's late breakfast on Dec 28, 2026. It never shows on another day. ---- */
-function extra(){const on=today==="2026-12-28";$("xc").hidden=!on;if(!on){bonus=false;return}const id=get(today,"xSpin",0);ticks($("xl"),[["xEat","Food's here. Eat first, no scrolling."],["xDo","Do one extra course while you eat"]],today,"");
-  $("xB").textContent=id?"Open my extra course":bonus?"Close the wheel":"Spin for an extra course"}
-$("xB").onclick=()=>{const id=get(today,"xSpin",0);if(id){openC(id);return}bonus=!bonus;$("wz").hidden=!bonus;draw();if(bonus){picked=0;wheel();showPick(null);$("wz").scrollIntoView({block:"center",behavior:"smooth"})}};
 
 let nt;const note=()=>{clearTimeout(nt);if(course&&$("cN").value!==get("skills","n"+course,""))put("skills","n"+course,$("cN").value)};
 $("cN").oninput=()=>{clearTimeout(nt);nt=setTimeout(note,900)};$("cN").onblur=note;addEventListener("pagehide",note);
 $("cR").onclick=()=>{$("cA").hidden=false;$("cR").hidden=true};$("cX").onclick=()=>{if(say){sayStop();podDraw()}go("skills")};$("spin").onclick=spin;$("pB").onclick=()=>choose(SK[picked-1]);
-$("cF").onclick=()=>{note();if(say){sayStop();podDraw()}const x=SK[course-1];if(learned(x)){put("skills","s"+x.id,0);return}put("skills","s"+x.id,today);put(today,"h_money",1);if(get(today,"xSpin",0)===x.id)put(today,"xDo",1);if(get(today,"skill",0)===x.id)put(today,"oneDone",1);picked=0;showPick(null);status("Course done. "+(SK.length-leftS().length)+" of "+SK.length+".");setTimeout(()=>status(""),3500);go("today")};
+$("cF").onclick=()=>{note();if(say){sayStop();podDraw()}const x=SK[course-1];if(learned(x)){put("skills","s"+x.id,0);return}put("skills","s"+x.id,today);put(today,"h_money",1);if(get(today,"skill",0)===x.id)put(today,"oneDone",1);picked=0;showPick(null);status("Course done. "+(SK.length-leftS().length)+" of "+SK.length+".");setTimeout(()=>status(""),3500);go("today")};
 function skillsDraw(){const n=SK.length-leftS().length;const k=cStreak();$("sS").textContent=k.now+(k.now===1?" day":" days");$("sC").textContent=n+" of "+SK.length+" done";$("sB").textContent=k.today?"Done for today":k.now?"Finish one today to keep it":k.best?"Best: "+k.best+(k.best===1?" day":" days"):"Spin on Today to start";if(course)$("cF").textContent=learned(SK[course-1])?"Done. Tap to undo":"Finish course";
   if(!$("sl").children.length)$("sl").replaceChildren(...TOP.map(t=>{const d=document.createElement("details"),s=document.createElement("summary");s.innerHTML='<span></span><span class="dim sm"></span>';s.firstChild.textContent=t;d.append(s,...SK.filter(x=>x.t===t).map(x=>{const b=document.createElement("button");b.textContent=x.n;b.onclick=()=>openC(x.id);b.dataset.s=x.id;return b}));return d}));
   document.querySelectorAll("#sl [data-s]").forEach(b=>{const x=SK[b.dataset.s-1],o=open(x);b.disabled=!o;b.className=learned(x)?"dn":o?"op":"lk"});
@@ -292,8 +286,8 @@ $("tK").onclick=()=>{if(!cir)return;const n=Date.now(),e=((cir.hold||n)-cir.t)/1
 $("tS").onclick=cirEnd;$("tm").oncancel=cirEnd;$("cirB").onclick=cirStart;
 function draw(){
   const n=new Date();$("date").textContent=n.toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"});$("eA").textContent=t12(alarm());$("eB").textContent=t12(bed());
-  if(document.activeElement!==$("one"))$("one").value=get(today,"one","");const ok=!!get(today,"oneDone",0),sk=SK[get(today,"skill",0)-1],has=!!get(today,"one","");$("oneF").classList.toggle("ok",ok);$("oneB").textContent=ok?"Done. Tap to undo":"Mark it done";$("oneB").hidden=!has;$("oneB").classList.toggle("q",!ok);$("oneC").hidden=ok||has&&!sk;if(has&&!spinning&&!bonus)$("wz").hidden=true;$("oneC").textContent=has&&sk?"Open the course":$("wz").hidden?"Spin the wheel":"Close the wheel";
-  ticks($("biz"),BIZ,today,"");extra();$("say").textContent=SAY[Math.floor(plus(n,0)/864e5)%SAY.length];
+  if(document.activeElement!==$("one"))$("one").value=get(today,"one","");const ok=!!get(today,"oneDone",0),sk=SK[get(today,"skill",0)-1],has=!!get(today,"one","");$("oneF").classList.toggle("ok",ok);$("oneB").textContent=ok?"Done. Tap to undo":"Mark it done";$("oneB").hidden=!has;$("oneB").classList.toggle("q",!ok);$("oneC").hidden=ok||has&&!sk;if(has&&!spinning)$("wz").hidden=true;$("oneC").textContent=has&&sk?"Open the course":$("wz").hidden?"Spin the wheel":"Close the wheel";
+  ticks($("biz"),BIZ,today,"");$("say").textContent=SAY[Math.floor(plus(n,0)/864e5)%SAY.length];
   $("hDay").textContent=day===today?"Today":new Date(day+"T12:00").toLocaleDateString("en-US",{weekday:"long"});$("hN").textContent=score(day)+"/10";const s=streak();$("hS").textContent=s+(s===1?" day":" days")+" in a row";
   ticks($("habits"),habits(day),day,"h_");
   $("wk").replaceChildren(...[-6,-5,-4,-3,-2,-1,0].map(o=>{const d=plus(n,o),id=iso(d),c=score(id),b=document.createElement("button");b.innerHTML="<em></em><span></span><b></b><span></span>";b.children[0].style.height=c*10+"%";b.children[1].textContent=d.toLocaleDateString("en-US",{weekday:"short"}).slice(0,2);b.children[2].textContent=d.getDate();b.children[3].textContent=c;b.setAttribute("aria-pressed",id===day);b.setAttribute("aria-label",d.toDateString()+", "+c+" of 10");b.onclick=()=>{day=id;draw()};return b}));
@@ -304,7 +298,7 @@ function draw(){
 function go(v){view=v;["today","list","skills","course","move"].forEach(x=>$("v-"+x).hidden=x!==v);document.querySelectorAll("nav button").forEach(b=>b.dataset.v===(v==="course"?"skills":v)?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current"));if(v==="list"){day=today;gm=0;draw();gridDraw(true)}skillsDraw();scrollTo(0,0)}
 document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>go(b.dataset.v));
 $("one").onchange=e=>{const v=e.target.value.trim(),x=SK[get(today,"skill",0)-1];if(x&&x.n!==v)put(today,"skill",0);if(!v&&get(today,"oneDone",0))put(today,"oneDone",0);put(today,"one",v)};
-$("oneC").onclick=()=>{bonus=false;const id=get(today,"skill",0);if(id&&get(today,"one","")){openC(id);return}const o=$("wz").hidden;$("wz").hidden=!o;draw();if(o){wheel();if(!picked)showPick(null);$("wz").scrollIntoView({block:"center",behavior:"smooth"})}};
+$("oneC").onclick=()=>{const id=get(today,"skill",0);if(id&&get(today,"one","")){openC(id);return}const o=$("wz").hidden;$("wz").hidden=!o;draw();if(o){wheel();if(!picked)showPick(null);$("wz").scrollIntoView({block:"center",behavior:"smooth"})}};
 addEventListener("resize",()=>{if(view==="list")gridDraw(true);if(!$("wz").hidden&&!spinning)wheel()});
 $("oneF").onsubmit=e=>{e.preventDefault();const viaKey=document.activeElement===$("one");$("one").blur();if(viaKey)return;if(!get(today,"one","")){$("one").focus();return}put(today,"oneDone",get(today,"oneDone",0)?0:1)};
 $("runB").onclick=()=>{const s=get("settings","run",0);if(!s){put("settings","run",Date.now());return}const m=Math.max(1,Math.round((Date.now()-s)/60000));put(today,"runs",[...get(today,"runs",[]),{at:s,min:m}]);put("settings","run",0)};
