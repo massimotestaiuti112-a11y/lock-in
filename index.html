@@ -21,7 +21,20 @@ h1{font-size:34px;line-height:1.08;font-weight:500;letter-spacing:-.02em}h2{font
 .tick:disabled{cursor:default}.tick:disabled span{color:#7d8087}.tick:disabled i{border-style:dashed}.tick em{display:block;font-style:normal;font-size:14px;color:var(--ice)}
 .btn{min-height:52px;padding:0 24px;border-radius:26px;background:#fff;color:#000;font-weight:500}.btn.q{background:var(--card);color:#fff}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style></head><body><main>
+</style><style>
+#wait{display:none;position:fixed;inset:0;z-index:50;background:#000;color:#fff;padding:calc(26px + env(safe-area-inset-top)) 24px calc(30px + env(safe-area-inset-bottom));flex-direction:column;justify-content:space-between;align-items:center;text-align:center}
+.waiting #wait{display:flex}.waiting main,.waiting nav{display:none!important}html.waiting,.waiting body{overflow:hidden;height:100%}
+#wait .top{font-size:21px;font-weight:500}#wait .bot{font-size:17px;color:var(--dim)}
+#wait .n{display:grid;gap:min(3.2vh,26px)}#wait b{display:block;font-weight:300;font-size:min(21vh,46vw,230px);line-height:.84;letter-spacing:-.05em;font-variant-numeric:tabular-nums}#wait .n span{display:block;font-size:16px;color:var(--dim);margin-top:min(1.6vh,12px)}#wait #wS{color:var(--ice)}
+</style></head><body><div id="wait" role="timer" aria-label="Countdown to Lock In"><div class="top">Lock In starts in</div><div class="n"><div><b id="wH"></b><span>hours</span></div><div><b id="wM"></b><span>minutes</span></div><div><b id="wS"></b><span>seconds</span></div></div><div class="bot">Midnight, New Year's Eve</div></div>
+<script>
+/* Until midnight on New Year's Eve the site is only this countdown. Then the full app opens, starting from zero. */
+{const START=new Date(2027,0,1).getTime(),w=i=>document.getElementById(i),p=x=>String(x).padStart(2,"0");
+try{if(!localStorage.getItem("lockin_reset")){const o=localStorage.getItem("lockin");if(o)localStorage.setItem("lockin_before",o);["lockin","lockin_pod","lockin_night"].forEach(k=>localStorage.removeItem(k));localStorage.setItem("lockin_reset","2027")}}catch(e){}
+if(Date.now()<START){document.documentElement.classList.add("waiting");
+  const tick=()=>{const n=Date.now(),l=Math.ceil((START-n)/1000);if(l<=0){location.reload();return}
+    w("wH").textContent=p(Math.floor(l/3600));w("wM").textContent=p(Math.floor(l/60)%60);w("wS").textContent=p(l%60);setTimeout(tick,1000-n%1000+5)};tick()}}
+</script><main>
 
 <style>
 #dial{position:relative;margin:6px -4px 0}#dial svg{display:block;width:100%}
