@@ -157,7 +157,7 @@ dialog label{display:flex;justify-content:space-between;align-items:center;min-h
 <p id="st" role="status" hidden><span></span></p>
 </main>
 <nav aria-label="Pages"><div><button data-v="today" aria-current="page">Today</button><button data-v="list">Habits</button><button data-v="skills">Skills</button><button data-v="move">Move</button></div></nav>
-<dialog id="dlg"><h1 style="font-size:28px">Your times</h1><label>Alarm<input type="time" id="tA"></label><label>Lights out<input type="time" id="tB"></label><label>School starts again<input type="date" id="tC"></label><p class="dim sm" style="margin-top:12px">No homework shows until that day.</p><p class="dim sm" style="margin:16px 0 20px">This changes the app only. Your real iPhone alarm is set for 7:00 AM. To move it, ask Claude.</p><button class="btn" id="dlgX" style="width:100%">Done</button></dialog>
+<dialog id="dlg"><h1 style="font-size:28px">Your times</h1><label>Alarm<input type="time" id="tA"></label><label>Lights out<input type="time" id="tB"></label><label>School starts again<input type="date" id="tC"></label><p class="dim sm" style="margin-top:12px">No homework shows until that day.</p><p class="dim sm" style="margin:16px 0 20px">This changes the app only. Your real iPhone alarm is set for 7:00 AM. To move it, ask Claude.</p><label>Widget code<input type="text" id="tW" placeholder="Paste it here" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" style="min-width:0;width:58%;text-align:right"></label><p class="dim sm" id="wcS" role="status" style="margin:12px 0 20px">Paste the code from Claude and your widget and this app share their habit checks.</p><button class="btn" id="dlgX" style="width:100%">Done</button></dialog>
 <dialog id="tm" aria-label="Workout timer"><div id="seg"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div><div id="tmM"><div id="tmA"></div><div id="tmN" aria-live="assertive"></div><svg id="tmF" aria-hidden="true"></svg><p id="tmC"></p><div id="tmT"></div><div id="tmX"></div></div><div id="tmB"><button class="btn q" id="tS">Stop</button><button class="btn" id="tP">Pause</button><button class="btn q" id="tK">Skip</button></div></dialog>
 <script src="skills.js"></script>
 <script src="pods.js"></script>
@@ -176,7 +176,7 @@ let all={},db=null,ready=false,dirty=new Set(),busy=false;
 try{const o=JSON.parse(localStorage.getItem(KEY)||"{}");all=o.all||{};dirty=new Set(o.dirty||[])}catch(e){}
 const keep=()=>{try{localStorage.setItem(KEY,JSON.stringify({all,dirty:[...dirty]}))}catch(e){}};
 const get=(id,k,d)=>all[id]&&all[id][k]?all[id][k].v:d;
-function put(id,k,v){(all[id]=all[id]||{})[k]={v,t:Date.now()};dirty.add(id);keep();draw();flush()}
+function put(id,k,v){(all[id]=all[id]||{})[k]={v,t:Date.now()};dirty.add(id);keep();draw();flush();if(k.startsWith("h_"))shareSoon()}
 function status(s){$("st").hidden=!s;$("st").firstChild.textContent=s}
 async function flush(){
   if(!ready||busy)return;busy=true;
@@ -190,6 +190,26 @@ function merge(id,k){const a=all[id]=all[id]||{};let mine=false;for(const x in k
   if(!db)return;
   db.collection("log").onSnapshot(s=>{s.docs.forEach(d=>merge(d.id,(d.data()||{}).k||{}));if(!(s.metadata&&s.metadata.fromCache))ready=true;keep();draw();flush()},()=>status("Saved on this phone only for now"));
 })();
+
+/* ---- the iPhone widget: habit ticks go both ways through one shared address. Only the phone keeps the widget code, it is never in this file ---- */
+const WK=["wake","bed","workout","breakfast","homework","money","practice","water","phone","lights"],WC="lockin_widget",dayN=id=>Date.parse(id+"T00:00Z")/864e5,wKey=(id,i)=>"h_"+(i===7&&[0,6].includes(new Date(id+"T12:00").getDay())?"outside":WK[i]);
+let wT=0,wBusy=false,wSaw={};
+const wCode=()=>{try{return localStorage.getItem(WC)||""}catch(e){return""}},wSay=s=>{$("wcS").textContent=s};
+function wWeek(){const d={};for(let o=-6;o<=0;o++){const id=iso(plus(new Date(),o)),n=dayN(id);WK.forEach((_,i)=>{const e=all[id]&&all[id][wKey(id,i)];if(e)(d[n]=d[n]||{})[i]=[e.v?1:0,e.t]})}return d}
+async function share(){const c=wCode();if(!c)return;try{const r=await fetch("https://ntfy.sh/"+c,{method:"POST",body:JSON.stringify({d:wWeek()})});if(!r.ok)throw 0;wSay("Connected")}catch(e){wSay("Can't reach the widget right now. It will try again.")}}
+function shareSoon(){clearTimeout(wT);wT=setTimeout(share,900)}
+async function pull(){
+  const c=wCode();if(!c||wBusy||document.hidden)return;wBusy=true;
+  try{const r=await fetch("https://ntfy.sh/"+c+"/json?poll=1&since=12h",{cache:"no-store"});if(!r.ok)throw 0;
+    const lines=(await r.text()).split("\n"),now=Date.now(),t0=dayN(iso(new Date()));let hit=false;wSaw={};
+    for(const l of lines){let d;try{d=JSON.parse(JSON.parse(l).message).d}catch(e){continue}
+      for(const n in d||{}){const N=+n;if(!(N>t0-8&&N<=t0))continue;const id=new Date(N*864e5).toISOString().slice(0,10);
+        for(const k in d[n]||{}){const i=+k,v=d[n][k];if(!WK[i]||!Array.isArray(v)||!(v[1]<=now+3e5))continue;const key=wKey(id,i),a=all[id]=all[id]||{};
+          wSaw[n+"."+i]=Math.max(wSaw[n+"."+i]||0,v[1]);if(!a[key]||v[1]>a[key].t){a[key]={v:v[0]?1:0,t:v[1]};dirty.add(id);hit=true}}}}
+    if(hit){keep();draw();flush()}
+    const w=wWeek();if(Object.keys(w).some(n=>Object.keys(w[n]).some(i=>w[n][i][1]>(wSaw[n+"."+i]||0))))await share();else wSay("Connected")}
+  catch(e){wSay("Can't reach the widget right now. It will try again.")}
+  wBusy=false}
 
 /* ---- the 100 courses, the wheel ---- */
 const SK=[];{let t="";(window.SKILLS||"").trim().split("\n").forEach(l=>{if(l[0]==="#"){t=l.slice(1);return}const p=l.split("~");SK.push({t,n:p[0],i:p[1],s:p[2].split(";"),d:p[3],q:p[4],a:p[5],id:SK.length+1})})}
@@ -323,8 +343,8 @@ addEventListener("resize",()=>{if(view==="list")gridDraw(true);if(!$("wz").hidde
 $("oneF").onsubmit=e=>{e.preventDefault();const viaKey=document.activeElement===$("one");$("one").blur();if(viaKey)return;if(!get(today,"one","")){$("one").focus();return}put(today,"oneDone",get(today,"oneDone",0)?0:1)};
 $("runB").onclick=()=>{const s=get("settings","run",0);if(!s){put("settings","run",Date.now());return}const m=Math.max(1,Math.round((Date.now()-s)/60000));put(today,"runs",[...get(today,"runs",[]),{at:s,min:m}]);put("settings","run",0)};
 $("runX").onclick=()=>put("settings","run",0);
-$("gear").onclick=()=>{$("tA").value=alarm();$("tB").value=bed();$("tC").value=back();$("dlg").showModal()};$("dlgX").onclick=()=>$("dlg").close();
-$("tC").onchange=e=>{const v=e.target.value;if(!v)return;if(!onBreak(today)&&v>today)put("settings","brk",today);put("settings","back",v)};$("tA").onchange=e=>e.target.value&&put("settings","alarm",e.target.value);$("tB").onchange=e=>e.target.value&&put("settings","bed",e.target.value);
-draw();clock();setInterval(clock,500);document.addEventListener("visibilitychange",clock);
+$("gear").onclick=()=>{$("tA").value=alarm();$("tB").value=bed();$("tC").value=back();$("tW").value=wCode();$("dlg").showModal()};$("dlgX").onclick=()=>$("dlg").close();
+$("tW").onchange=e=>{const v=e.target.value.trim();if(v&&!/^lockin-[a-z0-9]{12,40}$/.test(v)){wSay("That code doesn't look right. Copy the whole thing.");return}try{v?localStorage.setItem(WC,v):localStorage.removeItem(WC)}catch(e){}if(v){wSay("Connecting...");pull()}else wSay("Not connected")};$("tC").onchange=e=>{const v=e.target.value;if(!v)return;if(!onBreak(today)&&v>today)put("settings","brk",today);put("settings","back",v)};$("tA").onchange=e=>e.target.value&&put("settings","alarm",e.target.value);$("tB").onchange=e=>e.target.value&&put("settings","bed",e.target.value);
+draw();clock();setInterval(clock,500);document.addEventListener("visibilitychange",()=>{clock();pull()});pull();setInterval(pull,60000);
 }
 </script><script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});try{navigator.storage.persist()}catch(e){}</script></body></html>
