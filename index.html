@@ -26,12 +26,12 @@ h1{font-size:34px;line-height:1.08;font-weight:500;letter-spacing:-.02em}h2{font
 .waiting #wait{display:flex}.waiting main,.waiting nav{display:none!important}html.waiting,.waiting body{overflow:hidden;height:100%}
 #wait .top{font-size:21px;font-weight:500}#wait .bot{font-size:17px;color:var(--dim)}
 #wait .n{display:grid;gap:min(3.2vh,26px)}#wait b{display:block;font-weight:300;font-size:min(21vh,46vw,230px);line-height:.84;letter-spacing:-.05em;font-variant-numeric:tabular-nums}#wait .n span{display:block;font-size:16px;color:var(--dim);margin-top:min(1.6vh,12px)}#wait #wS{color:var(--ice)}
-</style></head><body><div id="wait" role="timer" aria-label="Countdown to Lock In"><div class="top">Lock In starts in</div><div class="n"><div><b id="wH"></b><span>hours</span></div><div><b id="wM"></b><span>minutes</span></div><div><b id="wS"></b><span>seconds</span></div></div><div class="bot">Midnight, New Year's Eve</div></div>
+</style></head><body><div id="wait" role="timer" aria-label="Countdown to Lock In"><div class="top">Lock In starts in</div><div class="n"><div><b id="wH"></b><span>hours</span></div><div><b id="wM"></b><span>minutes</span></div><div><b id="wS"></b><span>seconds</span></div></div><div class="bot">Tomorrow at 7:00 AM</div></div>
 <script>
-/* Until midnight on New Year's Eve the site is only this countdown. Then the full app opens, starting from zero. */
-{const START=new Date(2027,0,1).getTime(),w=i=>document.getElementById(i),p=x=>String(x).padStart(2,"0");
+/* Until 7:00 AM on December 30 the site is only this countdown. Then the full app opens, starting from zero. */
+{const START=new Date(2026,11,30,7).getTime(),w=i=>document.getElementById(i),p=x=>String(x).padStart(2,"0");
 try{if(!localStorage.getItem("lockin_reset")){const o=localStorage.getItem("lockin");if(o)localStorage.setItem("lockin_before",o);["lockin","lockin_pod","lockin_night"].forEach(k=>localStorage.removeItem(k));localStorage.setItem("lockin_reset","2027")}}catch(e){}
-if(Date.now()<START){document.documentElement.classList.add("waiting");
+if(Date.now()<START){document.documentElement.classList.add("waiting");if(new Date().getDate()===30)document.querySelector("#wait .bot").textContent="Today at 7:00 AM";
   const tick=()=>{const n=Date.now(),l=Math.ceil((START-n)/1000);if(l<=0){location.reload();return}
     w("wH").textContent=p(Math.floor(l/3600));w("wM").textContent=p(Math.floor(l/60)%60);w("wS").textContent=p(l%60);setTimeout(tick,1000-n%1000+5)};tick()}}
 </script><main>
@@ -72,8 +72,8 @@ if(Date.now()<START){document.documentElement.classList.add("waiting");
 .big{font-size:76px;font-weight:300;line-height:1;letter-spacing:-.045em}
 </style>
 <section id="v-list" hidden>
-  <div class="row" style="align-items:flex-end"><div><span class="dim" id="hDay"></span><div class="big" id="hN"></div></div><div style="text-align:right;padding-bottom:8px"><b style="font-size:25px;font-weight:500" id="hS"></b><div class="dim sm">8 or more counts</div></div></div>
-  <div id="wk"></div><ul class="ls" id="habits"></ul>
+  <div class="row" style="align-items:flex-end"><div><span class="dim" id="hDay"></span><div class="big" id="hN"></div></div><div style="text-align:right;padding-bottom:8px"><b style="font-size:25px;font-weight:500" id="hS"></b><div class="dim sm" id="hG"></div></div></div>
+  <div id="wk"></div><h2 style="margin-top:22px">Morning</h2><ul class="ls" id="hbM"></ul><h2>During the day</h2><ul class="ls" id="hbD"></ul><h2>Night</h2><ul class="ls" id="hbN"></ul>
   <div class="row" style="margin-top:38px"><h2 style="margin:0" id="gM"></h2><span><button class="ar" id="gP" aria-label="Month before">‹</button><button class="ar" id="gN" aria-label="Next month">›</button></span></div>
   <div id="gs"><table id="grid"></table></div>
 </section>
@@ -157,7 +157,7 @@ dialog label{display:flex;justify-content:space-between;align-items:center;min-h
 <p id="st" role="status" hidden><span></span></p>
 </main>
 <nav aria-label="Pages"><div><button data-v="today" aria-current="page">Today</button><button data-v="list">Habits</button><button data-v="skills">Skills</button><button data-v="move">Move</button></div></nav>
-<dialog id="dlg"><h1 style="font-size:28px">Your times</h1><label>Alarm<input type="time" id="tA"></label><label>Lights out<input type="time" id="tB"></label><p class="dim sm" style="margin:16px 0 20px">This changes the app only. What goes off on your phone is "LOCK TF IN" in Apple Reminders, so change the time there too.</p><button class="btn" id="dlgX" style="width:100%">Done</button></dialog>
+<dialog id="dlg"><h1 style="font-size:28px">Your times</h1><label>Alarm<input type="time" id="tA"></label><label>Lights out<input type="time" id="tB"></label><label>School starts again<input type="date" id="tC"></label><p class="dim sm" style="margin-top:12px">No homework shows until that day.</p><p class="dim sm" style="margin:16px 0 20px">This changes the app only. Your real iPhone alarm is set for 7:00 AM. To move it, ask Claude.</p><button class="btn" id="dlgX" style="width:100%">Done</button></dialog>
 <dialog id="tm" aria-label="Workout timer"><div id="seg"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div><div id="tmM"><div id="tmA"></div><div id="tmN" aria-live="assertive"></div><svg id="tmF" aria-hidden="true"></svg><p id="tmC"></p><div id="tmT"></div><div id="tmX"></div></div><div id="tmB"><button class="btn q" id="tS">Stop</button><button class="btn" id="tP">Pause</button><button class="btn q" id="tK">Skip</button></div></dialog>
 <script src="skills.js"></script>
 <script src="pods.js"></script>
@@ -249,23 +249,24 @@ function gridDraw(jump){
   const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e},H=el("thead"),B=el("tbody"),F=el("tfoot"),hr=el("tr"),fr=el("tr");
   $("grid").style.setProperty("--c",($("gs").clientWidth-98)/7+"px");
   hr.append(el("th","n",""),...D.map((id,i)=>{const h=el("th",id===today?"now":"");h.append(el("small","","SMTWTFS"[new Date(id+"T12:00").getDay()]),""+(i+1));return h}));H.append(hr);
-  Object.keys(SHORT).forEach((k,row)=>{const tr=el("tr");tr.append(el("th","n",SHORT[k]));D.forEach(id=>{const td=el("td",id===today?"now":""),h=habits(id).find(x=>x[0]===k)||["outside"],b=el("button"),on=!!get(id,"h_"+h[0],0);b.append(el("i"));b.setAttribute("aria-pressed",on);b.setAttribute("aria-label",SHORT[k]+", "+id);if(id>today||!on&&opens(id,h[0])){b.disabled=true;if(id===today)b.className="wait"}else b.onclick=()=>put(id,"h_"+h[0],on?0:1);td.append(b);tr.append(td)});B.append(tr)});
-  fr.append(el("th","n","Total"),...D.map(id=>{const c=score(id);return el("td",c>=8?"hi":"",id>today||!c?"":c)}));F.append(fr);$("grid").replaceChildren(H,B,F);
+  Object.keys(SHORT).filter(k=>k!=="homework"||!D.every(onBreak)).forEach((k,row)=>{const tr=el("tr");tr.append(el("th","n",SHORT[k]));D.forEach(id=>{const td=el("td",id===today?"now":""),h=habits(id).find(x=>x[0]===k)||(k==="water"?["outside"]:0);if(!h){tr.append(td);return}const b=el("button"),on=!!get(id,"h_"+h[0],0);b.append(el("i"));b.setAttribute("aria-pressed",on);b.setAttribute("aria-label",SHORT[k]+", "+id);if(id>today||!on&&opens(id,h[0])){b.disabled=true;if(id===today)b.className="wait"}else b.onclick=()=>put(id,"h_"+h[0],on?0:1);td.append(b);tr.append(td)});B.append(tr)});
+  fr.append(el("th","n","Total"),...D.map(id=>{const c=score(id);return el("td",c>=need(id)?"hi":"",id>today||!c?"":c)}));F.append(fr);$("grid").replaceChildren(H,B,F);
   if(jump)$("gs").scrollLeft=(gm?days-7:Math.max(0,n.getDate()-7))*($("gs").clientWidth-98)/7}
 $("gP").onclick=()=>{gm--;gridDraw(true)};$("gN").onclick=()=>{gm++;gridDraw(true)};
 
 /* ---- the day ---- */
 const alarm=()=>get("settings","alarm","07:00"),bed=()=>get("settings","bed","22:30");
 let wait="",view="today",day=iso(new Date()),today=day,cir=null,ac=null;
-function habits(id){const d=new Date(id+"T12:00"),w=d.getDay(),we=w===0||w===6,b=mins(bed())-30;
+const back=()=>get("settings","back","2027-01-04"),onBreak=id=>id>=get("settings","brk","2026-12-19")&&id<back(),need=id=>onBreak(id)?7:8;
+function habits(id){const d=new Date(id+"T12:00"),w=d.getDay(),we=w===0||w===6,b=mins(bed())-30,off=onBreak(id);
   const L=[["wake","Up at "+t12(alarm())],["bed",we?"Bed made, room clean, helped at home":"Made my bed + room clean"],["workout",we?"Workout":"3-min starter before my shower"],["breakfast","Ate a real breakfast"],
    ["homework",w===6?"Read for 20 minutes":w===0?"Homework ready for Monday":"Homework done before phone/games"],["money","30 min money skill"],["practice","20 min of piano or golf practice"],
-   we?["outside","Got outside for an hour"]:["water","Drank water / limited junk food"],["phone","Phone out of bedroom by "+t12(p2(Math.floor((b+1440)%1440/60))+":"+p2((b+1440)%60))],["lights","Lights out by "+t12(bed())]];return L}
+   we?["outside","Got outside for an hour"]:["water","Drank water / limited junk food"],["phone","Phone out of bedroom by "+t12(p2(Math.floor((b+1440)%1440/60))+":"+p2((b+1440)%60))],["lights","Lights out by "+t12(bed())]];return off?L.filter(h=>h[0]!=="homework"):L}
 const T2=m=>{m=(m+1440)%1440;return p2(Math.floor(m/60))+":"+p2(m%60)};
 /* today's night habits can't be ticked early: each opens 30 minutes before its time */
 function opens(id,k){if(id!==today||(k!=="phone"&&k!=="lights"))return"";const b=mins(bed()),at=b-(k==="phone"?60:30),n=new Date(),m=n.getHours()*60+n.getMinutes();return b>=720&&m<at?t12(T2(at)):""}
 const score=id=>habits(id).filter(h=>get(id,"h_"+h[0],0)).length;
-function streak(){let n=0,d=new Date();if(score(iso(d))<8)d=plus(d,-1);while(score(iso(d))>=8&&n<999){n++;d=plus(d,-1)}return n}
+function streak(){let n=0,d=new Date();if(score(iso(d))<need(iso(d)))d=plus(d,-1);while(score(iso(d))>=need(iso(d))&&n<999){n++;d=plus(d,-1)}return n}
 function ticks(ul,L,id,pre){if(ul.children.length!==L.length)ul.replaceChildren(...L.map(()=>{const li=document.createElement("li");li.innerHTML='<button class="tick"><i></i><span></span></button>';return li}));
   L.forEach((h,i)=>{const b=ul.children[i].firstChild,k=pre+h[0],on=!!get(id,k,0);const w=pre&&!on?opens(id,h[0]):"";b.disabled=!!w;b.lastChild.textContent=h[1];if(w){const e=document.createElement("em");e.textContent="Opens at "+w;b.lastChild.append(e)}b.setAttribute("aria-pressed",on);b.onclick=()=>put(id,k,on?0:1)})}
 const span=m=>{m=Math.max(1,Math.ceil(m));const h=Math.floor(m/60);return(h?h+"h ":"")+(m%60?m%60+"m":h?"":"0m")};
@@ -307,9 +308,9 @@ function draw(){
   const n=new Date();$("date").textContent=n.toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"});$("eA").textContent=t12(alarm());$("eB").textContent=t12(bed());
   if(document.activeElement!==$("one"))$("one").value=get(today,"one","");const ok=!!get(today,"oneDone",0),sk=SK[get(today,"skill",0)-1],has=!!get(today,"one","");$("oneF").classList.toggle("ok",ok);$("oneB").textContent=ok?"Done. Tap to undo":"Mark it done";$("oneB").hidden=!has;$("oneB").classList.toggle("q",!ok);$("oneC").hidden=ok||has&&!sk;if(has&&!spinning)$("wz").hidden=true;$("oneC").textContent=has&&sk?"Open the course":$("wz").hidden?"Spin the wheel":"Close the wheel";
   ticks($("biz"),BIZ,today,"");$("say").textContent=SAY[Math.floor(plus(n,0)/864e5)%SAY.length];
-  $("hDay").textContent=day===today?"Today":new Date(day+"T12:00").toLocaleDateString("en-US",{weekday:"long"});$("hN").textContent=score(day)+"/10";const s=streak();$("hS").textContent=s+(s===1?" day":" days")+" in a row";
-  ticks($("habits"),habits(day),day,"h_");
-  $("wk").replaceChildren(...[-6,-5,-4,-3,-2,-1,0].map(o=>{const d=plus(n,o),id=iso(d),c=score(id),b=document.createElement("button");b.innerHTML="<em></em><span></span><b></b><span></span>";b.children[0].style.height=c*10+"%";b.children[1].textContent=d.toLocaleDateString("en-US",{weekday:"short"}).slice(0,2);b.children[2].textContent=d.getDate();b.children[3].textContent=c;b.setAttribute("aria-pressed",id===day);b.setAttribute("aria-label",d.toDateString()+", "+c+" of 10");b.onclick=()=>{day=id;draw()};return b}));
+  $("hDay").textContent=day===today?"Today":new Date(day+"T12:00").toLocaleDateString("en-US",{weekday:"long"});$("hN").textContent=score(day)+"/"+habits(day).length;$("hG").textContent=need(day)+" or more counts";const s=streak();$("hS").textContent=s+(s===1?" day":" days")+" in a row";
+  [["hbM",["wake","bed","workout","breakfast"]],["hbD",["homework","money","practice","water","outside"]],["hbN",["phone","lights"]]].forEach(([u,k])=>ticks($(u),habits(day).filter(h=>k.includes(h[0])),day,"h_"));
+  $("wk").replaceChildren(...[-6,-5,-4,-3,-2,-1,0].map(o=>{const d=plus(n,o),id=iso(d),c=score(id),b=document.createElement("button");b.innerHTML="<em></em><span></span><b></b><span></span>";b.children[0].style.height=c/habits(id).length*100+"%";b.children[1].textContent=d.toLocaleDateString("en-US",{weekday:"short"}).slice(0,2);b.children[2].textContent=d.getDate();b.children[3].textContent=c;b.setAttribute("aria-pressed",id===day);b.setAttribute("aria-label",d.toDateString()+", "+c+" of 10");b.onclick=()=>{day=id;draw()};return b}));
   const R=runs().slice(0,20);$("runs").replaceChildren(...(R.length?R:[null]).map(r=>{const li=document.createElement("li");li.className="row";if(!r){li.className="row dim";li.textContent="No runs yet. Your first one shows up here.";return li}
     li.innerHTML='<span></span><span><span class="dim"></span> <button class="x" aria-label="Delete run">✕</button></span>';li.firstChild.textContent=new Date(r.id+"T12:00").toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"});li.querySelector(".dim").textContent=r.min+" min";li.querySelector("button").onclick=()=>put(r.id,"runs",get(r.id,"runs",[]).filter(x=>x.at!==r.at));return li}));
   skillsDraw();if(view==="list")gridDraw(false);
@@ -322,8 +323,8 @@ addEventListener("resize",()=>{if(view==="list")gridDraw(true);if(!$("wz").hidde
 $("oneF").onsubmit=e=>{e.preventDefault();const viaKey=document.activeElement===$("one");$("one").blur();if(viaKey)return;if(!get(today,"one","")){$("one").focus();return}put(today,"oneDone",get(today,"oneDone",0)?0:1)};
 $("runB").onclick=()=>{const s=get("settings","run",0);if(!s){put("settings","run",Date.now());return}const m=Math.max(1,Math.round((Date.now()-s)/60000));put(today,"runs",[...get(today,"runs",[]),{at:s,min:m}]);put("settings","run",0)};
 $("runX").onclick=()=>put("settings","run",0);
-$("gear").onclick=()=>{$("tA").value=alarm();$("tB").value=bed();$("dlg").showModal()};$("dlgX").onclick=()=>$("dlg").close();
-$("tA").onchange=e=>e.target.value&&put("settings","alarm",e.target.value);$("tB").onchange=e=>e.target.value&&put("settings","bed",e.target.value);
+$("gear").onclick=()=>{$("tA").value=alarm();$("tB").value=bed();$("tC").value=back();$("dlg").showModal()};$("dlgX").onclick=()=>$("dlg").close();
+$("tC").onchange=e=>{const v=e.target.value;if(!v)return;if(!onBreak(today)&&v>today)put("settings","brk",today);put("settings","back",v)};$("tA").onchange=e=>e.target.value&&put("settings","alarm",e.target.value);$("tB").onchange=e=>e.target.value&&put("settings","bed",e.target.value);
 draw();clock();setInterval(clock,500);document.addEventListener("visibilitychange",clock);
 }
 </script><script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});try{navigator.storage.persist()}catch(e){}</script></body></html>
